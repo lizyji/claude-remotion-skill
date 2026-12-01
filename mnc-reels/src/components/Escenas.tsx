@@ -53,7 +53,7 @@ const Marca: React.FC<{ s: string; c?: string }> = ({ s, c = color.naranja }) =>
   <>
     {s.split(/(\*[^*]+\*)/g).map((x, i) =>
       x.startsWith("*") ? (
-        <span key={i} style={{ color: c }}>
+        <span key={i} style={{ color: c, whiteSpace: x.includes("-") ? "nowrap" : undefined }}>
           {x.slice(1, -1)}
         </span>
       ) : (

@@ -111,7 +111,7 @@ broll = [
 ]
 
 golpes = [
-    {"tipo": "cta", "start": 74.9, "end": FIN, "palabra": "BRÚJULA",
+    {"tipo": "cta", "id": "T7_B17b_comenta-brujula-pantalla-completa", "start": 74.9, "end": FIN, "palabra": "BRÚJULA",
      "lineas": [{"texto": "Clases gratis cada semana", "at": 75.23}, {"texto": "Guarda este video", "at": 76.91}]},
 ]
 
