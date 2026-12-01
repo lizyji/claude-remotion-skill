@@ -2,6 +2,7 @@ import React from "react";
 import { Composition, Still, getInputProps } from "remotion";
 import { Reel } from "./Reel";
 import { Portada } from "./Portada";
+import { PortadaNeuralink } from "./PortadaNeuralink";
 import type { Reel as ReelData } from "./reel/types";
 import demo from "../reels/demo/reel.json";
 
@@ -22,6 +23,7 @@ export const Root: React.FC = () => (
       durationInFrames={Math.round(reel.duracion * 30)}
       calculateMetadata={({ props }) => ({ durationInFrames: Math.round(props.reel.duracion * 30) })}
     />
+    <Still id="PortadaNeuralink" component={PortadaNeuralink} width={1080} height={1920} />
     <Still id="Portada" component={Portada} defaultProps={{ reel }} width={1080} height={1920} />
   </>
 );
