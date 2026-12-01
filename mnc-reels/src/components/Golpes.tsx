@@ -3,6 +3,7 @@ import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } fr
 import { theme } from "../theme";
 import { FRASE_CIERRE, type Golpe, type Palabra } from "../reel/types";
 import { FuentePie } from "./Base";
+import { Brujula } from "./Escenas";
 
 const { color, font } = theme;
 
@@ -169,9 +170,67 @@ const Cierre: React.FC<{ dur: number; start: number; palabras: Palabra[]; end: n
   );
 };
 
+// CTA a pantalla completa: fondo verde claro, brújula naranja, "Comenta" negro y la palabra en naranja.
+const Cta: React.FC<{ dur: number; start: number; palabra: string; lineas: { texto: string; at: number }[] }> = ({ dur, start, palabra, lineas }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = start + frame / fps;
+  const a = spring({ frame, fps, config: theme.spring.suave });
+  const g = spring({ frame: frame - 4, fps, config: theme.spring.golpe });
+  const respira = 1 + 0.012 * Math.sin(frame / 7);
+  return (
+    <Pantalla dur={dur + 10}>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", paddingBottom: 120 }}>
+        <div style={{ opacity: a, transform: `scale(${interpolate(a, [0, 1], [0.6, 1])}) rotate(${interpolate(a, [0, 1], [-60, 0])}deg)` }}>
+          <Brujula size={330} ang={40 + Math.sin(frame / 8) * 5} />
+        </div>
+        <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 124, color: color.negro, marginTop: 30, opacity: a }}>Comenta</div>
+        <div
+          style={{
+            fontFamily: font.titulo,
+            fontWeight: 700,
+            fontSize: 200,
+            lineHeight: 1,
+            color: color.naranja,
+            opacity: Math.min(1, g * 1.5),
+            transform: `scale(${interpolate(g, [0, 1], [1.6, 1]) * respira})`,
+          }}
+        >
+          {palabra}
+        </div>
+        <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 22, marginTop: 70 }}>
+          {lineas.map((l, i) => {
+            const on = spring({ frame: frame - Math.round((l.at - start) * fps), fps, config: theme.spring.golpe });
+            const activa = t >= l.at;
+            return (
+              <div
+                key={i}
+                style={{
+                  fontFamily: font.texto,
+                  fontWeight: 800,
+                  fontSize: 54,
+                  color: i === lineas.length - 1 ? color.blanco : color.negro,
+                  background: i === lineas.length - 1 ? color.negro : "transparent",
+                  borderRadius: 999,
+                  padding: i === lineas.length - 1 ? "14px 44px" : 0,
+                  opacity: activa ? Math.min(1, on * 1.5) : 0,
+                  transform: `scale(${interpolate(on, [0, 1], [0.7, 1])})`,
+                }}
+              >
+                {l.texto}
+              </div>
+            );
+          })}
+        </div>
+      </AbsoluteFill>
+    </Pantalla>
+  );
+};
+
 export const GolpeView: React.FC<{ g: Golpe; palabras: Palabra[] }> = ({ g, palabras }) => {
   const { fps } = useVideoConfig();
   const dur = Math.round((g.end - g.start) * fps);
+  if (g.tipo === "cta") return <Cta dur={dur} start={g.start} palabra={g.palabra} lineas={g.lineas ?? []} />;
   if (g.tipo === "jugada") return <Jugada dur={dur} />;
   if (g.tipo === "numero") return <Numero dur={dur} valor={g.valor} etiqueta={g.etiqueta} fuente={g.fuente} />;
   return <Cierre dur={dur} start={g.start} end={g.end} palabras={palabras} />;

@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, OffthreadVideo, staticFile } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, staticFile } from "remotion";
 import { theme } from "./theme";
 import type { Reel } from "./reel/types";
 import { ConIA } from "./components/Base";
@@ -11,9 +11,22 @@ const { color, font, layout } = theme;
 export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
   const frase = reel.portada?.frase ?? "[FALTA LA FRASE DE PORTADA]";
   const caraY = (reel.caraYFuente ?? 0.38) * layout.H;
-  const zoom = 1.25;
+  const zoom = 1.3;
   return (
     <AbsoluteFill style={{ background: color.verde }}>
+      {reel.portada?.imagen ? (
+      <Img
+        src={staticFile(reel.portada.imagen)}
+        style={{
+          position: "absolute",
+          width: layout.W,
+          height: layout.H,
+          objectFit: "cover",
+          transformOrigin: `50% ${caraY}px`,
+          transform: `translateY(${1250 - caraY}px) scale(${zoom})`,
+        }}
+      />
+      ) : (
       <OffthreadVideo
         src={staticFile(reel.manuel)}
         muted
@@ -27,6 +40,7 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
           transform: `translateY(${1250 - caraY}px) scale(${zoom})`,
         }}
       />
+      )}
       <AbsoluteFill
         style={{
           height: 1000,
@@ -38,18 +52,22 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
       <div
         style={{
           position: "absolute",
-          top: 260,
+          top: 300,
           left: 70,
           right: 70,
           textAlign: "center",
           fontFamily: font.titulo,
           fontWeight: 700,
-          fontSize: 104,
+          fontSize: 128,
           lineHeight: 1.08,
           color: color.negro,
         }}
       >
-        <ConIA texto={frase} />
+        {frase.split(" ").map((w, i) => (
+          <React.Fragment key={i}>
+            {(reel.portada?.naranja ?? []).includes(w.replace(/[¿?¡!.,]/g, "")) ? <span style={{ color: color.naranja }}>{w}</span> : <ConIA texto={w} />}{" "}
+          </React.Fragment>
+        ))}
       </div>
     </AbsoluteFill>
   );

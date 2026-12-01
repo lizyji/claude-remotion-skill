@@ -22,12 +22,17 @@ export type BRoll =
   | { tipo: "lista"; start: number; end: number; titulo?: string; items: string[]; cada?: number; check?: boolean; fuente?: Fuente }
   | { tipo: "tarjeta"; start: number; end: number; pildora?: string; titulo: string; texto?: string; fuente?: Fuente }
   // Composición B/C: stock de PERSONAS a pantalla completa + Manuel recortado (matte con alfa).
-  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente };
+  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente }
+  // Escena animada a la medida (src/components/Escenas.tsx). Los tiempos dentro de props son
+  // absolutos (segundos del reel), para empatarlos con la palabra exacta de Manuel.
+  | { tipo: "escena"; start: number; end: number; escena: string; props?: Record<string, any>; fuente?: Fuente; id?: string };
 
 export type Golpe =
   | { tipo: "jugada"; start: number; end: number }
   | { tipo: "numero"; start: number; end: number; valor: string; etiqueta?: string; fuente?: Fuente }
-  | { tipo: "cierre"; start: number; end: number };
+  | { tipo: "cierre"; start: number; end: number }
+  // Cierre con CTA a pantalla completa (videos sin frase de firma): "Comenta PALABRA"
+  | { tipo: "cta"; start: number; end: number; palabra: string; lineas?: { texto: string; at: number }[] };
 
 export type Reel = {
   slug: string;
@@ -42,8 +47,10 @@ export type Reel = {
   broll: BRoll[];
   golpes: Golpe[];
   pasos?: { start: number; end: number; n: number }[];
-  sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass" }[];
-  portada?: { frase?: string; cuadro: number };
+  sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass"; vol?: number }[];
+  // false = sin SFX automáticos (solo los de "sfx"). Útil cuando el brief limita los whoosh.
+  sfxAuto?: boolean;
+  portada?: { frase?: string; cuadro: number; imagen?: string; naranja?: string[]; propuesta?: boolean };
 };
 
 export const FRASE_CIERRE =

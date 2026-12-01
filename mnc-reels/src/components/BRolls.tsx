@@ -3,12 +3,13 @@ import { Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideo
 import { theme } from "../theme";
 import type { BRoll } from "../reel/types";
 import { Check, ConIA, Entra, FuentePie, Pildora, Tarjeta, useEntradaSalida } from "./Base";
+import { EscenaView } from "./Escenas";
 
 const { color, font, layout } = theme;
 const AREA = { left: 60, top: layout.panelTop, width: 960, height: layout.panelBottom - layout.panelTop };
 
 // conPaso: deja libre la esquina del número de paso bajando el área del panel
-const Area: React.FC<{ children: React.ReactNode; center?: boolean; conPaso?: boolean }> = ({ children, center = true, conPaso }) => (
+export const Area: React.FC<{ children: React.ReactNode; center?: boolean; conPaso?: boolean }> = ({ children, center = true, conPaso }) => (
   <div
     style={{
       position: "absolute",
@@ -24,7 +25,7 @@ const Area: React.FC<{ children: React.ReactNode; center?: boolean; conPaso?: bo
   </div>
 );
 
-const Titulo: React.FC<{ children: React.ReactNode; size?: number; style?: React.CSSProperties }> = ({ children, size = 56, style }) => (
+export const Titulo: React.FC<{ children: React.ReactNode; size?: number; style?: React.CSSProperties }> = ({ children, size = 56, style }) => (
   <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: size, lineHeight: 1.12, color: color.negro, ...style }}>
     {children}
   </div>
@@ -172,6 +173,17 @@ export const BRollView: React.FC<{ b: BRoll; conPaso?: boolean }> = ({ b, conPas
       break;
     case "silueta":
       return null; // se dibuja a pantalla completa en Reel.tsx
+    case "escena":
+      return (
+        <>
+          <Area conPaso={conPaso}>
+            <Entra p={p} respira={false}>
+              <EscenaView b={b} />
+            </Entra>
+          </Area>
+          <FuentePie texto={fuente} p={p} />
+        </>
+      );
   }
 
   return (

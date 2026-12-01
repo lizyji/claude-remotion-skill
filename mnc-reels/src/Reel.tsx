@@ -15,7 +15,7 @@ const dB = (x: number) => Math.pow(10, x / 20);
 // SFX automáticos: whoosh en cada cambio de clip, pop en cada elemento de lista,
 // tick al terminar un contador, bass en cada golpe a pantalla completa.
 const sfxAuto = (reel: ReelData) => {
-  const out: { t: number; s: string }[] = [];
+  const out: { t: number; s: string; vol?: number }[] = [];
   for (const b of reel.broll) {
     out.push({ t: Math.max(0, b.start - 0.08), s: "whoosh" });
     if (b.tipo === "lista") b.items.forEach((_, i) => out.push({ t: b.start + 0.35 + i * (b.cada ?? 1.2), s: "pop" }));
@@ -24,7 +24,24 @@ const sfxAuto = (reel: ReelData) => {
   }
   for (const g of reel.golpes) out.push({ t: g.start, s: g.tipo === "cierre" ? "whoosh" : "bass" });
   for (const p of reel.pasos ?? []) out.push({ t: p.start, s: "click" });
-  return [...out, ...(reel.sfx ?? [])];
+  return [...(reel.sfxAuto === false ? [] : out), ...(reel.sfx ?? [])];
+};
+
+// Solo el panel de B-roll (1080×960, fondo verde claro) para entregar los B-rolls sueltos.
+export const Panel: React.FC<{ reel: ReelData }> = ({ reel }) => {
+  const { fps } = useVideoConfig();
+  const f = (s: number) => Math.round(s * fps);
+  return (
+    <AbsoluteFill style={{ background: color.verde }}>
+      {reel.broll
+        .filter((b) => b.tipo !== "silueta")
+        .map((b, i) => (
+          <Sequence key={i} from={f(b.start)} durationInFrames={Math.max(1, f(b.end) - f(b.start))} layout="none">
+            <BRollView b={b} conPaso={(reel.pasos ?? []).some((s) => s.start < b.end && s.end > b.start)} />
+          </Sequence>
+        ))}
+    </AbsoluteFill>
+  );
 };
 
 export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
@@ -93,7 +110,7 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
 
       {/* 6 · Golpes a pantalla completa */}
       {reel.golpes.map((g, i) => (
-        <Sequence key={i} from={f(g.start)} durationInFrames={Math.max(1, (g.tipo === "cierre" ? durationInFrames : f(g.end)) - f(g.start))}>
+        <Sequence key={i} from={f(g.start)} durationInFrames={Math.max(1, (g.tipo === "cierre" || g.tipo === "cta" ? durationInFrames : f(g.end)) - f(g.start))}>
           <GolpeView g={g} palabras={reel.palabras} />
         </Sequence>
       ))}
@@ -102,7 +119,7 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
       {reel.musica ? <Audio src={staticFile(reel.musica)} volume={musicaVol} loop /> : null}
       {sfxAuto(reel).map((s, i) => (
         <Sequence key={`sfx${i}`} from={f(s.t)} durationInFrames={f(1)} layout="none">
-          <Audio src={staticFile(`sfx/${s.s}.wav`)} volume={s.s === "whoosh" ? 0.35 : 0.5} />
+          <Audio src={staticFile(`sfx/${s.s}.wav`)} volume={s.vol ?? (s.s === "whoosh" ? 0.35 : 0.5)} />
         </Sequence>
       ))}
     </AbsoluteFill>
