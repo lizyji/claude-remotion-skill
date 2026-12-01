@@ -2,6 +2,7 @@ import React from "react";
 import { Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig, spring } from "remotion";
 import { theme } from "../theme";
 import type { BRoll } from "../reel/types";
+import { Captura, Carpetas, Chat, DosFrases, Horno, Iconos, Personas, Reloj, Stats } from "./BRollsExtra";
 import { Check, ConIA, Entra, FuentePie, Pildora, Tarjeta, useEntradaSalida } from "./Base";
 
 const { color, font, layout } = theme;
@@ -169,6 +170,33 @@ export const BRollView: React.FC<{ b: BRoll; conPaso?: boolean }> = ({ b, conPas
           ) : null}
         </Tarjeta>
       );
+      break;
+    case "iconos":
+      body = <Iconos items={b.items} />;
+      break;
+    case "horno":
+      body = <Horno etiqueta={b.etiqueta} en={b.en} />;
+      break;
+    case "captura":
+      body = <Captura src={b.src} cabecera={b.cabecera} />;
+      break;
+    case "stats":
+      body = <Stats lineas={b.lineas} />;
+      break;
+    case "chat":
+      body = <Chat pregunta={b.pregunta} respuesta={b.respuesta} en={b.en} />;
+      break;
+    case "personas":
+      body = <Personas valor={b.valor} etiqueta={b.etiqueta} />;
+      break;
+    case "dosfrases":
+      body = <DosFrases pildora={b.pildora} a={b.a} enA={b.enA} b={b.b} enB={b.enB} />;
+      break;
+    case "carpetas":
+      body = <Carpetas titulo={b.titulo} items={b.items} />;
+      break;
+    case "reloj":
+      body = <Reloj de={b.de} a={b.a} cambio={b.cambio} texto={b.texto} enTexto={b.enTexto} />;
       break;
     case "silueta":
       return null; // se dibuja a pantalla completa en Reel.tsx

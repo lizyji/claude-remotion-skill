@@ -17,12 +17,25 @@ const dB = (x: number) => Math.pow(10, x / 20);
 const sfxAuto = (reel: ReelData) => {
   const out: { t: number; s: string }[] = [];
   for (const b of reel.broll) {
-    out.push({ t: Math.max(0, b.start - 0.08), s: "whoosh" });
+    if (!reel.whoosh) out.push({ t: Math.max(0, b.start - 0.08), s: "whoosh" });
     if (b.tipo === "lista") b.items.forEach((_, i) => out.push({ t: b.start + 0.35 + i * (b.cada ?? 1.2), s: "pop" }));
     if (b.tipo === "contador") out.push({ t: b.start + 0.2 + 1.0, s: "tick" });
-    if (b.tipo === "logo" || b.tipo === "cita" || b.tipo === "tarjeta") out.push({ t: b.start + 0.1, s: "pop" });
+    if (b.tipo === "logo" || b.tipo === "cita" || b.tipo === "tarjeta" || b.tipo === "captura") out.push({ t: b.start + 0.1, s: "pop" });
+    const rel = (x: number, s: string) => out.push({ t: b.start + x, s });
+    if (b.tipo === "iconos") b.items.forEach((it) => !it.apagado && rel(it.en, "pop"));
+    if (b.tipo === "horno") rel(b.en, "pop");
+    if (b.tipo === "stats") b.lineas.forEach((l) => rel(l.en, "tick"));
+    if (b.tipo === "chat") { rel(b.en, "click"); rel(b.en + 0.9, "pop"); }
+    if (b.tipo === "personas") rel(0.1, "tick");
+    if (b.tipo === "dosfrases") { rel(b.enA, "pop"); rel(b.enB, "pop"); }
+    if (b.tipo === "carpetas") { rel(0.1, "pop"); b.items.forEach((it) => rel(it.en, "pop")); }
+    if (b.tipo === "reloj") { rel(b.cambio, "tick"); rel(b.enTexto, "pop"); }
   }
-  for (const g of reel.golpes) out.push({ t: g.start, s: g.tipo === "cierre" ? "whoosh" : "bass" });
+  for (const g of reel.golpes) {
+    if (g.tipo === "cierre" && reel.whoosh) continue;
+    out.push({ t: g.start, s: g.tipo === "cierre" ? "whoosh" : g.tipo === "pregunta" ? "pop" : "bass" });
+  }
+  for (const w of reel.whoosh ?? []) out.push({ t: Math.max(0, w - 0.08), s: "whoosh" });
   for (const p of reel.pasos ?? []) out.push({ t: p.start, s: "click" });
   return [...out, ...(reel.sfx ?? [])];
 };
@@ -93,7 +106,7 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
 
       {/* 6 · Golpes a pantalla completa */}
       {reel.golpes.map((g, i) => (
-        <Sequence key={i} from={f(g.start)} durationInFrames={Math.max(1, (g.tipo === "cierre" ? durationInFrames : f(g.end)) - f(g.start))}>
+        <Sequence key={i} from={f(g.start)} durationInFrames={Math.max(1, (g.tipo === "cierre" || g.tipo === "pregunta" ? durationInFrames : f(g.end)) - f(g.start))}>
           <GolpeView g={g} palabras={reel.palabras} />
         </Sequence>
       ))}

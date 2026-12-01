@@ -3,6 +3,7 @@ import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } fr
 import { theme } from "../theme";
 import { FRASE_CIERRE, type Golpe, type Palabra } from "../reel/types";
 import { FuentePie } from "./Base";
+import { IconoComentario } from "./BRollsExtra";
 
 const { color, font } = theme;
 
@@ -169,10 +170,32 @@ const Cierre: React.FC<{ dur: number; start: number; palabras: Palabra[]; end: n
   );
 };
 
+// Cierre con pregunta a pantalla completa: fondo verde claro, texto negro, ícono de comentario naranja
+const Pregunta: React.FC<{ dur: number; texto: string }> = ({ dur, texto }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const g = spring({ frame, fps, config: theme.spring.golpe });
+  const ic = spring({ frame: frame - 6, fps, config: theme.spring.golpe });
+  const respira = 1 + 0.012 * Math.sin(frame / 7);
+  return (
+    <Pantalla dur={dur + 10}>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", gap: 70, padding: "0 90px" }}>
+        <div style={{ transform: `scale(${interpolate(ic, [0, 1], [0.3, 1]) * respira}) rotate(${interpolate(ic, [0, 1], [-14, 0])}deg)` }}>
+          <IconoComentario size={260} />
+        </div>
+        <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 132, lineHeight: 1.08, color: color.negro, textAlign: "center", transform: `scale(${interpolate(g, [0, 1], [1.3, 1])})`, opacity: Math.min(1, g * 1.4) }}>
+          {texto}
+        </div>
+      </AbsoluteFill>
+    </Pantalla>
+  );
+};
+
 export const GolpeView: React.FC<{ g: Golpe; palabras: Palabra[] }> = ({ g, palabras }) => {
   const { fps } = useVideoConfig();
   const dur = Math.round((g.end - g.start) * fps);
   if (g.tipo === "jugada") return <Jugada dur={dur} />;
+  if (g.tipo === "pregunta") return <Pregunta dur={dur} texto={g.texto} />;
   if (g.tipo === "numero") return <Numero dur={dur} valor={g.valor} etiqueta={g.etiqueta} fuente={g.fuente} />;
   return <Cierre dur={dur} start={g.start} end={g.end} palabras={palabras} />;
 };

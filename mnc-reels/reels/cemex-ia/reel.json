@@ -1,0 +1,2129 @@
+{
+  "broll": [
+    {
+      "tipo": "logo",
+      "start": 0.0,
+      "end": 2.3,
+      "src": "reels/cemex-ia/cemex-logo-negro.svg",
+      "etiqueta": "Caso real · IA",
+      "fuente": "Logo: cemex.com"
+    },
+    {
+      "tipo": "iconos",
+      "start": 2.3,
+      "end": 4.62,
+      "items": [
+        {
+          "icono": "fuego",
+          "texto": "Horno",
+          "en": 0.68
+        },
+        {
+          "icono": "maletin",
+          "texto": "Dirección",
+          "en": 1.44
+        }
+      ]
+    },
+    {
+      "tipo": "horno",
+      "start": 4.66,
+      "end": 8.3,
+      "etiqueta": "la base del cemento",
+      "en": 2.08
+    },
+    {
+      "tipo": "captura",
+      "start": 8.34,
+      "end": 13.0,
+      "src": "reels/cemex-ia/cemnet_titular.png",
+      "fuente": "Fuente: CemNet, 10 nov 2026 · cemnet.com"
+    },
+    {
+      "tipo": "stats",
+      "start": 13.04,
+      "end": 16.98,
+      "lineas": [
+        {
+          "grande": "+7%",
+          "texto": "clínker",
+          "en": 0.1
+        },
+        {
+          "grande": "0",
+          "texto": "equipo nuevo",
+          "en": 2.5,
+          "tono": "negro"
+        }
+      ],
+      "fuente": "Fuente: CemNet, 10 nov 2026 · cemnet.com"
+    },
+    {
+      "tipo": "iconos",
+      "start": 17.04,
+      "end": 18.85,
+      "items": [
+        {
+          "icono": "fuego",
+          "texto": "Horno",
+          "en": 0,
+          "apagado": true
+        },
+        {
+          "icono": "maletin",
+          "texto": "Dirección",
+          "en": 1.46
+        }
+      ]
+    },
+    {
+      "tipo": "captura",
+      "start": 18.88,
+      "end": 21.1,
+      "src": "reels/cemex-ia/microsoft_titular.png",
+      "cabecera": "reels/cemex-ia/microsoft_cabecera.png",
+      "fuente": "Fuente: Microsoft, 12 feb 2026 · news.microsoft.com"
+    },
+    {
+      "tipo": "tarjeta",
+      "start": 21.14,
+      "end": 23.96,
+      "pildora": "LUCA Bot",
+      "titulo": "Agente de IA conectado a sus cifras financieras",
+      "fuente": "Fuente: Microsoft, 12 feb 2026 · news.microsoft.com"
+    },
+    {
+      "tipo": "personas",
+      "start": 24.0,
+      "end": 25.9,
+      "valor": "~100",
+      "etiqueta": "directivos",
+      "fuente": "Fuente: Microsoft, 12 feb 2026 · news.microsoft.com"
+    },
+    {
+      "tipo": "chat",
+      "start": 25.9,
+      "end": 29.42,
+      "pregunta": "¿Cómo van las ventas del mes?",
+      "respuesta": "Así van este mes:",
+      "en": 0.1
+    },
+    {
+      "tipo": "dosfrases",
+      "start": 29.46,
+      "end": 34.93,
+      "pildora": "El aprendizaje clave",
+      "a": "La IA no inventó nada",
+      "enA": 1.96,
+      "b": "usó datos que ya tenía",
+      "enB": 3.28
+    },
+    {
+      "tipo": "carpetas",
+      "start": 34.97,
+      "end": 40.38,
+      "titulo": "No necesitas ser CEMEX",
+      "items": [
+        {
+          "texto": "Datos de tus máquinas",
+          "en": 2.68
+        },
+        {
+          "texto": "Números de tu contabilidad",
+          "en": 4.02
+        }
+      ]
+    },
+    {
+      "tipo": "reloj",
+      "start": 40.41,
+      "end": 43.6,
+      "de": "3 días",
+      "a": "minutos",
+      "cambio": 2.0,
+      "texto": "1 pregunta",
+      "enTexto": 0.25
+    }
+  ],
+  "golpes": [
+    {
+      "tipo": "pregunta",
+      "start": 43.63,
+      "end": 46.033,
+      "texto": "¿Cuál sería la tuya?"
+    }
+  ],
+  "pasos": [
+    {
+      "start": 4.66,
+      "end": 16.98,
+      "n": 1
+    },
+    {
+      "start": 17.04,
+      "end": 29.42,
+      "n": 2
+    }
+  ],
+  "sfx": [],
+  "slug": "cemex-ia",
+  "duracion": 46.033,
+  "manuel": "reels/cemex-ia/manuel.mp4",
+  "cortes": [
+    4.584,
+    16.955,
+    23.916,
+    29.382,
+    34.892
+  ],
+  "palabras": [
+    {
+      "w": "CEMEX",
+      "start": 0.0,
+      "end": 0.6,
+      "prob": 0.792
+    },
+    {
+      "w": "ya",
+      "start": 0.6,
+      "end": 0.8,
+      "prob": 0.945
+    },
+    {
+      "w": "usa",
+      "start": 0.8,
+      "end": 0.98,
+      "prob": 0.95
+    },
+    {
+      "w": "IA",
+      "start": 0.98,
+      "end": 1.2,
+      "prob": 0.938
+    },
+    {
+      "w": "en",
+      "start": 1.2,
+      "end": 1.32,
+      "prob": 0.99
+    },
+    {
+      "w": "dos",
+      "start": 1.32,
+      "end": 1.54,
+      "prob": 0.975
+    },
+    {
+      "w": "lugares",
+      "start": 1.54,
+      "end": 1.8,
+      "prob": 0.997
+    },
+    {
+      "w": "que",
+      "start": 1.8,
+      "end": 2.06,
+      "prob": 0.993
+    },
+    {
+      "w": "no",
+      "start": 2.06,
+      "end": 2.18,
+      "prob": 0.999
+    },
+    {
+      "w": "te",
+      "start": 2.18,
+      "end": 2.28,
+      "prob": 0.998
+    },
+    {
+      "w": "imaginas,",
+      "start": 2.28,
+      "end": 2.7,
+      "prob": 0.996
+    },
+    {
+      "w": "el",
+      "start": 2.8,
+      "end": 2.98,
+      "prob": 0.999
+    },
+    {
+      "w": "horno",
+      "start": 2.98,
+      "end": 3.4,
+      "prob": 0.999
+    },
+    {
+      "w": "y",
+      "start": 3.4,
+      "end": 3.62,
+      "prob": 0.999
+    },
+    {
+      "w": "la",
+      "start": 3.62,
+      "end": 3.74,
+      "prob": 1.0
+    },
+    {
+      "w": "dirección.",
+      "start": 3.74,
+      "end": 4.16,
+      "prob": 1.0
+    },
+    {
+      "w": "El",
+      "start": 4.664,
+      "end": 4.844,
+      "prob": 0.997
+    },
+    {
+      "w": "primero",
+      "start": 4.844,
+      "end": 5.124,
+      "prob": 0.995
+    },
+    {
+      "w": "es",
+      "start": 5.124,
+      "end": 5.244,
+      "prob": 0.999
+    },
+    {
+      "w": "el",
+      "start": 5.244,
+      "end": 5.364,
+      "prob": 0.999
+    },
+    {
+      "w": "horno",
+      "start": 5.364,
+      "end": 5.664,
+      "prob": 1.0
+    },
+    {
+      "w": "donde",
+      "start": 5.664,
+      "end": 5.884,
+      "prob": 0.983
+    },
+    {
+      "w": "se",
+      "start": 5.884,
+      "end": 5.984,
+      "prob": 1.0
+    },
+    {
+      "w": "hace",
+      "start": 5.984,
+      "end": 6.124,
+      "prob": 0.998
+    },
+    {
+      "w": "el",
+      "start": 6.124,
+      "end": 6.284,
+      "prob": 0.999
+    },
+    {
+      "w": "clínker,",
+      "start": 6.284,
+      "end": 6.564,
+      "prob": 0.989
+    },
+    {
+      "w": "la",
+      "start": 6.744,
+      "end": 6.884,
+      "prob": 1.0
+    },
+    {
+      "w": "base",
+      "start": 6.884,
+      "end": 7.124,
+      "prob": 1.0
+    },
+    {
+      "w": "del",
+      "start": 7.124,
+      "end": 7.464,
+      "prob": 0.998
+    },
+    {
+      "w": "cemento.",
+      "start": 7.464,
+      "end": 7.984,
+      "prob": 1.0
+    },
+    {
+      "w": "CEMEX",
+      "start": 8.344,
+      "end": 8.824,
+      "prob": 0.998
+    },
+    {
+      "w": "usó",
+      "start": 8.824,
+      "end": 9.104,
+      "prob": 0.962
+    },
+    {
+      "w": "IA",
+      "start": 9.104,
+      "end": 9.384,
+      "prob": 1.0
+    },
+    {
+      "w": "para",
+      "start": 9.384,
+      "end": 9.564,
+      "prob": 1.0
+    },
+    {
+      "w": "ajustar",
+      "start": 9.564,
+      "end": 10.084,
+      "prob": 1.0
+    },
+    {
+      "w": "cómo",
+      "start": 10.084,
+      "end": 10.324,
+      "prob": 0.945
+    },
+    {
+      "w": "operan",
+      "start": 10.324,
+      "end": 10.724,
+      "prob": 0.993
+    },
+    {
+      "w": "sus",
+      "start": 10.724,
+      "end": 10.844,
+      "prob": 1.0
+    },
+    {
+      "w": "hornos",
+      "start": 10.844,
+      "end": 11.204,
+      "prob": 0.973
+    },
+    {
+      "w": "y",
+      "start": 11.204,
+      "end": 11.344,
+      "prob": 0.784
+    },
+    {
+      "w": "la",
+      "start": 11.344,
+      "end": 11.484,
+      "prob": 1.0
+    },
+    {
+      "w": "producción",
+      "start": 11.484,
+      "end": 11.804,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 11.804,
+      "end": 12.044,
+      "prob": 0.996
+    },
+    {
+      "w": "clínker",
+      "start": 12.044,
+      "end": 12.304,
+      "prob": 0.996
+    },
+    {
+      "w": "subió",
+      "start": 12.304,
+      "end": 12.784,
+      "prob": 1.0
+    },
+    {
+      "w": "un",
+      "start": 12.784,
+      "end": 13.144,
+      "prob": 1.0
+    },
+    {
+      "w": "7%.",
+      "start": 13.144,
+      "end": 14.084,
+      "prob": 0.831
+    },
+    {
+      "w": "Y",
+      "start": 14.664,
+      "end": 14.844,
+      "prob": 0.999
+    },
+    {
+      "w": "todo",
+      "start": 14.844,
+      "end": 15.044,
+      "prob": 1.0
+    },
+    {
+      "w": "esto",
+      "start": 15.044,
+      "end": 15.344,
+      "prob": 1.0
+    },
+    {
+      "w": "sin",
+      "start": 15.344,
+      "end": 15.544,
+      "prob": 1.0
+    },
+    {
+      "w": "invertir",
+      "start": 15.544,
+      "end": 16.004,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 16.004,
+      "end": 16.124,
+      "prob": 1.0
+    },
+    {
+      "w": "equipo",
+      "start": 16.124,
+      "end": 16.304,
+      "prob": 1.0
+    },
+    {
+      "w": "nuevo.",
+      "start": 16.304,
+      "end": 16.624,
+      "prob": 1.0
+    },
+    {
+      "w": "Y",
+      "start": 17.035,
+      "end": 17.215,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 17.215,
+      "end": 17.335,
+      "prob": 1.0
+    },
+    {
+      "w": "segundo",
+      "start": 17.335,
+      "end": 17.595,
+      "prob": 1.0
+    },
+    {
+      "w": "tiene",
+      "start": 17.595,
+      "end": 17.935,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 17.935,
+      "end": 18.115,
+      "prob": 1.0
+    },
+    {
+      "w": "ver",
+      "start": 18.115,
+      "end": 18.235,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 18.235,
+      "end": 18.395,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 18.395,
+      "end": 18.495,
+      "prob": 1.0
+    },
+    {
+      "w": "dirección.",
+      "start": 18.495,
+      "end": 18.855,
+      "prob": 1.0
+    },
+    {
+      "w": "En",
+      "start": 18.875,
+      "end": 19.135,
+      "prob": 1.0
+    },
+    {
+      "w": "febrero",
+      "start": 19.135,
+      "end": 19.635,
+      "prob": 1.0
+    },
+    {
+      "w": "CEMEX",
+      "start": 19.635,
+      "end": 20.055,
+      "prob": 0.768
+    },
+    {
+      "w": "presentó",
+      "start": 20.055,
+      "end": 20.535,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 20.535,
+      "end": 20.595,
+      "prob": 0.9
+    },
+    {
+      "w": "LUCA Bot,",
+      "start": 20.595,
+      "end": 21.015,
+      "prob": 0.748
+    },
+    {
+      "w": "un",
+      "start": 21.135,
+      "end": 21.295,
+      "prob": 0.999
+    },
+    {
+      "w": "agente",
+      "start": 21.295,
+      "end": 21.735,
+      "prob": 1.0
+    },
+    {
+      "w": "entrenado",
+      "start": 21.735,
+      "end": 22.115,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 22.115,
+      "end": 22.295,
+      "prob": 1.0
+    },
+    {
+      "w": "sus",
+      "start": 22.295,
+      "end": 22.435,
+      "prob": 1.0
+    },
+    {
+      "w": "cifras",
+      "start": 22.435,
+      "end": 22.755,
+      "prob": 1.0
+    },
+    {
+      "w": "financieras.",
+      "start": 22.755,
+      "end": 23.355,
+      "prob": 1.0
+    },
+    {
+      "w": "Unos",
+      "start": 23.996,
+      "end": 24.436,
+      "prob": 0.79
+    },
+    {
+      "w": "100",
+      "start": 24.436,
+      "end": 24.616,
+      "prob": 0.95
+    },
+    {
+      "w": "directivos",
+      "start": 24.616,
+      "end": 25.196,
+      "prob": 0.999
+    },
+    {
+      "w": "ya",
+      "start": 25.196,
+      "end": 25.356,
+      "prob": 0.973
+    },
+    {
+      "w": "le",
+      "start": 25.356,
+      "end": 25.436,
+      "prob": 0.996
+    },
+    {
+      "w": "preguntan",
+      "start": 25.436,
+      "end": 25.916,
+      "prob": 0.998
+    },
+    {
+      "w": "sus",
+      "start": 25.916,
+      "end": 26.036,
+      "prob": 0.993
+    },
+    {
+      "w": "números",
+      "start": 26.036,
+      "end": 26.336,
+      "prob": 0.988
+    },
+    {
+      "w": "directos",
+      "start": 26.336,
+      "end": 26.816,
+      "prob": 0.708
+    },
+    {
+      "w": "y",
+      "start": 26.816,
+      "end": 26.956,
+      "prob": 0.922
+    },
+    {
+      "w": "cada",
+      "start": 26.956,
+      "end": 27.136,
+      "prob": 0.994
+    },
+    {
+      "w": "quien",
+      "start": 27.136,
+      "end": 27.436,
+      "prob": 0.901
+    },
+    {
+      "w": "solo",
+      "start": 27.436,
+      "end": 27.816,
+      "prob": 0.848
+    },
+    {
+      "w": "ve",
+      "start": 27.816,
+      "end": 27.996,
+      "prob": 0.996
+    },
+    {
+      "w": "la",
+      "start": 27.996,
+      "end": 28.156,
+      "prob": 0.996
+    },
+    {
+      "w": "información",
+      "start": 28.156,
+      "end": 28.376,
+      "prob": 0.998
+    },
+    {
+      "w": "que",
+      "start": 28.376,
+      "end": 28.776,
+      "prob": 0.996
+    },
+    {
+      "w": "le",
+      "start": 28.776,
+      "end": 28.876,
+      "prob": 0.995
+    },
+    {
+      "w": "toca.",
+      "start": 28.876,
+      "end": 29.136,
+      "prob": 0.999
+    },
+    {
+      "w": "Y",
+      "start": 29.462,
+      "end": 29.642,
+      "prob": 0.843
+    },
+    {
+      "w": "el",
+      "start": 29.642,
+      "end": 29.682,
+      "prob": 0.997
+    },
+    {
+      "w": "aprendizaje",
+      "start": 29.682,
+      "end": 30.162,
+      "prob": 1.0
+    },
+    {
+      "w": "clave",
+      "start": 30.162,
+      "end": 30.542,
+      "prob": 0.999
+    },
+    {
+      "w": "es",
+      "start": 30.542,
+      "end": 30.722,
+      "prob": 0.992
+    },
+    {
+      "w": "que",
+      "start": 30.722,
+      "end": 30.822,
+      "prob": 0.999
+    },
+    {
+      "w": "en",
+      "start": 30.822,
+      "end": 30.942,
+      "prob": 0.987
+    },
+    {
+      "w": "los",
+      "start": 30.942,
+      "end": 30.982,
+      "prob": 0.998
+    },
+    {
+      "w": "dos",
+      "start": 30.982,
+      "end": 31.122,
+      "prob": 0.96
+    },
+    {
+      "w": "casos",
+      "start": 31.122,
+      "end": 31.422,
+      "prob": 0.999
+    },
+    {
+      "w": "la",
+      "start": 31.422,
+      "end": 31.742,
+      "prob": 0.885
+    },
+    {
+      "w": "IA",
+      "start": 31.742,
+      "end": 31.962,
+      "prob": 0.969
+    },
+    {
+      "w": "no",
+      "start": 31.962,
+      "end": 32.082,
+      "prob": 0.998
+    },
+    {
+      "w": "inventó",
+      "start": 32.082,
+      "end": 32.482,
+      "prob": 0.996
+    },
+    {
+      "w": "nada,",
+      "start": 32.482,
+      "end": 32.602,
+      "prob": 0.999
+    },
+    {
+      "w": "usó",
+      "start": 32.742,
+      "end": 33.082,
+      "prob": 0.992
+    },
+    {
+      "w": "datos",
+      "start": 33.082,
+      "end": 33.342,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 33.342,
+      "end": 33.662,
+      "prob": 0.999
+    },
+    {
+      "w": "CEMEX",
+      "start": 33.662,
+      "end": 33.982,
+      "prob": 0.878
+    },
+    {
+      "w": "ya",
+      "start": 33.982,
+      "end": 34.182,
+      "prob": 0.998
+    },
+    {
+      "w": "tenía.",
+      "start": 34.182,
+      "end": 34.542,
+      "prob": 0.999
+    },
+    {
+      "w": "Y",
+      "start": 34.972,
+      "end": 35.152,
+      "prob": 0.998
+    },
+    {
+      "w": "tú",
+      "start": 35.152,
+      "end": 35.312,
+      "prob": 0.952
+    },
+    {
+      "w": "no",
+      "start": 35.312,
+      "end": 35.432,
+      "prob": 1.0
+    },
+    {
+      "w": "necesitas",
+      "start": 35.432,
+      "end": 35.712,
+      "prob": 0.999
+    },
+    {
+      "w": "ser",
+      "start": 35.712,
+      "end": 35.792,
+      "prob": 0.903
+    },
+    {
+      "w": "CEMEX",
+      "start": 35.792,
+      "end": 36.092,
+      "prob": 0.999
+    },
+    {
+      "w": "para",
+      "start": 36.092,
+      "end": 36.252,
+      "prob": 1.0
+    },
+    {
+      "w": "hacer",
+      "start": 36.252,
+      "end": 36.432,
+      "prob": 0.998
+    },
+    {
+      "w": "esto,",
+      "start": 36.432,
+      "end": 36.672,
+      "prob": 0.999
+    },
+    {
+      "w": "tu",
+      "start": 36.752,
+      "end": 36.932,
+      "prob": 1.0
+    },
+    {
+      "w": "planta",
+      "start": 36.932,
+      "end": 37.372,
+      "prob": 0.998
+    },
+    {
+      "w": "ya",
+      "start": 37.372,
+      "end": 37.432,
+      "prob": 1.0
+    },
+    {
+      "w": "tiene",
+      "start": 37.432,
+      "end": 37.652,
+      "prob": 1.0
+    },
+    {
+      "w": "datos",
+      "start": 37.652,
+      "end": 37.972,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 37.972,
+      "end": 38.132,
+      "prob": 1.0
+    },
+    {
+      "w": "tus",
+      "start": 38.132,
+      "end": 38.272,
+      "prob": 0.999
+    },
+    {
+      "w": "máquinas",
+      "start": 38.272,
+      "end": 38.812,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 38.812,
+      "end": 38.932,
+      "prob": 0.995
+    },
+    {
+      "w": "tu",
+      "start": 38.932,
+      "end": 38.992,
+      "prob": 0.998
+    },
+    {
+      "w": "contabilidad",
+      "start": 38.992,
+      "end": 39.612,
+      "prob": 0.997
+    },
+    {
+      "w": "ya",
+      "start": 39.612,
+      "end": 39.812,
+      "prob": 0.998
+    },
+    {
+      "w": "tiene",
+      "start": 39.812,
+      "end": 40.032,
+      "prob": 0.991
+    },
+    {
+      "w": "números.",
+      "start": 40.032,
+      "end": 40.292,
+      "prob": 0.999
+    },
+    {
+      "w": "Empieza",
+      "start": 40.412,
+      "end": 40.812,
+      "prob": 0.999
+    },
+    {
+      "w": "por",
+      "start": 40.812,
+      "end": 40.992,
+      "prob": 0.999
+    },
+    {
+      "w": "una",
+      "start": 40.992,
+      "end": 41.132,
+      "prob": 1.0
+    },
+    {
+      "w": "pregunta",
+      "start": 41.132,
+      "end": 41.452,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 41.452,
+      "end": 41.852,
+      "prob": 0.999
+    },
+    {
+      "w": "hoy",
+      "start": 41.852,
+      "end": 42.012,
+      "prob": 1.0
+    },
+    {
+      "w": "tarda",
+      "start": 42.012,
+      "end": 42.292,
+      "prob": 0.942
+    },
+    {
+      "w": "días",
+      "start": 42.292,
+      "end": 42.532,
+      "prob": 0.998
+    },
+    {
+      "w": "en",
+      "start": 42.712,
+      "end": 42.892,
+      "prob": 1.0
+    },
+    {
+      "w": "contestar.",
+      "start": 42.892,
+      "end": 43.392,
+      "prob": 1.0
+    },
+    {
+      "w": "¿Cuál",
+      "start": 43.632,
+      "end": 44.072,
+      "prob": 1.0
+    },
+    {
+      "w": "sería",
+      "start": 44.072,
+      "end": 44.232,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 44.232,
+      "end": 44.392,
+      "prob": 1.0
+    },
+    {
+      "w": "tuya?",
+      "start": 44.392,
+      "end": 44.652,
+      "prob": 1.0
+    },
+    {
+      "w": "Te",
+      "start": 44.732,
+      "end": 45.052,
+      "prob": 0.998
+    },
+    {
+      "w": "leo",
+      "start": 45.052,
+      "end": 45.332,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 45.332,
+      "end": 45.412,
+      "prob": 1.0
+    },
+    {
+      "w": "los",
+      "start": 45.412,
+      "end": 45.472,
+      "prob": 1.0
+    },
+    {
+      "w": "comentarios.",
+      "start": 45.472,
+      "end": 45.792,
+      "prob": 1.0
+    }
+  ],
+  "subs": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "words": [
+        {
+          "w": "CEMEX",
+          "start": 0.0
+        },
+        {
+          "w": "ya",
+          "start": 0.6
+        },
+        {
+          "w": "usa",
+          "start": 0.8
+        },
+        {
+          "w": "IA",
+          "start": 0.98,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 1.2,
+      "end": 1.8,
+      "words": [
+        {
+          "w": "en",
+          "start": 1.2
+        },
+        {
+          "w": "dos",
+          "start": 1.32,
+          "key": true
+        },
+        {
+          "w": "lugares",
+          "start": 1.54
+        }
+      ]
+    },
+    {
+      "start": 1.8,
+      "end": 2.8,
+      "words": [
+        {
+          "w": "que",
+          "start": 1.8
+        },
+        {
+          "w": "no",
+          "start": 2.06
+        },
+        {
+          "w": "te",
+          "start": 2.18
+        },
+        {
+          "w": "imaginas",
+          "start": 2.28,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 2.8,
+      "end": 4.664,
+      "words": [
+        {
+          "w": "el",
+          "start": 2.8
+        },
+        {
+          "w": "horno",
+          "start": 2.98,
+          "key": true
+        },
+        {
+          "w": "y",
+          "start": 3.4
+        },
+        {
+          "w": "la",
+          "start": 3.62
+        },
+        {
+          "w": "dirección",
+          "start": 3.74,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 4.664,
+      "end": 5.664,
+      "words": [
+        {
+          "w": "El",
+          "start": 4.664
+        },
+        {
+          "w": "primero",
+          "start": 4.844
+        },
+        {
+          "w": "es",
+          "start": 5.124
+        },
+        {
+          "w": "el",
+          "start": 5.244
+        },
+        {
+          "w": "horno",
+          "start": 5.364,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 5.664,
+      "end": 6.124,
+      "words": [
+        {
+          "w": "donde",
+          "start": 5.664
+        },
+        {
+          "w": "se",
+          "start": 5.884
+        },
+        {
+          "w": "hace",
+          "start": 5.984
+        }
+      ]
+    },
+    {
+      "start": 6.124,
+      "end": 6.744,
+      "words": [
+        {
+          "w": "el",
+          "start": 6.124
+        },
+        {
+          "w": "clínker",
+          "start": 6.284,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 6.744,
+      "end": 8.344,
+      "words": [
+        {
+          "w": "la",
+          "start": 6.744
+        },
+        {
+          "w": "base",
+          "start": 6.884,
+          "key": true
+        },
+        {
+          "w": "del",
+          "start": 7.124
+        },
+        {
+          "w": "cemento",
+          "start": 7.464
+        }
+      ]
+    },
+    {
+      "start": 8.344,
+      "end": 9.384,
+      "words": [
+        {
+          "w": "CEMEX",
+          "start": 8.344
+        },
+        {
+          "w": "usó",
+          "start": 8.824
+        },
+        {
+          "w": "IA",
+          "start": 9.104,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 9.384,
+      "end": 10.324,
+      "words": [
+        {
+          "w": "para",
+          "start": 9.384
+        },
+        {
+          "w": "ajustar",
+          "start": 9.564,
+          "key": true
+        },
+        {
+          "w": "cómo",
+          "start": 10.084
+        }
+      ]
+    },
+    {
+      "start": 10.324,
+      "end": 11.204,
+      "words": [
+        {
+          "w": "operan",
+          "start": 10.324
+        },
+        {
+          "w": "sus",
+          "start": 10.724
+        },
+        {
+          "w": "hornos",
+          "start": 10.844,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 11.204,
+      "end": 11.804,
+      "words": [
+        {
+          "w": "y",
+          "start": 11.204
+        },
+        {
+          "w": "la",
+          "start": 11.344
+        },
+        {
+          "w": "producción",
+          "start": 11.484,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 11.804,
+      "end": 12.784,
+      "words": [
+        {
+          "w": "de",
+          "start": 11.804
+        },
+        {
+          "w": "clínker",
+          "start": 12.044
+        },
+        {
+          "w": "subió",
+          "start": 12.304,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 12.784,
+      "end": 14.664,
+      "words": [
+        {
+          "w": "un",
+          "start": 12.784
+        },
+        {
+          "w": "7%",
+          "start": 13.144,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 14.664,
+      "end": 16.004,
+      "words": [
+        {
+          "w": "Y",
+          "start": 14.664
+        },
+        {
+          "w": "todo",
+          "start": 14.844
+        },
+        {
+          "w": "esto",
+          "start": 15.044
+        },
+        {
+          "w": "sin",
+          "start": 15.344
+        },
+        {
+          "w": "invertir",
+          "start": 15.544,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 16.004,
+      "end": 17.035,
+      "words": [
+        {
+          "w": "en",
+          "start": 16.004
+        },
+        {
+          "w": "equipo",
+          "start": 16.124,
+          "key": true
+        },
+        {
+          "w": "nuevo",
+          "start": 16.304,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 17.035,
+      "end": 17.595,
+      "words": [
+        {
+          "w": "Y",
+          "start": 17.035
+        },
+        {
+          "w": "el",
+          "start": 17.215
+        },
+        {
+          "w": "segundo",
+          "start": 17.335,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 17.595,
+      "end": 18.235,
+      "words": [
+        {
+          "w": "tiene",
+          "start": 17.595
+        },
+        {
+          "w": "que",
+          "start": 17.935
+        },
+        {
+          "w": "ver",
+          "start": 18.115
+        }
+      ]
+    },
+    {
+      "start": 18.235,
+      "end": 18.875,
+      "words": [
+        {
+          "w": "con",
+          "start": 18.235
+        },
+        {
+          "w": "la",
+          "start": 18.395
+        },
+        {
+          "w": "dirección",
+          "start": 18.495,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 18.875,
+      "end": 20.055,
+      "words": [
+        {
+          "w": "En",
+          "start": 18.875
+        },
+        {
+          "w": "febrero",
+          "start": 19.135,
+          "key": true
+        },
+        {
+          "w": "CEMEX",
+          "start": 19.635
+        }
+      ]
+    },
+    {
+      "start": 20.055,
+      "end": 21.135,
+      "words": [
+        {
+          "w": "presentó",
+          "start": 20.055
+        },
+        {
+          "w": "el",
+          "start": 20.535
+        },
+        {
+          "w": "LUCA Bot",
+          "start": 20.595,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 21.135,
+      "end": 22.115,
+      "words": [
+        {
+          "w": "un",
+          "start": 21.135
+        },
+        {
+          "w": "agente",
+          "start": 21.295,
+          "key": true
+        },
+        {
+          "w": "entrenado",
+          "start": 21.735
+        }
+      ]
+    },
+    {
+      "start": 22.115,
+      "end": 22.755,
+      "words": [
+        {
+          "w": "con",
+          "start": 22.115
+        },
+        {
+          "w": "sus",
+          "start": 22.295
+        },
+        {
+          "w": "cifras",
+          "start": 22.435,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 22.755,
+      "end": 23.605,
+      "words": [
+        {
+          "w": "financieras",
+          "start": 22.755,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 23.996,
+      "end": 25.196,
+      "words": [
+        {
+          "w": "Unos",
+          "start": 23.996
+        },
+        {
+          "w": "100",
+          "start": 24.436,
+          "key": true
+        },
+        {
+          "w": "directivos",
+          "start": 24.616
+        }
+      ]
+    },
+    {
+      "start": 25.196,
+      "end": 25.916,
+      "words": [
+        {
+          "w": "ya",
+          "start": 25.196
+        },
+        {
+          "w": "le",
+          "start": 25.356
+        },
+        {
+          "w": "preguntan",
+          "start": 25.436,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 25.916,
+      "end": 26.816,
+      "words": [
+        {
+          "w": "sus",
+          "start": 25.916
+        },
+        {
+          "w": "números",
+          "start": 26.036,
+          "key": true
+        },
+        {
+          "w": "directos",
+          "start": 26.336
+        }
+      ]
+    },
+    {
+      "start": 26.816,
+      "end": 27.436,
+      "words": [
+        {
+          "w": "y",
+          "start": 26.816
+        },
+        {
+          "w": "cada",
+          "start": 26.956
+        },
+        {
+          "w": "quien",
+          "start": 27.136
+        }
+      ]
+    },
+    {
+      "start": 27.436,
+      "end": 28.376,
+      "words": [
+        {
+          "w": "solo",
+          "start": 27.436
+        },
+        {
+          "w": "ve",
+          "start": 27.816
+        },
+        {
+          "w": "la",
+          "start": 27.996
+        },
+        {
+          "w": "información",
+          "start": 28.156,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 28.376,
+      "end": 29.462,
+      "words": [
+        {
+          "w": "que",
+          "start": 28.376
+        },
+        {
+          "w": "le",
+          "start": 28.776
+        },
+        {
+          "w": "toca",
+          "start": 28.876
+        }
+      ]
+    },
+    {
+      "start": 29.462,
+      "end": 30.542,
+      "words": [
+        {
+          "w": "Y",
+          "start": 29.462
+        },
+        {
+          "w": "el",
+          "start": 29.642
+        },
+        {
+          "w": "aprendizaje",
+          "start": 29.682,
+          "key": true
+        },
+        {
+          "w": "clave",
+          "start": 30.162
+        }
+      ]
+    },
+    {
+      "start": 30.542,
+      "end": 30.822,
+      "words": [
+        {
+          "w": "es",
+          "start": 30.542
+        },
+        {
+          "w": "que",
+          "start": 30.722
+        }
+      ]
+    },
+    {
+      "start": 30.822,
+      "end": 31.422,
+      "words": [
+        {
+          "w": "en",
+          "start": 30.822
+        },
+        {
+          "w": "los",
+          "start": 30.942
+        },
+        {
+          "w": "dos",
+          "start": 30.982
+        },
+        {
+          "w": "casos",
+          "start": 31.122,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 31.422,
+      "end": 32.742,
+      "words": [
+        {
+          "w": "la",
+          "start": 31.422
+        },
+        {
+          "w": "IA",
+          "start": 31.742
+        },
+        {
+          "w": "no",
+          "start": 31.962
+        },
+        {
+          "w": "inventó",
+          "start": 32.082,
+          "key": true
+        },
+        {
+          "w": "nada",
+          "start": 32.482
+        }
+      ]
+    },
+    {
+      "start": 32.742,
+      "end": 33.342,
+      "words": [
+        {
+          "w": "usó",
+          "start": 32.742
+        },
+        {
+          "w": "datos",
+          "start": 33.082,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 33.342,
+      "end": 34.972,
+      "words": [
+        {
+          "w": "que",
+          "start": 33.342
+        },
+        {
+          "w": "CEMEX",
+          "start": 33.662
+        },
+        {
+          "w": "ya",
+          "start": 33.982
+        },
+        {
+          "w": "tenía",
+          "start": 34.182,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 34.972,
+      "end": 35.712,
+      "words": [
+        {
+          "w": "Y",
+          "start": 34.972
+        },
+        {
+          "w": "tú",
+          "start": 35.152
+        },
+        {
+          "w": "no",
+          "start": 35.312
+        },
+        {
+          "w": "necesitas",
+          "start": 35.432,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 35.712,
+      "end": 36.092,
+      "words": [
+        {
+          "w": "ser",
+          "start": 35.712
+        },
+        {
+          "w": "CEMEX",
+          "start": 35.792,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 36.092,
+      "end": 36.752,
+      "words": [
+        {
+          "w": "para",
+          "start": 36.092
+        },
+        {
+          "w": "hacer",
+          "start": 36.252
+        },
+        {
+          "w": "esto",
+          "start": 36.432
+        }
+      ]
+    },
+    {
+      "start": 36.752,
+      "end": 37.972,
+      "words": [
+        {
+          "w": "tu",
+          "start": 36.752
+        },
+        {
+          "w": "planta",
+          "start": 36.932
+        },
+        {
+          "w": "ya",
+          "start": 37.372
+        },
+        {
+          "w": "tiene",
+          "start": 37.432
+        },
+        {
+          "w": "datos",
+          "start": 37.652,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 37.972,
+      "end": 38.812,
+      "words": [
+        {
+          "w": "de",
+          "start": 37.972
+        },
+        {
+          "w": "tus",
+          "start": 38.132
+        },
+        {
+          "w": "máquinas",
+          "start": 38.272,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 38.812,
+      "end": 39.612,
+      "words": [
+        {
+          "w": "y",
+          "start": 38.812
+        },
+        {
+          "w": "tu",
+          "start": 38.932
+        },
+        {
+          "w": "contabilidad",
+          "start": 38.992,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 39.612,
+      "end": 40.412,
+      "words": [
+        {
+          "w": "ya",
+          "start": 39.612
+        },
+        {
+          "w": "tiene",
+          "start": 39.812
+        },
+        {
+          "w": "números",
+          "start": 40.032,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 40.412,
+      "end": 41.452,
+      "words": [
+        {
+          "w": "Empieza",
+          "start": 40.412
+        },
+        {
+          "w": "por",
+          "start": 40.812
+        },
+        {
+          "w": "una",
+          "start": 40.992
+        },
+        {
+          "w": "pregunta",
+          "start": 41.132,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 41.452,
+      "end": 42.712,
+      "words": [
+        {
+          "w": "que",
+          "start": 41.452
+        },
+        {
+          "w": "hoy",
+          "start": 41.852
+        },
+        {
+          "w": "tarda",
+          "start": 42.012
+        },
+        {
+          "w": "días",
+          "start": 42.292,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 42.712,
+      "end": 43.632,
+      "words": [
+        {
+          "w": "en",
+          "start": 42.712
+        },
+        {
+          "w": "contestar",
+          "start": 42.892,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 43.632,
+      "end": 44.732,
+      "words": [
+        {
+          "w": "¿Cuál",
+          "start": 43.632
+        },
+        {
+          "w": "sería",
+          "start": 44.072
+        },
+        {
+          "w": "la",
+          "start": 44.232
+        },
+        {
+          "w": "tuya?",
+          "start": 44.392
+        }
+      ]
+    },
+    {
+      "start": 44.732,
+      "end": 46.042,
+      "words": [
+        {
+          "w": "Te",
+          "start": 44.732
+        },
+        {
+          "w": "leo",
+          "start": 45.052
+        },
+        {
+          "w": "en",
+          "start": 45.332
+        },
+        {
+          "w": "los",
+          "start": 45.412
+        },
+        {
+          "w": "comentarios",
+          "start": 45.472,
+          "key": true
+        }
+      ]
+    }
+  ],
+  "caraYFuente": 0.53,
+  "nombres": [
+    "T1_B1_logo_cemex",
+    "T1_B2_horno_direccion",
+    "T2_B3_horno_clinker",
+    "T2_B4_titular_cemnet",
+    "T2_B5_7pct_clinker",
+    "T3_B6a_direccion",
+    "T3_B6_titular_microsoft",
+    "T3_B6b_luca_bot",
+    "T3_B8_100_directivos",
+    "T3_B7_chat_ventas",
+    "T4_B9_aprendizaje",
+    "T5_B10_carpetas",
+    "T5_B11_reloj"
+  ],
+  "whoosh": [
+    4.66,
+    18.88,
+    34.97
+  ],
+  "portada": {
+    "frase": "CEMEX ya usa IA en dos lugares que no te imaginas",
+    "cuadro": 10.0
+  }
+}
