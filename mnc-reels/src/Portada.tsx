@@ -1,8 +1,8 @@
 import React from "react";
-import { AbsoluteFill, OffthreadVideo, staticFile } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, staticFile } from "remotion";
 import { theme } from "./theme";
 import type { Reel } from "./reel/types";
-import { ConIA } from "./components/Base";
+import { ConIA, Pildora } from "./components/Base";
 
 const { color, font, layout } = theme;
 
@@ -38,7 +38,7 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
       <div
         style={{
           position: "absolute",
-          top: 260,
+          top: 290,
           left: 70,
           right: 70,
           textAlign: "center",
@@ -49,8 +49,29 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
           color: color.negro,
         }}
       >
-        <ConIA texto={frase} />
+        {(() => {
+          const r = reel.portada?.resaltar;
+          if (!r || !frase.includes(r)) return <ConIA texto={frase} />;
+          const [x, y] = frase.split(r);
+          return (
+            <>
+              <ConIA texto={x} />
+              <span style={{ color: color.naranja }}>{r}</span>
+              <ConIA texto={y} />
+            </>
+          );
+        })()}
       </div>
+      {reel.portada?.imagen ? (
+        <div style={{ position: "absolute", right: 50, top: 880, width: 300, height: 300, borderRadius: 999, background: color.blanco, border: "5px solid #141414", display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
+          <Img src={staticFile(reel.portada.imagen)} style={{ width: "86%", height: "86%", objectFit: "contain" }} />
+        </div>
+      ) : null}
+      {reel.portada?.pildora ? (
+        <div style={{ position: "absolute", top: 180, left: 0, right: 0, textAlign: "center" }}>
+          <Pildora tono="negro" style={{ fontSize: 40, padding: "14px 36px" }}>{reel.portada.pildora}</Pildora>
+        </div>
+      ) : null}
     </AbsoluteFill>
   );
 };

@@ -1,0 +1,4009 @@
+{
+  "broll": [
+    {
+      "tipo": "imagen",
+      "start": 0.0,
+      "end": 2.76,
+      "src": "reels/neuralink/n1_implante.webp",
+      "fit": "contain",
+      "pad": 24,
+      "zoom": [
+        1,
+        1.06
+      ],
+      "etiqueta": "Implante N1 · Neuralink",
+      "fuente": "Fuente: Neuralink · neuralink.com"
+    },
+    {
+      "tipo": "custom",
+      "id": "aprobado",
+      "start": 2.78,
+      "end": 5.5,
+      "m": [
+        0.3,
+        1.46
+      ]
+    },
+    {
+      "tipo": "imagen",
+      "start": 5.52,
+      "end": 8.28,
+      "src": "reels/neuralink/link_pivotal.jpg",
+      "fit": "contain",
+      "pad": 40,
+      "zoom": [
+        1,
+        1.04
+      ],
+      "fuente": "Fuente: Neuralink, 25 nov 2026 · neuralink.com"
+    },
+    {
+      "tipo": "custom",
+      "id": "fda",
+      "start": 8.3,
+      "end": 12.04,
+      "m": [
+        0.6,
+        2.28
+      ],
+      "fuente": "Fuente: Neuralink, 25 nov 2026 · neuralink.com"
+    },
+    {
+      "tipo": "custom",
+      "id": "pasos3",
+      "start": 12.06,
+      "end": 16.66,
+      "m": [
+        0.1,
+        0.56,
+        3.12
+      ],
+      "fuente": "Fuente: Neuralink, 25 nov 2026 · neuralink.com"
+    },
+    {
+      "tipo": "imagen",
+      "start": 16.68,
+      "end": 19.46,
+      "src": "reels/neuralink/n1_implante.webp",
+      "fit": "cover",
+      "zoom": [
+        1.25,
+        1.45
+      ],
+      "foco": [
+        45,
+        30
+      ],
+      "etiqueta": "Implante cerebral",
+      "fuente": "Fuente: Neuralink · neuralink.com"
+    },
+    {
+      "tipo": "custom",
+      "id": "sello",
+      "start": 19.48,
+      "end": 21.4,
+      "m": [
+        0.8
+      ]
+    },
+    {
+      "tipo": "custom",
+      "id": "craneo",
+      "start": 21.42,
+      "end": 25.1,
+      "m": [
+        0.34,
+        1.76,
+        2.66
+      ],
+      "fuente": "Fuente: Neuralink vía NPR, 30 ene 2024"
+    },
+    {
+      "tipo": "imagen",
+      "start": 25.12,
+      "end": 27.2,
+      "src": "reels/neuralink/robot_r1.webp",
+      "fit": "contain",
+      "pad": 20,
+      "zoom": [
+        1,
+        1.08
+      ],
+      "etiqueta": "Robot R1 · Neuralink",
+      "fuente": "Fuente: Neuralink · neuralink.com"
+    },
+    {
+      "tipo": "custom",
+      "id": "hilos",
+      "start": 27.2,
+      "end": 31.24,
+      "m": [
+        1.5
+      ],
+      "fuente": "Fuente: Neuralink vía NPR, 30 ene 2024"
+    },
+    {
+      "tipo": "custom",
+      "id": "cerebroCursor",
+      "start": 31.26,
+      "end": 34.68,
+      "m": [
+        1.5,
+        2.3
+      ],
+      "fuente": "Fuente: Neuralink vía NPR"
+    },
+    {
+      "tipo": "video",
+      "start": 34.7,
+      "end": 37.42,
+      "src": "reels/neuralink/cursor.mp4",
+      "desde": 1.6,
+      "fuente": "Video: Neuralink, 25 nov 2026 · neuralink.com"
+    },
+    {
+      "tipo": "custom",
+      "id": "paralisis",
+      "start": 37.44,
+      "end": 44.04,
+      "m": [
+        2.08,
+        4.08,
+        5.2
+      ],
+      "fuente": "Fuente: Neuralink, 25 nov 2026 · neuralink.com"
+    },
+    {
+      "tipo": "custom",
+      "id": "dispositivos",
+      "start": 44.06,
+      "end": 48.08,
+      "m": [
+        1.74,
+        2.3,
+        3.38
+      ],
+      "fuente": "Fuente: Neuralink, 25 nov 2026 · neuralink.com"
+    },
+    {
+      "tipo": "video",
+      "start": 48.1,
+      "end": 54.06,
+      "src": "reels/neuralink/brad.mp4",
+      "desde": 0,
+      "fuente": "Video: Brad Smith · Neuralink (neuralink.com)"
+    },
+    {
+      "tipo": "custom",
+      "id": "citaBrad",
+      "start": 54.08,
+      "end": 59.08,
+      "m": [
+        0.94,
+        0.3
+      ],
+      "fuente": "Fuente: ALS News Today, 2025 / Engadget, 2026"
+    },
+    {
+      "tipo": "custom",
+      "id": "timeline",
+      "start": 61.04,
+      "end": 66.22,
+      "m": [
+        1.04,
+        2.7,
+        3.9
+      ],
+      "fuente": "Fuente: Neuralink, 25 nov 2026 · CASRAI"
+    },
+    {
+      "tipo": "custom",
+      "id": "contador30",
+      "start": 66.24,
+      "end": 71.98,
+      "m": [
+        1.3,
+        2.22,
+        3.18
+      ],
+      "fuente": "Fuente: Neuralink, 25 nov 2026 · neuralink.com"
+    },
+    {
+      "tipo": "custom",
+      "id": "multitud",
+      "start": 72.0,
+      "end": 78.4,
+      "m": [
+        2.44,
+        3.98,
+        5.46
+      ]
+    },
+    {
+      "tipo": "custom",
+      "id": "diana",
+      "start": 78.42,
+      "end": 84.4,
+      "m": [
+        2.76,
+        4.08,
+        1.88
+      ]
+    }
+  ],
+  "golpes": [
+    {
+      "tipo": "frase",
+      "start": 59.1,
+      "end": 61.02,
+      "arriba": "Esto me voló",
+      "grande": "la cabeza"
+    },
+    {
+      "tipo": "cierre",
+      "start": 84.42,
+      "end": 89.0
+    }
+  ],
+  "pasos": [],
+  "sfx": [],
+  "slug": "neuralink",
+  "duracion": 89.0,
+  "manuel": "reels/neuralink/manuel.mp4",
+  "cortes": [
+    11.98,
+    19.4,
+    44.0,
+    54.004
+  ],
+  "palabras": [
+    {
+      "w": "Neuralink,",
+      "start": 0.0,
+      "end": 0.76,
+      "prob": 0.997
+    },
+    {
+      "w": "la",
+      "start": 0.86,
+      "end": 0.98,
+      "prob": 0.999
+    },
+    {
+      "w": "empresa",
+      "start": 0.98,
+      "end": 1.22,
+      "prob": 0.999
+    },
+    {
+      "w": "de",
+      "start": 1.22,
+      "end": 1.4,
+      "prob": 0.985
+    },
+    {
+      "w": "Elon",
+      "start": 1.4,
+      "end": 1.5,
+      "prob": 0.996
+    },
+    {
+      "w": "Musk,",
+      "start": 1.5,
+      "end": 1.72,
+      "prob": 1.0
+    },
+    {
+      "w": "acaba",
+      "start": 1.82,
+      "end": 2.0,
+      "prob": 0.998
+    },
+    {
+      "w": "de",
+      "start": 2.0,
+      "end": 2.18,
+      "prob": 1.0
+    },
+    {
+      "w": "recibir",
+      "start": 2.18,
+      "end": 2.38,
+      "prob": 1.0
+    },
+    {
+      "w": "permiso",
+      "start": 2.38,
+      "end": 2.78,
+      "prob": 0.999
+    },
+    {
+      "w": "para",
+      "start": 2.78,
+      "end": 2.96,
+      "prob": 0.998
+    },
+    {
+      "w": "el",
+      "start": 2.96,
+      "end": 3.08,
+      "prob": 0.996
+    },
+    {
+      "w": "último",
+      "start": 3.08,
+      "end": 3.28,
+      "prob": 0.997
+    },
+    {
+      "w": "gran",
+      "start": 3.28,
+      "end": 3.54,
+      "prob": 0.994
+    },
+    {
+      "w": "paso",
+      "start": 3.54,
+      "end": 3.74,
+      "prob": 1.0
+    },
+    {
+      "w": "antes",
+      "start": 3.74,
+      "end": 4.06,
+      "prob": 0.991
+    },
+    {
+      "w": "de",
+      "start": 4.06,
+      "end": 4.24,
+      "prob": 1.0
+    },
+    {
+      "w": "vender",
+      "start": 4.24,
+      "end": 4.44,
+      "prob": 1.0
+    },
+    {
+      "w": "su",
+      "start": 4.44,
+      "end": 4.58,
+      "prob": 1.0
+    },
+    {
+      "w": "chip",
+      "start": 4.58,
+      "end": 4.76,
+      "prob": 0.999
+    },
+    {
+      "w": "en",
+      "start": 4.76,
+      "end": 4.9,
+      "prob": 0.999
+    },
+    {
+      "w": "el",
+      "start": 4.9,
+      "end": 4.98,
+      "prob": 1.0
+    },
+    {
+      "w": "cerebro.",
+      "start": 4.98,
+      "end": 5.4,
+      "prob": 1.0
+    },
+    {
+      "w": "El",
+      "start": 5.52,
+      "end": 5.96,
+      "prob": 1.0
+    },
+    {
+      "w": "25",
+      "start": 5.96,
+      "end": 6.34,
+      "prob": 0.999
+    },
+    {
+      "w": "de",
+      "start": 6.34,
+      "end": 6.76,
+      "prob": 1.0
+    },
+    {
+      "w": "noviembre,",
+      "start": 6.76,
+      "end": 7.18,
+      "prob": 0.999
+    },
+    {
+      "w": "Neuralink",
+      "start": 7.22,
+      "end": 7.76,
+      "prob": 1.0
+    },
+    {
+      "w": "anunció",
+      "start": 7.76,
+      "end": 8.22,
+      "prob": 0.999
+    },
+    {
+      "w": "que",
+      "start": 8.22,
+      "end": 8.32,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 8.32,
+      "end": 8.38,
+      "prob": 0.99
+    },
+    {
+      "w": "FDA,",
+      "start": 8.38,
+      "end": 8.64,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 8.8,
+      "end": 8.9,
+      "prob": 0.999
+    },
+    {
+      "w": "regulador",
+      "start": 8.9,
+      "end": 9.26,
+      "prob": 0.99
+    },
+    {
+      "w": "de",
+      "start": 9.26,
+      "end": 9.42,
+      "prob": 1.0
+    },
+    {
+      "w": "salud",
+      "start": 9.42,
+      "end": 9.64,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 9.64,
+      "end": 9.78,
+      "prob": 1.0
+    },
+    {
+      "w": "Estados",
+      "start": 9.78,
+      "end": 9.92,
+      "prob": 0.998
+    },
+    {
+      "w": "Unidos,",
+      "start": 9.92,
+      "end": 10.26,
+      "prob": 1.0
+    },
+    {
+      "w": "le",
+      "start": 10.44,
+      "end": 10.58,
+      "prob": 1.0
+    },
+    {
+      "w": "aprobó",
+      "start": 10.58,
+      "end": 10.96,
+      "prob": 1.0
+    },
+    {
+      "w": "un",
+      "start": 10.96,
+      "end": 11.18,
+      "prob": 1.0
+    },
+    {
+      "w": "estudio",
+      "start": 11.18,
+      "end": 11.5,
+      "prob": 1.0
+    },
+    {
+      "w": "pivotal.",
+      "start": 11.5,
+      "end": 11.88,
+      "prob": 0.983
+    },
+    {
+      "w": "Es",
+      "start": 12.06,
+      "end": 12.5,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 12.5,
+      "end": 12.62,
+      "prob": 1.0
+    },
+    {
+      "w": "prueba",
+      "start": 12.62,
+      "end": 12.82,
+      "prob": 1.0
+    },
+    {
+      "w": "grande",
+      "start": 12.82,
+      "end": 13.12,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 13.12,
+      "end": 13.36,
+      "prob": 1.0
+    },
+    {
+      "w": "normalmente",
+      "start": 13.36,
+      "end": 13.66,
+      "prob": 1.0
+    },
+    {
+      "w": "hace",
+      "start": 13.66,
+      "end": 14.0,
+      "prob": 0.999
+    },
+    {
+      "w": "una",
+      "start": 14.0,
+      "end": 14.12,
+      "prob": 1.0
+    },
+    {
+      "w": "empresa",
+      "start": 14.12,
+      "end": 14.38,
+      "prob": 1.0
+    },
+    {
+      "w": "justo",
+      "start": 14.38,
+      "end": 14.68,
+      "prob": 1.0
+    },
+    {
+      "w": "antes",
+      "start": 14.68,
+      "end": 14.98,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 14.98,
+      "end": 15.18,
+      "prob": 1.0
+    },
+    {
+      "w": "pedir",
+      "start": 15.18,
+      "end": 15.38,
+      "prob": 1.0
+    },
+    {
+      "w": "permiso",
+      "start": 15.38,
+      "end": 15.76,
+      "prob": 1.0
+    },
+    {
+      "w": "para",
+      "start": 15.76,
+      "end": 15.94,
+      "prob": 1.0
+    },
+    {
+      "w": "vender.",
+      "start": 15.94,
+      "end": 16.24,
+      "prob": 1.0
+    },
+    {
+      "w": "Y",
+      "start": 16.68,
+      "end": 17.12,
+      "prob": 1.0
+    },
+    {
+      "w": "es",
+      "start": 17.12,
+      "end": 17.26,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 17.26,
+      "end": 17.32,
+      "prob": 1.0
+    },
+    {
+      "w": "imagínense",
+      "start": 17.32,
+      "end": 17.8,
+      "prob": 0.997
+    },
+    {
+      "w": "un",
+      "start": 17.8,
+      "end": 18.14,
+      "prob": 0.996
+    },
+    {
+      "w": "implante",
+      "start": 18.14,
+      "end": 18.76,
+      "prob": 1.0
+    },
+    {
+      "w": "cerebral.",
+      "start": 18.76,
+      "end": 19.3,
+      "prob": 1.0
+    },
+    {
+      "w": "Ojo",
+      "start": 19.48,
+      "end": 19.92,
+      "prob": 0.995
+    },
+    {
+      "w": "que",
+      "start": 19.92,
+      "end": 20.14,
+      "prob": 0.828
+    },
+    {
+      "w": "esto",
+      "start": 20.14,
+      "end": 20.28,
+      "prob": 1.0
+    },
+    {
+      "w": "todavía",
+      "start": 20.28,
+      "end": 20.6,
+      "prob": 1.0
+    },
+    {
+      "w": "no",
+      "start": 20.6,
+      "end": 20.82,
+      "prob": 1.0
+    },
+    {
+      "w": "está",
+      "start": 20.82,
+      "end": 20.96,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 20.96,
+      "end": 21.02,
+      "prob": 0.992
+    },
+    {
+      "w": "la",
+      "start": 21.02,
+      "end": 21.08,
+      "prob": 1.0
+    },
+    {
+      "w": "venta.",
+      "start": 21.08,
+      "end": 21.36,
+      "prob": 1.0
+    },
+    {
+      "w": "El",
+      "start": 21.42,
+      "end": 21.76,
+      "prob": 1.0
+    },
+    {
+      "w": "implante",
+      "start": 21.76,
+      "end": 22.26,
+      "prob": 1.0
+    },
+    {
+      "w": "queda",
+      "start": 22.26,
+      "end": 22.64,
+      "prob": 1.0
+    },
+    {
+      "w": "dentro",
+      "start": 22.64,
+      "end": 22.92,
+      "prob": 0.989
+    },
+    {
+      "w": "del",
+      "start": 22.92,
+      "end": 23.18,
+      "prob": 1.0
+    },
+    {
+      "w": "cráneo",
+      "start": 23.18,
+      "end": 23.58,
+      "prob": 0.999
+    },
+    {
+      "w": "y",
+      "start": 23.58,
+      "end": 23.9,
+      "prob": 0.955
+    },
+    {
+      "w": "por",
+      "start": 23.9,
+      "end": 24.08,
+      "prob": 1.0
+    },
+    {
+      "w": "fuera",
+      "start": 24.08,
+      "end": 24.38,
+      "prob": 0.999
+    },
+    {
+      "w": "no",
+      "start": 24.38,
+      "end": 24.82,
+      "prob": 1.0
+    },
+    {
+      "w": "se",
+      "start": 24.82,
+      "end": 24.96,
+      "prob": 1.0
+    },
+    {
+      "w": "ve.",
+      "start": 24.96,
+      "end": 25.12,
+      "prob": 1.0
+    },
+    {
+      "w": "Un",
+      "start": 25.12,
+      "end": 26.12,
+      "prob": 0.947
+    },
+    {
+      "w": "robot",
+      "start": 26.12,
+      "end": 26.4,
+      "prob": 1.0
+    },
+    {
+      "w": "le",
+      "start": 26.4,
+      "end": 26.72,
+      "prob": 0.997
+    },
+    {
+      "w": "implementa",
+      "start": 26.72,
+      "end": 27.22,
+      "prob": 1.0
+    },
+    {
+      "w": "64",
+      "start": 27.22,
+      "end": 27.7,
+      "prob": 0.999
+    },
+    {
+      "w": "hilos",
+      "start": 27.7,
+      "end": 28.06,
+      "prob": 0.99
+    },
+    {
+      "w": "finísimos",
+      "start": 28.06,
+      "end": 28.58,
+      "prob": 0.999
+    },
+    {
+      "w": "al",
+      "start": 28.58,
+      "end": 28.72,
+      "prob": 0.994
+    },
+    {
+      "w": "cerebro",
+      "start": 28.72,
+      "end": 29.04,
+      "prob": 1.0
+    },
+    {
+      "w": "justo",
+      "start": 29.04,
+      "end": 29.38,
+      "prob": 0.867
+    },
+    {
+      "w": "en",
+      "start": 29.38,
+      "end": 29.58,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 29.58,
+      "end": 29.6,
+      "prob": 1.0
+    },
+    {
+      "w": "parte",
+      "start": 29.6,
+      "end": 29.84,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 29.84,
+      "end": 30.04,
+      "prob": 1.0
+    },
+    {
+      "w": "planea",
+      "start": 30.04,
+      "end": 30.38,
+      "prob": 1.0
+    },
+    {
+      "w": "los",
+      "start": 30.38,
+      "end": 30.5,
+      "prob": 0.999
+    },
+    {
+      "w": "movimientos.",
+      "start": 30.5,
+      "end": 31.04,
+      "prob": 1.0
+    },
+    {
+      "w": "Tú",
+      "start": 31.26,
+      "end": 31.76,
+      "prob": 0.993
+    },
+    {
+      "w": "piensas",
+      "start": 31.76,
+      "end": 32.18,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 32.18,
+      "end": 32.3,
+      "prob": 1.0
+    },
+    {
+      "w": "moverte,",
+      "start": 32.3,
+      "end": 32.68,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 32.72,
+      "end": 32.94,
+      "prob": 1.0
+    },
+    {
+      "w": "sistema",
+      "start": 32.94,
+      "end": 33.24,
+      "prob": 1.0
+    },
+    {
+      "w": "lee",
+      "start": 33.24,
+      "end": 33.52,
+      "prob": 0.995
+    },
+    {
+      "w": "esa",
+      "start": 33.52,
+      "end": 33.68,
+      "prob": 1.0
+    },
+    {
+      "w": "señal",
+      "start": 33.68,
+      "end": 34.06,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 34.06,
+      "end": 34.18,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 34.18,
+      "end": 34.24,
+      "prob": 1.0
+    },
+    {
+      "w": "convierte",
+      "start": 34.24,
+      "end": 34.7,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 34.7,
+      "end": 34.8,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 34.8,
+      "end": 34.9,
+      "prob": 1.0
+    },
+    {
+      "w": "movimiento",
+      "start": 34.9,
+      "end": 35.18,
+      "prob": 1.0
+    },
+    {
+      "w": "del",
+      "start": 35.18,
+      "end": 35.48,
+      "prob": 1.0
+    },
+    {
+      "w": "cursor",
+      "start": 35.48,
+      "end": 35.8,
+      "prob": 0.999
+    },
+    {
+      "w": "sin",
+      "start": 35.8,
+      "end": 36.2,
+      "prob": 0.712
+    },
+    {
+      "w": "tocar",
+      "start": 36.2,
+      "end": 36.48,
+      "prob": 1.0
+    },
+    {
+      "w": "nada.",
+      "start": 36.48,
+      "end": 37.04,
+      "prob": 1.0
+    },
+    {
+      "w": "El",
+      "start": 37.44,
+      "end": 37.92,
+      "prob": 0.999
+    },
+    {
+      "w": "estudio",
+      "start": 37.92,
+      "end": 38.22,
+      "prob": 0.999
+    },
+    {
+      "w": "es",
+      "start": 38.22,
+      "end": 38.62,
+      "prob": 1.0
+    },
+    {
+      "w": "para",
+      "start": 38.62,
+      "end": 38.82,
+      "prob": 1.0
+    },
+    {
+      "w": "personas",
+      "start": 38.82,
+      "end": 39.18,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 39.18,
+      "end": 39.52,
+      "prob": 1.0
+    },
+    {
+      "w": "parálisis",
+      "start": 39.52,
+      "end": 40.06,
+      "prob": 1.0
+    },
+    {
+      "w": "severa,",
+      "start": 40.06,
+      "end": 40.52,
+      "prob": 1.0
+    },
+    {
+      "w": "gente",
+      "start": 40.54,
+      "end": 40.84,
+      "prob": 0.999
+    },
+    {
+      "w": "que",
+      "start": 40.84,
+      "end": 41.08,
+      "prob": 1.0
+    },
+    {
+      "w": "ya",
+      "start": 41.08,
+      "end": 41.18,
+      "prob": 1.0
+    },
+    {
+      "w": "no",
+      "start": 41.18,
+      "end": 41.32,
+      "prob": 1.0
+    },
+    {
+      "w": "puede",
+      "start": 41.32,
+      "end": 41.52,
+      "prob": 0.997
+    },
+    {
+      "w": "mover",
+      "start": 41.52,
+      "end": 41.76,
+      "prob": 1.0
+    },
+    {
+      "w": "las",
+      "start": 41.76,
+      "end": 41.92,
+      "prob": 1.0
+    },
+    {
+      "w": "manos",
+      "start": 41.92,
+      "end": 42.18,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 42.18,
+      "end": 42.44,
+      "prob": 0.999
+    },
+    {
+      "w": "a",
+      "start": 42.44,
+      "end": 42.54,
+      "prob": 0.996
+    },
+    {
+      "w": "veces",
+      "start": 42.54,
+      "end": 42.82,
+      "prob": 1.0
+    },
+    {
+      "w": "ni",
+      "start": 42.82,
+      "end": 43.4,
+      "prob": 0.998
+    },
+    {
+      "w": "hablar.",
+      "start": 43.4,
+      "end": 43.9,
+      "prob": 1.0
+    },
+    {
+      "w": "La",
+      "start": 44.064,
+      "end": 44.564,
+      "prob": 1.0
+    },
+    {
+      "w": "meta",
+      "start": 44.564,
+      "end": 44.764,
+      "prob": 1.0
+    },
+    {
+      "w": "es",
+      "start": 44.764,
+      "end": 45.084,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 45.084,
+      "end": 45.184,
+      "prob": 1.0
+    },
+    {
+      "w": "puedan",
+      "start": 45.184,
+      "end": 45.424,
+      "prob": 0.999
+    },
+    {
+      "w": "usar",
+      "start": 45.424,
+      "end": 45.604,
+      "prob": 1.0
+    },
+    {
+      "w": "su",
+      "start": 45.604,
+      "end": 45.804,
+      "prob": 1.0
+    },
+    {
+      "w": "computadora",
+      "start": 45.804,
+      "end": 46.264,
+      "prob": 0.998
+    },
+    {
+      "w": "y",
+      "start": 46.264,
+      "end": 46.364,
+      "prob": 1.0
+    },
+    {
+      "w": "celular",
+      "start": 46.364,
+      "end": 46.564,
+      "prob": 1.0
+    },
+    {
+      "w": "por",
+      "start": 46.564,
+      "end": 46.864,
+      "prob": 1.0
+    },
+    {
+      "w": "sí",
+      "start": 46.864,
+      "end": 47.004,
+      "prob": 1.0
+    },
+    {
+      "w": "solas",
+      "start": 47.004,
+      "end": 47.304,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 47.304,
+      "end": 47.444,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 47.444,
+      "end": 47.584,
+      "prob": 1.0
+    },
+    {
+      "w": "pensamiento.",
+      "start": 47.584,
+      "end": 48.004,
+      "prob": 1.0
+    },
+    {
+      "w": "Brad",
+      "start": 48.104,
+      "end": 48.424,
+      "prob": 0.997
+    },
+    {
+      "w": "Smith,",
+      "start": 48.424,
+      "end": 48.644,
+      "prob": 0.997
+    },
+    {
+      "w": "el",
+      "start": 48.904,
+      "end": 49.064,
+      "prob": 1.0
+    },
+    {
+      "w": "primer",
+      "start": 49.064,
+      "end": 49.284,
+      "prob": 1.0
+    },
+    {
+      "w": "paciente",
+      "start": 49.284,
+      "end": 49.824,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 49.824,
+      "end": 50.024,
+      "prob": 1.0
+    },
+    {
+      "w": "lo",
+      "start": 50.024,
+      "end": 50.104,
+      "prob": 1.0
+    },
+    {
+      "w": "tiene,",
+      "start": 50.104,
+      "end": 50.364,
+      "prob": 1.0
+    },
+    {
+      "w": "ya",
+      "start": 50.444,
+      "end": 50.624,
+      "prob": 1.0
+    },
+    {
+      "w": "editó",
+      "start": 50.624,
+      "end": 51.004,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 51.004,
+      "end": 51.204,
+      "prob": 0.999
+    },
+    {
+      "w": "narró",
+      "start": 51.204,
+      "end": 51.464,
+      "prob": 0.998
+    },
+    {
+      "w": "un",
+      "start": 51.464,
+      "end": 51.564,
+      "prob": 1.0
+    },
+    {
+      "w": "video",
+      "start": 51.564,
+      "end": 51.684,
+      "prob": 0.895
+    },
+    {
+      "w": "así",
+      "start": 51.684,
+      "end": 51.904,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 51.904,
+      "end": 52.224,
+      "prob": 0.939
+    },
+    {
+      "w": "su",
+      "start": 52.224,
+      "end": 52.384,
+      "prob": 1.0
+    },
+    {
+      "w": "voz",
+      "start": 52.384,
+      "end": 52.564,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 52.564,
+      "end": 52.744,
+      "prob": 1.0
+    },
+    {
+      "w": "antes",
+      "start": 52.744,
+      "end": 52.964,
+      "prob": 1.0
+    },
+    {
+      "w": "clonada",
+      "start": 52.964,
+      "end": 53.444,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 53.444,
+      "end": 53.664,
+      "prob": 1.0
+    },
+    {
+      "w": "IA.",
+      "start": 53.664,
+      "end": 53.904,
+      "prob": 0.673
+    },
+    {
+      "w": "Él",
+      "start": 54.084,
+      "end": 54.304,
+      "prob": 0.948
+    },
+    {
+      "w": "lo",
+      "start": 54.304,
+      "end": 54.444,
+      "prob": 0.997
+    },
+    {
+      "w": "dijo",
+      "start": 54.444,
+      "end": 54.644,
+      "prob": 1.0
+    },
+    {
+      "w": "así.",
+      "start": 54.644,
+      "end": 54.804,
+      "prob": 0.999
+    },
+    {
+      "w": "Neuralink",
+      "start": 55.024,
+      "end": 55.464,
+      "prob": 0.989
+    },
+    {
+      "w": "me",
+      "start": 55.464,
+      "end": 55.544,
+      "prob": 1.0
+    },
+    {
+      "w": "dio",
+      "start": 55.544,
+      "end": 55.704,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 55.704,
+      "end": 55.804,
+      "prob": 1.0
+    },
+    {
+      "w": "libertad,",
+      "start": 55.804,
+      "end": 56.324,
+      "prob": 1.0
+    },
+    {
+      "w": "esperanza",
+      "start": 56.324,
+      "end": 57.004,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 57.004,
+      "end": 57.244,
+      "prob": 0.995
+    },
+    {
+      "w": "una",
+      "start": 57.244,
+      "end": 57.384,
+      "prob": 1.0
+    },
+    {
+      "w": "forma",
+      "start": 57.384,
+      "end": 57.684,
+      "prob": 1.0
+    },
+    {
+      "w": "rápida",
+      "start": 57.684,
+      "end": 58.204,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 58.204,
+      "end": 58.324,
+      "prob": 1.0
+    },
+    {
+      "w": "comunicarme.",
+      "start": 58.324,
+      "end": 59.004,
+      "prob": 1.0
+    },
+    {
+      "w": "Y",
+      "start": 59.104,
+      "end": 59.464,
+      "prob": 0.999
+    },
+    {
+      "w": "a",
+      "start": 59.464,
+      "end": 59.564,
+      "prob": 1.0
+    },
+    {
+      "w": "mí",
+      "start": 59.564,
+      "end": 59.664,
+      "prob": 0.998
+    },
+    {
+      "w": "esto",
+      "start": 59.664,
+      "end": 60.024,
+      "prob": 0.784
+    },
+    {
+      "w": "es",
+      "start": 60.024,
+      "end": 60.124,
+      "prob": 1.0
+    },
+    {
+      "w": "lo",
+      "start": 60.124,
+      "end": 60.184,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 60.184,
+      "end": 60.284,
+      "prob": 1.0
+    },
+    {
+      "w": "me",
+      "start": 60.284,
+      "end": 60.384,
+      "prob": 1.0
+    },
+    {
+      "w": "voló",
+      "start": 60.384,
+      "end": 60.564,
+      "prob": 0.997
+    },
+    {
+      "w": "la",
+      "start": 60.564,
+      "end": 60.644,
+      "prob": 0.999
+    },
+    {
+      "w": "cabeza.",
+      "start": 60.644,
+      "end": 60.844,
+      "prob": 1.0
+    },
+    {
+      "w": "El",
+      "start": 61.044,
+      "end": 61.224,
+      "prob": 1.0
+    },
+    {
+      "w": "primer",
+      "start": 61.224,
+      "end": 61.444,
+      "prob": 1.0
+    },
+    {
+      "w": "paciente",
+      "start": 61.444,
+      "end": 61.864,
+      "prob": 1.0
+    },
+    {
+      "w": "fue",
+      "start": 61.864,
+      "end": 62.084,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 62.084,
+      "end": 62.224,
+      "prob": 1.0
+    },
+    {
+      "w": "enero",
+      "start": 62.224,
+      "end": 62.484,
+      "prob": 0.999
+    },
+    {
+      "w": "del",
+      "start": 62.484,
+      "end": 62.584,
+      "prob": 0.833
+    },
+    {
+      "w": "2024.",
+      "start": 62.584,
+      "end": 62.984,
+      "prob": 0.998
+    },
+    {
+      "w": "Hace",
+      "start": 63.284,
+      "end": 63.684,
+      "prob": 1.0
+    },
+    {
+      "w": "menos",
+      "start": 63.684,
+      "end": 63.964,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 63.964,
+      "end": 64.144,
+      "prob": 1.0
+    },
+    {
+      "w": "tres",
+      "start": 64.144,
+      "end": 64.424,
+      "prob": 0.589
+    },
+    {
+      "w": "años",
+      "start": 64.424,
+      "end": 64.844,
+      "prob": 1.0
+    },
+    {
+      "w": "no",
+      "start": 64.844,
+      "end": 65.044,
+      "prob": 1.0
+    },
+    {
+      "w": "habían",
+      "start": 65.044,
+      "end": 65.204,
+      "prob": 1.0
+    },
+    {
+      "w": "operado",
+      "start": 65.204,
+      "end": 65.604,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 65.604,
+      "end": 65.684,
+      "prob": 1.0
+    },
+    {
+      "w": "nadie.",
+      "start": 65.684,
+      "end": 65.864,
+      "prob": 1.0
+    },
+    {
+      "w": "Hoy",
+      "start": 66.244,
+      "end": 66.684,
+      "prob": 1.0
+    },
+    {
+      "w": "ya",
+      "start": 66.684,
+      "end": 67.044,
+      "prob": 0.999
+    },
+    {
+      "w": "van",
+      "start": 67.044,
+      "end": 67.224,
+      "prob": 0.999
+    },
+    {
+      "w": "más",
+      "start": 67.224,
+      "end": 67.404,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 67.404,
+      "end": 67.544,
+      "prob": 1.0
+    },
+    {
+      "w": "30",
+      "start": 67.544,
+      "end": 67.784,
+      "prob": 0.995
+    },
+    {
+      "w": "personas",
+      "start": 67.784,
+      "end": 68.184,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 68.184,
+      "end": 68.464,
+      "prob": 1.0
+    },
+    {
+      "w": "tres",
+      "start": 68.464,
+      "end": 68.684,
+      "prob": 0.999
+    },
+    {
+      "w": "países",
+      "start": 68.684,
+      "end": 69.084,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 69.084,
+      "end": 69.424,
+      "prob": 0.99
+    },
+    {
+      "w": "están",
+      "start": 69.424,
+      "end": 69.744,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 69.744,
+      "end": 70.084,
+      "prob": 1.0
+    },
+    {
+      "w": "las",
+      "start": 70.084,
+      "end": 70.204,
+      "prob": 1.0
+    },
+    {
+      "w": "pruebas",
+      "start": 70.204,
+      "end": 70.604,
+      "prob": 1.0
+    },
+    {
+      "w": "antes",
+      "start": 70.604,
+      "end": 70.984,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 70.984,
+      "end": 71.284,
+      "prob": 1.0
+    },
+    {
+      "w": "vender.",
+      "start": 71.284,
+      "end": 71.564,
+      "prob": 1.0
+    },
+    {
+      "w": "Y",
+      "start": 72.004,
+      "end": 72.444,
+      "prob": 1.0
+    },
+    {
+      "w": "fíjate",
+      "start": 72.444,
+      "end": 72.824,
+      "prob": 1.0
+    },
+    {
+      "w": "cómo",
+      "start": 72.824,
+      "end": 73.024,
+      "prob": 0.999
+    },
+    {
+      "w": "lo",
+      "start": 73.024,
+      "end": 73.184,
+      "prob": 0.993
+    },
+    {
+      "w": "lanzaron.",
+      "start": 73.184,
+      "end": 73.604,
+      "prob": 1.0
+    },
+    {
+      "w": "No",
+      "start": 73.684,
+      "end": 73.904,
+      "prob": 1.0
+    },
+    {
+      "w": "empezaron",
+      "start": 73.904,
+      "end": 74.284,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 74.284,
+      "end": 74.444,
+      "prob": 1.0
+    },
+    {
+      "w": "todo",
+      "start": 74.444,
+      "end": 74.664,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 74.664,
+      "end": 74.784,
+      "prob": 1.0
+    },
+    {
+      "w": "mundo.",
+      "start": 74.784,
+      "end": 74.944,
+      "prob": 1.0
+    },
+    {
+      "w": "Empezaron",
+      "start": 75.004,
+      "end": 75.444,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 75.444,
+      "end": 75.644,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 75.644,
+      "end": 75.744,
+      "prob": 1.0
+    },
+    {
+      "w": "gente",
+      "start": 75.744,
+      "end": 75.984,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 75.984,
+      "end": 76.204,
+      "prob": 1.0
+    },
+    {
+      "w": "más",
+      "start": 76.204,
+      "end": 76.344,
+      "prob": 1.0
+    },
+    {
+      "w": "lo",
+      "start": 76.344,
+      "end": 76.484,
+      "prob": 1.0
+    },
+    {
+      "w": "necesitaba,",
+      "start": 76.484,
+      "end": 77.084,
+      "prob": 1.0
+    },
+    {
+      "w": "donde",
+      "start": 77.104,
+      "end": 77.324,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 77.324,
+      "end": 77.464,
+      "prob": 1.0
+    },
+    {
+      "w": "beneficio",
+      "start": 77.464,
+      "end": 77.924,
+      "prob": 1.0
+    },
+    {
+      "w": "es",
+      "start": 77.924,
+      "end": 77.964,
+      "prob": 1.0
+    },
+    {
+      "w": "enorme.",
+      "start": 77.964,
+      "end": 78.184,
+      "prob": 1.0
+    },
+    {
+      "w": "Si",
+      "start": 78.424,
+      "end": 78.804,
+      "prob": 0.999
+    },
+    {
+      "w": "vas",
+      "start": 78.804,
+      "end": 78.944,
+      "prob": 0.999
+    },
+    {
+      "w": "a",
+      "start": 78.944,
+      "end": 79.044,
+      "prob": 1.0
+    },
+    {
+      "w": "implementar",
+      "start": 79.044,
+      "end": 79.504,
+      "prob": 0.999
+    },
+    {
+      "w": "IA",
+      "start": 79.504,
+      "end": 79.604,
+      "prob": 0.836,
+      "corregida": true
+    },
+    {
+      "w": "en",
+      "start": 79.604,
+      "end": 79.684,
+      "prob": 0.996
+    },
+    {
+      "w": "tu",
+      "start": 79.684,
+      "end": 79.844,
+      "prob": 1.0
+    },
+    {
+      "w": "negocio,",
+      "start": 79.844,
+      "end": 80.244,
+      "prob": 1.0
+    },
+    {
+      "w": "haz",
+      "start": 80.304,
+      "end": 80.524,
+      "prob": 1.0
+    },
+    {
+      "w": "lo",
+      "start": 80.524,
+      "end": 80.664,
+      "prob": 1.0
+    },
+    {
+      "w": "mismo.",
+      "start": 80.664,
+      "end": 80.884,
+      "prob": 1.0
+    },
+    {
+      "w": "Empieza",
+      "start": 81.184,
+      "end": 81.624,
+      "prob": 0.996
+    },
+    {
+      "w": "donde",
+      "start": 81.624,
+      "end": 81.784,
+      "prob": 1.0
+    },
+    {
+      "w": "más",
+      "start": 81.784,
+      "end": 81.984,
+      "prob": 1.0
+    },
+    {
+      "w": "te",
+      "start": 81.984,
+      "end": 82.144,
+      "prob": 1.0
+    },
+    {
+      "w": "duele,",
+      "start": 82.144,
+      "end": 82.484,
+      "prob": 1.0
+    },
+    {
+      "w": "no",
+      "start": 82.504,
+      "end": 82.724,
+      "prob": 1.0
+    },
+    {
+      "w": "donde",
+      "start": 82.724,
+      "end": 82.944,
+      "prob": 1.0
+    },
+    {
+      "w": "crees",
+      "start": 82.944,
+      "end": 83.364,
+      "prob": 0.994
+    },
+    {
+      "w": "que",
+      "start": 83.364,
+      "end": 83.484,
+      "prob": 1.0
+    },
+    {
+      "w": "mejor",
+      "start": 83.484,
+      "end": 83.724,
+      "prob": 1.0
+    },
+    {
+      "w": "se",
+      "start": 83.724,
+      "end": 83.944,
+      "prob": 0.986
+    },
+    {
+      "w": "ve.",
+      "start": 83.944,
+      "end": 84.044,
+      "prob": 0.98
+    },
+    {
+      "w": "Y",
+      "start": 84.424,
+      "end": 84.784,
+      "prob": 0.79
+    },
+    {
+      "w": "si",
+      "start": 84.784,
+      "end": 84.884,
+      "prob": 1.0
+    },
+    {
+      "w": "tú",
+      "start": 84.884,
+      "end": 85.064,
+      "prob": 0.945
+    },
+    {
+      "w": "todavía",
+      "start": 85.064,
+      "end": 85.324,
+      "prob": 1.0
+    },
+    {
+      "w": "no",
+      "start": 85.324,
+      "end": 85.504,
+      "prob": 0.998
+    },
+    {
+      "w": "sabes",
+      "start": 85.504,
+      "end": 85.684,
+      "prob": 1.0
+    },
+    {
+      "w": "cómo",
+      "start": 85.684,
+      "end": 85.904,
+      "prob": 0.927
+    },
+    {
+      "w": "implementar",
+      "start": 85.904,
+      "end": 86.384,
+      "prob": 0.795
+    },
+    {
+      "w": "IA",
+      "start": 86.384,
+      "end": 86.444,
+      "prob": 0.544,
+      "corregida": true
+    },
+    {
+      "w": "en",
+      "start": 86.444,
+      "end": 86.544,
+      "prob": 0.998
+    },
+    {
+      "w": "tu",
+      "start": 86.544,
+      "end": 86.644,
+      "prob": 1.0
+    },
+    {
+      "w": "negocio,",
+      "start": 86.644,
+      "end": 87.084,
+      "prob": 1.0
+    },
+    {
+      "w": "esta",
+      "start": 87.124,
+      "end": 87.464,
+      "prob": 0.999
+    },
+    {
+      "w": "cuenta",
+      "start": 87.464,
+      "end": 87.764,
+      "prob": 1.0
+    },
+    {
+      "w": "es",
+      "start": 87.764,
+      "end": 88.244,
+      "prob": 1.0
+    },
+    {
+      "w": "para",
+      "start": 88.244,
+      "end": 88.504,
+      "prob": 1.0
+    },
+    {
+      "w": "ti.",
+      "start": 88.504,
+      "end": 88.664,
+      "prob": 1.0
+    }
+  ],
+  "subs": [
+    {
+      "start": 0.0,
+      "end": 1.22,
+      "words": [
+        {
+          "w": "Neuralink",
+          "start": 0.0,
+          "key": true
+        },
+        {
+          "w": "la",
+          "start": 0.86
+        },
+        {
+          "w": "empresa",
+          "start": 0.98
+        }
+      ]
+    },
+    {
+      "start": 1.22,
+      "end": 1.82,
+      "words": [
+        {
+          "w": "de",
+          "start": 1.22
+        },
+        {
+          "w": "Elon",
+          "start": 1.4
+        },
+        {
+          "w": "Musk",
+          "start": 1.5
+        }
+      ]
+    },
+    {
+      "start": 1.82,
+      "end": 2.78,
+      "words": [
+        {
+          "w": "acaba",
+          "start": 1.82
+        },
+        {
+          "w": "de",
+          "start": 2.0
+        },
+        {
+          "w": "recibir",
+          "start": 2.18
+        },
+        {
+          "w": "permiso",
+          "start": 2.38,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 2.78,
+      "end": 3.74,
+      "words": [
+        {
+          "w": "para",
+          "start": 2.78
+        },
+        {
+          "w": "el",
+          "start": 2.96
+        },
+        {
+          "w": "último",
+          "start": 3.08,
+          "key": true
+        },
+        {
+          "w": "gran",
+          "start": 3.28
+        },
+        {
+          "w": "paso",
+          "start": 3.54
+        }
+      ]
+    },
+    {
+      "start": 3.74,
+      "end": 4.76,
+      "words": [
+        {
+          "w": "antes",
+          "start": 3.74
+        },
+        {
+          "w": "de",
+          "start": 4.06
+        },
+        {
+          "w": "vender",
+          "start": 4.24,
+          "key": true
+        },
+        {
+          "w": "su",
+          "start": 4.44
+        },
+        {
+          "w": "chip",
+          "start": 4.58
+        }
+      ]
+    },
+    {
+      "start": 4.76,
+      "end": 5.52,
+      "words": [
+        {
+          "w": "en",
+          "start": 4.76
+        },
+        {
+          "w": "el",
+          "start": 4.9
+        },
+        {
+          "w": "cerebro",
+          "start": 4.98,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 5.52,
+      "end": 7.22,
+      "words": [
+        {
+          "w": "El",
+          "start": 5.52
+        },
+        {
+          "w": "25",
+          "start": 5.96,
+          "key": true
+        },
+        {
+          "w": "de",
+          "start": 6.34
+        },
+        {
+          "w": "noviembre",
+          "start": 6.76
+        }
+      ]
+    },
+    {
+      "start": 7.22,
+      "end": 8.22,
+      "words": [
+        {
+          "w": "Neuralink",
+          "start": 7.22,
+          "key": true
+        },
+        {
+          "w": "anunció",
+          "start": 7.76
+        }
+      ]
+    },
+    {
+      "start": 8.22,
+      "end": 8.8,
+      "words": [
+        {
+          "w": "que",
+          "start": 8.22
+        },
+        {
+          "w": "el",
+          "start": 8.32
+        },
+        {
+          "w": "FDA",
+          "start": 8.38,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 8.8,
+      "end": 9.64,
+      "words": [
+        {
+          "w": "el",
+          "start": 8.8
+        },
+        {
+          "w": "regulador",
+          "start": 8.9,
+          "key": true
+        },
+        {
+          "w": "de",
+          "start": 9.26
+        },
+        {
+          "w": "salud",
+          "start": 9.42
+        }
+      ]
+    },
+    {
+      "start": 9.64,
+      "end": 10.44,
+      "words": [
+        {
+          "w": "de",
+          "start": 9.64
+        },
+        {
+          "w": "Estados",
+          "start": 9.78,
+          "key": true
+        },
+        {
+          "w": "Unidos",
+          "start": 9.92
+        }
+      ]
+    },
+    {
+      "start": 10.44,
+      "end": 11.5,
+      "words": [
+        {
+          "w": "le",
+          "start": 10.44
+        },
+        {
+          "w": "aprobó",
+          "start": 10.58
+        },
+        {
+          "w": "un",
+          "start": 10.96
+        },
+        {
+          "w": "estudio",
+          "start": 11.18,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 11.5,
+      "end": 12.06,
+      "words": [
+        {
+          "w": "pivotal",
+          "start": 11.5,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 12.06,
+      "end": 13.12,
+      "words": [
+        {
+          "w": "Es",
+          "start": 12.06
+        },
+        {
+          "w": "la",
+          "start": 12.5
+        },
+        {
+          "w": "prueba",
+          "start": 12.62,
+          "key": true
+        },
+        {
+          "w": "grande",
+          "start": 12.82
+        }
+      ]
+    },
+    {
+      "start": 13.12,
+      "end": 14.0,
+      "words": [
+        {
+          "w": "que",
+          "start": 13.12
+        },
+        {
+          "w": "normalmente",
+          "start": 13.36,
+          "key": true
+        },
+        {
+          "w": "hace",
+          "start": 13.66
+        }
+      ]
+    },
+    {
+      "start": 14.0,
+      "end": 14.98,
+      "words": [
+        {
+          "w": "una",
+          "start": 14.0
+        },
+        {
+          "w": "empresa",
+          "start": 14.12,
+          "key": true
+        },
+        {
+          "w": "justo",
+          "start": 14.38
+        },
+        {
+          "w": "antes",
+          "start": 14.68
+        }
+      ]
+    },
+    {
+      "start": 14.98,
+      "end": 15.76,
+      "words": [
+        {
+          "w": "de",
+          "start": 14.98
+        },
+        {
+          "w": "pedir",
+          "start": 15.18
+        },
+        {
+          "w": "permiso",
+          "start": 15.38,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 15.76,
+      "end": 16.68,
+      "words": [
+        {
+          "w": "para",
+          "start": 15.76
+        },
+        {
+          "w": "vender",
+          "start": 15.94,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 16.68,
+      "end": 17.8,
+      "words": [
+        {
+          "w": "Y",
+          "start": 16.68
+        },
+        {
+          "w": "es",
+          "start": 17.12
+        },
+        {
+          "w": "que",
+          "start": 17.26
+        },
+        {
+          "w": "imagínense",
+          "start": 17.32,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 17.8,
+      "end": 19.48,
+      "words": [
+        {
+          "w": "un",
+          "start": 17.8
+        },
+        {
+          "w": "implante",
+          "start": 18.14,
+          "key": true
+        },
+        {
+          "w": "cerebral",
+          "start": 18.76
+        }
+      ]
+    },
+    {
+      "start": 19.48,
+      "end": 20.82,
+      "words": [
+        {
+          "w": "Ojo",
+          "start": 19.48
+        },
+        {
+          "w": "que",
+          "start": 19.92
+        },
+        {
+          "w": "esto",
+          "start": 20.14
+        },
+        {
+          "w": "todavía",
+          "start": 20.28,
+          "key": true
+        },
+        {
+          "w": "no",
+          "start": 20.6
+        }
+      ]
+    },
+    {
+      "start": 20.82,
+      "end": 21.42,
+      "words": [
+        {
+          "w": "está",
+          "start": 20.82
+        },
+        {
+          "w": "a",
+          "start": 20.96
+        },
+        {
+          "w": "la",
+          "start": 21.02
+        },
+        {
+          "w": "venta",
+          "start": 21.08,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 21.42,
+      "end": 22.92,
+      "words": [
+        {
+          "w": "El",
+          "start": 21.42
+        },
+        {
+          "w": "implante",
+          "start": 21.76,
+          "key": true
+        },
+        {
+          "w": "queda",
+          "start": 22.26
+        },
+        {
+          "w": "dentro",
+          "start": 22.64
+        }
+      ]
+    },
+    {
+      "start": 22.92,
+      "end": 24.38,
+      "words": [
+        {
+          "w": "del",
+          "start": 22.92
+        },
+        {
+          "w": "cráneo",
+          "start": 23.18,
+          "key": true
+        },
+        {
+          "w": "y",
+          "start": 23.58
+        },
+        {
+          "w": "por",
+          "start": 23.9
+        },
+        {
+          "w": "fuera",
+          "start": 24.08
+        }
+      ]
+    },
+    {
+      "start": 24.38,
+      "end": 25.12,
+      "words": [
+        {
+          "w": "no",
+          "start": 24.38
+        },
+        {
+          "w": "se",
+          "start": 24.82
+        },
+        {
+          "w": "ve",
+          "start": 24.96
+        }
+      ]
+    },
+    {
+      "start": 25.12,
+      "end": 27.22,
+      "words": [
+        {
+          "w": "Un",
+          "start": 25.12
+        },
+        {
+          "w": "robot",
+          "start": 26.12,
+          "key": true
+        },
+        {
+          "w": "le",
+          "start": 26.4
+        },
+        {
+          "w": "implementa",
+          "start": 26.72
+        }
+      ]
+    },
+    {
+      "start": 27.22,
+      "end": 28.58,
+      "words": [
+        {
+          "w": "64",
+          "start": 27.22,
+          "key": true
+        },
+        {
+          "w": "hilos",
+          "start": 27.7
+        },
+        {
+          "w": "finísimos",
+          "start": 28.06
+        }
+      ]
+    },
+    {
+      "start": 28.58,
+      "end": 29.38,
+      "words": [
+        {
+          "w": "al",
+          "start": 28.58
+        },
+        {
+          "w": "cerebro",
+          "start": 28.72,
+          "key": true
+        },
+        {
+          "w": "justo",
+          "start": 29.04
+        }
+      ]
+    },
+    {
+      "start": 29.38,
+      "end": 30.38,
+      "words": [
+        {
+          "w": "en",
+          "start": 29.38
+        },
+        {
+          "w": "la",
+          "start": 29.58
+        },
+        {
+          "w": "parte",
+          "start": 29.6
+        },
+        {
+          "w": "que",
+          "start": 29.84
+        },
+        {
+          "w": "planea",
+          "start": 30.04,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 30.38,
+      "end": 31.26,
+      "words": [
+        {
+          "w": "los",
+          "start": 30.38
+        },
+        {
+          "w": "movimientos",
+          "start": 30.5,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 31.26,
+      "end": 32.72,
+      "words": [
+        {
+          "w": "Tú",
+          "start": 31.26
+        },
+        {
+          "w": "piensas",
+          "start": 31.76
+        },
+        {
+          "w": "en",
+          "start": 32.18
+        },
+        {
+          "w": "moverte",
+          "start": 32.3,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 32.72,
+      "end": 34.06,
+      "words": [
+        {
+          "w": "el",
+          "start": 32.72
+        },
+        {
+          "w": "sistema",
+          "start": 32.94
+        },
+        {
+          "w": "lee",
+          "start": 33.24
+        },
+        {
+          "w": "esa",
+          "start": 33.52
+        },
+        {
+          "w": "señal",
+          "start": 33.68,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 34.06,
+      "end": 34.7,
+      "words": [
+        {
+          "w": "y",
+          "start": 34.06
+        },
+        {
+          "w": "la",
+          "start": 34.18
+        },
+        {
+          "w": "convierte",
+          "start": 34.24,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 34.7,
+      "end": 35.18,
+      "words": [
+        {
+          "w": "en",
+          "start": 34.7
+        },
+        {
+          "w": "el",
+          "start": 34.8
+        },
+        {
+          "w": "movimiento",
+          "start": 34.9,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 35.18,
+      "end": 36.48,
+      "words": [
+        {
+          "w": "del",
+          "start": 35.18
+        },
+        {
+          "w": "cursor",
+          "start": 35.48,
+          "key": true
+        },
+        {
+          "w": "sin",
+          "start": 35.8
+        },
+        {
+          "w": "tocar",
+          "start": 36.2
+        }
+      ]
+    },
+    {
+      "start": 36.48,
+      "end": 37.44,
+      "words": [
+        {
+          "w": "nada",
+          "start": 36.48
+        }
+      ]
+    },
+    {
+      "start": 37.44,
+      "end": 38.62,
+      "words": [
+        {
+          "w": "El",
+          "start": 37.44
+        },
+        {
+          "w": "estudio",
+          "start": 37.92,
+          "key": true
+        },
+        {
+          "w": "es",
+          "start": 38.22
+        }
+      ]
+    },
+    {
+      "start": 38.62,
+      "end": 39.18,
+      "words": [
+        {
+          "w": "para",
+          "start": 38.62
+        },
+        {
+          "w": "personas",
+          "start": 38.82,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 39.18,
+      "end": 40.54,
+      "words": [
+        {
+          "w": "con",
+          "start": 39.18
+        },
+        {
+          "w": "parálisis",
+          "start": 39.52,
+          "key": true
+        },
+        {
+          "w": "severa",
+          "start": 40.06
+        }
+      ]
+    },
+    {
+      "start": 40.54,
+      "end": 41.52,
+      "words": [
+        {
+          "w": "gente",
+          "start": 40.54
+        },
+        {
+          "w": "que",
+          "start": 40.84
+        },
+        {
+          "w": "ya",
+          "start": 41.08
+        },
+        {
+          "w": "no",
+          "start": 41.18
+        },
+        {
+          "w": "puede",
+          "start": 41.32
+        }
+      ]
+    },
+    {
+      "start": 41.52,
+      "end": 42.18,
+      "words": [
+        {
+          "w": "mover",
+          "start": 41.52
+        },
+        {
+          "w": "las",
+          "start": 41.76
+        },
+        {
+          "w": "manos",
+          "start": 41.92,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 42.18,
+      "end": 44.064,
+      "words": [
+        {
+          "w": "y",
+          "start": 42.18
+        },
+        {
+          "w": "a",
+          "start": 42.44
+        },
+        {
+          "w": "veces",
+          "start": 42.54
+        },
+        {
+          "w": "ni",
+          "start": 42.82
+        },
+        {
+          "w": "hablar",
+          "start": 43.4,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 44.064,
+      "end": 45.424,
+      "words": [
+        {
+          "w": "La",
+          "start": 44.064
+        },
+        {
+          "w": "meta",
+          "start": 44.564
+        },
+        {
+          "w": "es",
+          "start": 44.764
+        },
+        {
+          "w": "que",
+          "start": 45.084
+        },
+        {
+          "w": "puedan",
+          "start": 45.184,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 45.424,
+      "end": 46.264,
+      "words": [
+        {
+          "w": "usar",
+          "start": 45.424
+        },
+        {
+          "w": "su",
+          "start": 45.604
+        },
+        {
+          "w": "computadora",
+          "start": 45.804,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 46.264,
+      "end": 47.304,
+      "words": [
+        {
+          "w": "y",
+          "start": 46.264
+        },
+        {
+          "w": "celular",
+          "start": 46.364,
+          "key": true
+        },
+        {
+          "w": "por",
+          "start": 46.564
+        },
+        {
+          "w": "sí",
+          "start": 46.864
+        },
+        {
+          "w": "solas",
+          "start": 47.004
+        }
+      ]
+    },
+    {
+      "start": 47.304,
+      "end": 48.104,
+      "words": [
+        {
+          "w": "con",
+          "start": 47.304
+        },
+        {
+          "w": "el",
+          "start": 47.444
+        },
+        {
+          "w": "pensamiento",
+          "start": 47.584,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 48.104,
+      "end": 49.284,
+      "words": [
+        {
+          "w": "Brad",
+          "start": 48.104,
+          "key": true
+        },
+        {
+          "w": "Smith",
+          "start": 48.424,
+          "key": true
+        },
+        {
+          "w": "el",
+          "start": 48.904
+        },
+        {
+          "w": "primer",
+          "start": 49.064
+        }
+      ]
+    },
+    {
+      "start": 49.284,
+      "end": 50.444,
+      "words": [
+        {
+          "w": "paciente",
+          "start": 49.284,
+          "key": true
+        },
+        {
+          "w": "que",
+          "start": 49.824
+        },
+        {
+          "w": "lo",
+          "start": 50.024
+        },
+        {
+          "w": "tiene",
+          "start": 50.104
+        }
+      ]
+    },
+    {
+      "start": 50.444,
+      "end": 51.464,
+      "words": [
+        {
+          "w": "ya",
+          "start": 50.444
+        },
+        {
+          "w": "editó",
+          "start": 50.624
+        },
+        {
+          "w": "y",
+          "start": 51.004
+        },
+        {
+          "w": "narró",
+          "start": 51.204
+        }
+      ]
+    },
+    {
+      "start": 51.464,
+      "end": 51.904,
+      "words": [
+        {
+          "w": "un",
+          "start": 51.464
+        },
+        {
+          "w": "video",
+          "start": 51.564
+        },
+        {
+          "w": "así",
+          "start": 51.684
+        }
+      ]
+    },
+    {
+      "start": 51.904,
+      "end": 52.964,
+      "words": [
+        {
+          "w": "con",
+          "start": 51.904
+        },
+        {
+          "w": "su",
+          "start": 52.224
+        },
+        {
+          "w": "voz",
+          "start": 52.384
+        },
+        {
+          "w": "de",
+          "start": 52.564
+        },
+        {
+          "w": "antes",
+          "start": 52.744
+        }
+      ]
+    },
+    {
+      "start": 52.964,
+      "end": 54.084,
+      "words": [
+        {
+          "w": "clonada",
+          "start": 52.964
+        },
+        {
+          "w": "con",
+          "start": 53.444
+        },
+        {
+          "w": "IA",
+          "start": 53.664,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 54.084,
+      "end": 55.024,
+      "words": [
+        {
+          "w": "Él",
+          "start": 54.084
+        },
+        {
+          "w": "lo",
+          "start": 54.304
+        },
+        {
+          "w": "dijo",
+          "start": 54.444
+        },
+        {
+          "w": "así",
+          "start": 54.644
+        }
+      ]
+    },
+    {
+      "start": 55.024,
+      "end": 55.704,
+      "words": [
+        {
+          "w": "Neuralink",
+          "start": 55.024,
+          "key": true
+        },
+        {
+          "w": "me",
+          "start": 55.464
+        },
+        {
+          "w": "dio",
+          "start": 55.544
+        }
+      ]
+    },
+    {
+      "start": 55.704,
+      "end": 57.004,
+      "words": [
+        {
+          "w": "la",
+          "start": 55.704
+        },
+        {
+          "w": "libertad",
+          "start": 55.804,
+          "key": true
+        },
+        {
+          "w": "esperanza",
+          "start": 56.324
+        }
+      ]
+    },
+    {
+      "start": 57.004,
+      "end": 58.204,
+      "words": [
+        {
+          "w": "y",
+          "start": 57.004
+        },
+        {
+          "w": "una",
+          "start": 57.244
+        },
+        {
+          "w": "forma",
+          "start": 57.384
+        },
+        {
+          "w": "rápida",
+          "start": 57.684,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 58.204,
+      "end": 59.104,
+      "words": [
+        {
+          "w": "de",
+          "start": 58.204
+        },
+        {
+          "w": "comunicarme",
+          "start": 58.324,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 59.104,
+      "end": 60.124,
+      "words": [
+        {
+          "w": "Y",
+          "start": 59.104
+        },
+        {
+          "w": "a",
+          "start": 59.464
+        },
+        {
+          "w": "mí",
+          "start": 59.564
+        },
+        {
+          "w": "esto",
+          "start": 59.664
+        },
+        {
+          "w": "es",
+          "start": 60.024
+        }
+      ]
+    },
+    {
+      "start": 60.124,
+      "end": 60.564,
+      "words": [
+        {
+          "w": "lo",
+          "start": 60.124
+        },
+        {
+          "w": "que",
+          "start": 60.184
+        },
+        {
+          "w": "me",
+          "start": 60.284
+        },
+        {
+          "w": "voló",
+          "start": 60.384
+        }
+      ]
+    },
+    {
+      "start": 60.564,
+      "end": 61.044,
+      "words": [
+        {
+          "w": "la",
+          "start": 60.564
+        },
+        {
+          "w": "cabeza",
+          "start": 60.644,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 61.044,
+      "end": 62.084,
+      "words": [
+        {
+          "w": "El",
+          "start": 61.044
+        },
+        {
+          "w": "primer",
+          "start": 61.224
+        },
+        {
+          "w": "paciente",
+          "start": 61.444,
+          "key": true
+        },
+        {
+          "w": "fue",
+          "start": 61.864
+        }
+      ]
+    },
+    {
+      "start": 62.084,
+      "end": 63.284,
+      "words": [
+        {
+          "w": "en",
+          "start": 62.084
+        },
+        {
+          "w": "enero",
+          "start": 62.224
+        },
+        {
+          "w": "del",
+          "start": 62.484
+        },
+        {
+          "w": "2024",
+          "start": 62.584,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 63.284,
+      "end": 64.844,
+      "words": [
+        {
+          "w": "Hace",
+          "start": 63.284
+        },
+        {
+          "w": "menos",
+          "start": 63.684
+        },
+        {
+          "w": "de",
+          "start": 63.964
+        },
+        {
+          "w": "tres",
+          "start": 64.144,
+          "key": true
+        },
+        {
+          "w": "años",
+          "start": 64.424
+        }
+      ]
+    },
+    {
+      "start": 64.844,
+      "end": 65.604,
+      "words": [
+        {
+          "w": "no",
+          "start": 64.844
+        },
+        {
+          "w": "habían",
+          "start": 65.044
+        },
+        {
+          "w": "operado",
+          "start": 65.204,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 65.604,
+      "end": 66.244,
+      "words": [
+        {
+          "w": "a",
+          "start": 65.604
+        },
+        {
+          "w": "nadie",
+          "start": 65.684,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 66.244,
+      "end": 67.224,
+      "words": [
+        {
+          "w": "Hoy",
+          "start": 66.244
+        },
+        {
+          "w": "ya",
+          "start": 66.684
+        },
+        {
+          "w": "van",
+          "start": 67.044
+        }
+      ]
+    },
+    {
+      "start": 67.224,
+      "end": 68.184,
+      "words": [
+        {
+          "w": "más",
+          "start": 67.224
+        },
+        {
+          "w": "de",
+          "start": 67.404
+        },
+        {
+          "w": "30",
+          "start": 67.544,
+          "key": true
+        },
+        {
+          "w": "personas",
+          "start": 67.784
+        }
+      ]
+    },
+    {
+      "start": 68.184,
+      "end": 69.744,
+      "words": [
+        {
+          "w": "en",
+          "start": 68.184
+        },
+        {
+          "w": "tres",
+          "start": 68.464,
+          "key": true
+        },
+        {
+          "w": "países",
+          "start": 68.684
+        },
+        {
+          "w": "y",
+          "start": 69.084
+        },
+        {
+          "w": "están",
+          "start": 69.424
+        }
+      ]
+    },
+    {
+      "start": 69.744,
+      "end": 70.984,
+      "words": [
+        {
+          "w": "en",
+          "start": 69.744
+        },
+        {
+          "w": "las",
+          "start": 70.084
+        },
+        {
+          "w": "pruebas",
+          "start": 70.204,
+          "key": true
+        },
+        {
+          "w": "antes",
+          "start": 70.604
+        }
+      ]
+    },
+    {
+      "start": 70.984,
+      "end": 72.004,
+      "words": [
+        {
+          "w": "de",
+          "start": 70.984
+        },
+        {
+          "w": "vender",
+          "start": 71.284,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 72.004,
+      "end": 72.824,
+      "words": [
+        {
+          "w": "Y",
+          "start": 72.004
+        },
+        {
+          "w": "fíjate",
+          "start": 72.444,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 72.824,
+      "end": 73.684,
+      "words": [
+        {
+          "w": "cómo",
+          "start": 72.824
+        },
+        {
+          "w": "lo",
+          "start": 73.024
+        },
+        {
+          "w": "lanzaron",
+          "start": 73.184,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 73.684,
+      "end": 74.664,
+      "words": [
+        {
+          "w": "No",
+          "start": 73.684
+        },
+        {
+          "w": "empezaron",
+          "start": 73.904,
+          "key": true
+        },
+        {
+          "w": "con",
+          "start": 74.284
+        },
+        {
+          "w": "todo",
+          "start": 74.444
+        }
+      ]
+    },
+    {
+      "start": 74.664,
+      "end": 75.004,
+      "words": [
+        {
+          "w": "el",
+          "start": 74.664
+        },
+        {
+          "w": "mundo",
+          "start": 74.784,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 75.004,
+      "end": 75.984,
+      "words": [
+        {
+          "w": "Empezaron",
+          "start": 75.004,
+          "key": true
+        },
+        {
+          "w": "con",
+          "start": 75.444
+        },
+        {
+          "w": "la",
+          "start": 75.644
+        },
+        {
+          "w": "gente",
+          "start": 75.744
+        }
+      ]
+    },
+    {
+      "start": 75.984,
+      "end": 77.104,
+      "words": [
+        {
+          "w": "que",
+          "start": 75.984
+        },
+        {
+          "w": "más",
+          "start": 76.204
+        },
+        {
+          "w": "lo",
+          "start": 76.344
+        },
+        {
+          "w": "necesitaba",
+          "start": 76.484,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 77.104,
+      "end": 77.964,
+      "words": [
+        {
+          "w": "donde",
+          "start": 77.104
+        },
+        {
+          "w": "el",
+          "start": 77.324
+        },
+        {
+          "w": "beneficio",
+          "start": 77.464,
+          "key": true
+        },
+        {
+          "w": "es",
+          "start": 77.924
+        }
+      ]
+    },
+    {
+      "start": 77.964,
+      "end": 78.424,
+      "words": [
+        {
+          "w": "enorme",
+          "start": 77.964,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 78.424,
+      "end": 79.604,
+      "words": [
+        {
+          "w": "Si",
+          "start": 78.424
+        },
+        {
+          "w": "vas",
+          "start": 78.804
+        },
+        {
+          "w": "a",
+          "start": 78.944
+        },
+        {
+          "w": "implementar",
+          "start": 79.044
+        },
+        {
+          "w": "IA",
+          "start": 79.504,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 79.604,
+      "end": 80.304,
+      "words": [
+        {
+          "w": "en",
+          "start": 79.604
+        },
+        {
+          "w": "tu",
+          "start": 79.684
+        },
+        {
+          "w": "negocio",
+          "start": 79.844,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 80.304,
+      "end": 81.184,
+      "words": [
+        {
+          "w": "haz",
+          "start": 80.304
+        },
+        {
+          "w": "lo",
+          "start": 80.524
+        },
+        {
+          "w": "mismo",
+          "start": 80.664
+        }
+      ]
+    },
+    {
+      "start": 81.184,
+      "end": 81.784,
+      "words": [
+        {
+          "w": "Empieza",
+          "start": 81.184,
+          "key": true
+        },
+        {
+          "w": "donde",
+          "start": 81.624
+        }
+      ]
+    },
+    {
+      "start": 81.784,
+      "end": 82.504,
+      "words": [
+        {
+          "w": "más",
+          "start": 81.784
+        },
+        {
+          "w": "te",
+          "start": 81.984
+        },
+        {
+          "w": "duele",
+          "start": 82.144,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 82.504,
+      "end": 83.724,
+      "words": [
+        {
+          "w": "no",
+          "start": 82.504
+        },
+        {
+          "w": "donde",
+          "start": 82.724
+        },
+        {
+          "w": "crees",
+          "start": 82.944
+        },
+        {
+          "w": "que",
+          "start": 83.364
+        },
+        {
+          "w": "mejor",
+          "start": 83.484
+        }
+      ]
+    },
+    {
+      "start": 83.724,
+      "end": 84.424,
+      "words": [
+        {
+          "w": "se",
+          "start": 83.724
+        },
+        {
+          "w": "ve",
+          "start": 83.944
+        }
+      ]
+    },
+    {
+      "start": 84.424,
+      "end": 85.504,
+      "words": [
+        {
+          "w": "Y",
+          "start": 84.424
+        },
+        {
+          "w": "si",
+          "start": 84.784
+        },
+        {
+          "w": "tú",
+          "start": 84.884
+        },
+        {
+          "w": "todavía",
+          "start": 85.064,
+          "key": true
+        },
+        {
+          "w": "no",
+          "start": 85.324
+        }
+      ]
+    },
+    {
+      "start": 85.504,
+      "end": 86.384,
+      "words": [
+        {
+          "w": "sabes",
+          "start": 85.504
+        },
+        {
+          "w": "cómo",
+          "start": 85.684
+        },
+        {
+          "w": "implementar",
+          "start": 85.904,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 86.384,
+      "end": 87.124,
+      "words": [
+        {
+          "w": "IA",
+          "start": 86.384,
+          "key": true
+        },
+        {
+          "w": "en",
+          "start": 86.444
+        },
+        {
+          "w": "tu",
+          "start": 86.544
+        },
+        {
+          "w": "negocio",
+          "start": 86.644
+        }
+      ]
+    },
+    {
+      "start": 87.124,
+      "end": 88.914,
+      "words": [
+        {
+          "w": "esta",
+          "start": 87.124
+        },
+        {
+          "w": "cuenta",
+          "start": 87.464,
+          "key": true
+        },
+        {
+          "w": "es",
+          "start": 87.764
+        },
+        {
+          "w": "para",
+          "start": 88.244
+        },
+        {
+          "w": "ti",
+          "start": 88.504
+        }
+      ]
+    }
+  ],
+  "whooshes": [
+    21.42,
+    48.1,
+    72.0
+  ],
+  "caraYFuente": 0.56,
+  "portada": {
+    "cuadro": 12.7,
+    "frase": "Neuralink dio el último gran paso antes de vender su chip",
+    "_nota": "PROPUESTA: reemplazar por la frase exacta de Lizzy/Manuel",
+    "resaltar": "el último gran paso",
+    "imagen": "reels/neuralink/n1_implante.webp",
+    "pildora": "Neuralink · FDA"
+  }
+}

@@ -15,7 +15,9 @@ export type Fuente = string; // "Fuente: Reuters, 12 may 2026 · reuters.com"
 export type BRoll =
   | { tipo: "cita"; start: number; end: number; titular: string; medio?: string; fuente: Fuente } // plan B
   | { tipo: "pendiente"; start: number; end: number; id: string } // último recurso
-  | { tipo: "imagen"; start: number; end: number; src: string; fit?: "contain" | "cover"; fuente?: Fuente; zoom?: [number, number]; foco?: [number, number] }
+  | { tipo: "imagen"; start: number; end: number; src: string; fit?: "contain" | "cover"; fuente?: Fuente; zoom?: [number, number]; foco?: [number, number]; etiqueta?: string; pad?: number }
+  // Animación a la medida (src/components/Custom.tsx). m = marcas en s relativas al inicio del clip
+  | { tipo: "custom"; start: number; end: number; id: string; m?: number[]; fuente?: Fuente }
   | { tipo: "video"; start: number; end: number; src: string; desde?: number; fit?: "contain" | "cover"; fuente?: Fuente; recorte?: { x: number; y: number; w: number; h: number } }
   | { tipo: "logo"; start: number; end: number; src: string; etiqueta?: string; fuente?: Fuente }
   | { tipo: "contador"; start: number; end: number; valor: number; prefijo?: string; sufijo?: string; etiqueta: string; decimales?: number; fuente?: Fuente }
@@ -27,6 +29,7 @@ export type BRoll =
 export type Golpe =
   | { tipo: "jugada"; start: number; end: number }
   | { tipo: "numero"; start: number; end: number; valor: string; etiqueta?: string; fuente?: Fuente }
+  | { tipo: "frase"; start: number; end: number; arriba: string; grande: string }
   | { tipo: "cierre"; start: number; end: number };
 
 export type Reel = {
@@ -42,8 +45,12 @@ export type Reel = {
   broll: BRoll[];
   golpes: Golpe[];
   pasos?: { start: number; end: number; n: number }[];
+  // Si se define, los whoosh SOLO suenan en estos instantes (no en cada cambio de clip)
+  whooshes?: number[];
+  // Solo para exportar B-rolls sueltos: sin Manuel, sin subtítulos ni audio
+  soloBroll?: boolean;
   sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass" }[];
-  portada?: { frase?: string; cuadro: number };
+  portada?: { frase?: string; cuadro: number; resaltar?: string; imagen?: string; pildora?: string };
 };
 
 export const FRASE_CIERRE =
