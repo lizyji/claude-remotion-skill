@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, OffthreadVideo, staticFile } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, staticFile } from "remotion";
 import { theme } from "./theme";
 import type { Reel } from "./reel/types";
 import { ConIA } from "./components/Base";
@@ -35,10 +35,13 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
           maskImage: "linear-gradient(to bottom, #000 760px, transparent 1000px)",
         }}
       />
+      {reel.portada?.logo ? (
+        <Img src={staticFile(reel.portada.logo)} style={{ position: "absolute", top: 230, left: 475, width: 130, height: 130 }} />
+      ) : null}
       <div
         style={{
           position: "absolute",
-          top: 260,
+          top: reel.portada?.logo ? 400 : 260,
           left: 70,
           right: 70,
           textAlign: "center",

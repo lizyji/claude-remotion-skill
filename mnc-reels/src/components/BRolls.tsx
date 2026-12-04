@@ -3,6 +3,7 @@ import { Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideo
 import { theme } from "../theme";
 import type { BRoll } from "../reel/types";
 import { Check, ConIA, Entra, FuentePie, Pildora, Tarjeta, useEntradaSalida } from "./Base";
+import { AMano, Anaquel, Checklist, CitaAutor, Contraste, LineaBaja, Switch } from "./Animaciones";
 
 const { color, font, layout } = theme;
 const AREA = { left: 60, top: layout.panelTop, width: 960, height: layout.panelBottom - layout.panelTop };
@@ -169,6 +170,27 @@ export const BRollView: React.FC<{ b: BRoll; conPaso?: boolean }> = ({ b, conPas
           ) : null}
         </Tarjeta>
       );
+      break;
+    case "switch":
+      body = <Switch start={b.start} titulo={b.titulo} logo={b.logo} apagar={b.apagar} pildora={b.pildora} pildoraEn={b.pildoraEn} />;
+      break;
+    case "anaquel":
+      body = <Anaquel start={b.start} end={b.end} modo={b.modo} t={b.t} />;
+      break;
+    case "amano":
+      body = <AMano start={b.start} pildora={b.pildora} titulo={b.titulo} tachar={b.tachar} etiqueta={b.etiqueta} etiquetaEn={b.etiquetaEn} />;
+      break;
+    case "citaAutor":
+      body = <CitaAutor start={b.start} texto={b.texto} autor={b.autor} />;
+      break;
+    case "linea":
+      body = <LineaBaja start={b.start} end={b.end} etiquetaY={b.etiquetaY} etiquetaX={b.etiquetaX} meta={b.meta} marcas={b.marcas} />;
+      break;
+    case "contraste":
+      body = <Contraste start={b.start} pildora={b.pildora} no={b.no} noEn={b.noEn} si={b.si} siEn={b.siEn} />;
+      break;
+    case "checklist":
+      body = <Checklist start={b.start} titulo={b.titulo} items={b.items} />;
       break;
     case "silueta":
       return null; // se dibuja a pantalla completa en Reel.tsx

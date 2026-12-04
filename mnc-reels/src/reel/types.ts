@@ -22,12 +22,22 @@ export type BRoll =
   | { tipo: "lista"; start: number; end: number; titulo?: string; items: string[]; cada?: number; check?: boolean; fuente?: Fuente }
   | { tipo: "tarjeta"; start: number; end: number; pildora?: string; titulo: string; texto?: string; fuente?: Fuente }
   // Composición B/C: stock de PERSONAS a pantalla completa + Manuel recortado (matte con alfa).
-  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente };
+  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente }
+  // Animaciones en dibujo plano (src/components/Animaciones.tsx). Tiempos internos ABSOLUTOS.
+  | { tipo: "switch"; start: number; end: number; titulo: string; logo?: string; apagar: number; pildora?: string; pildoraEn?: number; fuente?: Fuente }
+  | { tipo: "anaquel"; start: number; end: number; modo: "contando" | "mal" | "reacomodar"; t?: Record<string, number>; fuente?: Fuente }
+  | { tipo: "amano"; start: number; end: number; pildora?: string; titulo: string; tachar: number; etiqueta?: string; etiquetaEn?: number; fuente?: Fuente }
+  | { tipo: "citaAutor"; start: number; end: number; texto: string; autor: string; fuente?: Fuente }
+  | { tipo: "linea"; start: number; end: number; etiquetaY: string; etiquetaX: string; meta?: string; marcas?: { en: number; txt: string }[]; fuente?: Fuente }
+  | { tipo: "contraste"; start: number; end: number; pildora?: string; no: string; noEn: number; si: string; siEn: number; fuente?: Fuente }
+  | { tipo: "checklist"; start: number; end: number; titulo: string; items: { txt: string; sub?: string; en: number; check: number }[]; fuente?: Fuente };
 
 export type Golpe =
   | { tipo: "jugada"; start: number; end: number }
   | { tipo: "numero"; start: number; end: number; valor: string; etiqueta?: string; fuente?: Fuente }
-  | { tipo: "cierre"; start: number; end: number };
+  | { tipo: "cierre"; start: number; end: number }
+  // Frase a pantalla completa. "*palabra*" va en naranja; cada línea entra en `en` (absoluto) con golpe de zoom.
+  | { tipo: "texto"; start: number; end: number; lineas: { txt: string; en?: number; size?: number }[] };
 
 export type Reel = {
   slug: string;
@@ -43,7 +53,9 @@ export type Reel = {
   golpes: Golpe[];
   pasos?: { start: number; end: number; n: number }[];
   sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass" }[];
-  portada?: { frase?: string; cuadro: number };
+  // Si existe, reemplaza los whoosh automáticos (uno por cambio de clip) por estos instantes.
+  whoosh?: number[];
+  portada?: { frase?: string; cuadro: number; logo?: string };
 };
 
 export const FRASE_CIERRE =

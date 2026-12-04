@@ -169,10 +169,51 @@ const Cierre: React.FC<{ dur: number; start: number; palabras: Palabra[]; end: n
   );
 };
 
+// Frase a pantalla completa con golpe de zoom por línea. "*palabra*" → naranja.
+const Texto: React.FC<{ dur: number; start: number; lineas: { txt: string; en?: number; size?: number }[] }> = ({ dur, start, lineas }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  return (
+    <Pantalla dur={dur}>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", padding: "0 70px", gap: 10 }}>
+        {lineas.map((l, i) => {
+          const d = Math.round(((l.en ?? start) - start) * fps);
+          const p = spring({ frame: frame - d, fps, config: theme.spring.golpe });
+          const respira = 1 + 0.008 * Math.sin((frame - d) / 7);
+          return (
+            <div
+              key={i}
+              style={{
+                fontFamily: font.titulo,
+                fontWeight: 700,
+                fontSize: l.size ?? 120,
+                lineHeight: 1.08,
+                textAlign: "center",
+                color: color.negro,
+                opacity: Math.min(1, p * 1.5),
+                transform: `scale(${interpolate(p, [0, 1], [1.6, 1]) * respira})`,
+              }}
+            >
+              {l.txt.split(/(\*[^*]+\*)/g).map((part, j) =>
+                part.startsWith("*") ? (
+                  <span key={j} style={{ color: color.naranja }}>{part.slice(1, -1)}</span>
+                ) : (
+                  <React.Fragment key={j}>{part}</React.Fragment>
+                ),
+              )}
+            </div>
+          );
+        })}
+      </AbsoluteFill>
+    </Pantalla>
+  );
+};
+
 export const GolpeView: React.FC<{ g: Golpe; palabras: Palabra[] }> = ({ g, palabras }) => {
   const { fps } = useVideoConfig();
   const dur = Math.round((g.end - g.start) * fps);
   if (g.tipo === "jugada") return <Jugada dur={dur} />;
+  if (g.tipo === "texto") return <Texto dur={dur} start={g.start} lineas={g.lineas} />;
   if (g.tipo === "numero") return <Numero dur={dur} valor={g.valor} etiqueta={g.etiqueta} fuente={g.fuente} />;
   return <Cierre dur={dur} start={g.start} end={g.end} palabras={palabras} />;
 };
