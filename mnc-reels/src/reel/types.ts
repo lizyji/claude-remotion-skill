@@ -15,18 +15,22 @@ export type Fuente = string; // "Fuente: Reuters, 12 may 2026 · reuters.com"
 export type BRoll =
   | { tipo: "cita"; start: number; end: number; titular: string; medio?: string; fuente: Fuente } // plan B
   | { tipo: "pendiente"; start: number; end: number; id: string } // último recurso
-  | { tipo: "imagen"; start: number; end: number; src: string; fit?: "contain" | "cover"; fuente?: Fuente; zoom?: [number, number]; foco?: [number, number] }
+  | { tipo: "imagen"; start: number; end: number; src: string; fit?: "contain" | "cover"; fuente?: Fuente; zoom?: [number, number]; foco?: [number, number]; pildora?: string; pildoraEn?: number; alto?: number }
   | { tipo: "video"; start: number; end: number; src: string; desde?: number; fit?: "contain" | "cover"; fuente?: Fuente; recorte?: { x: number; y: number; w: number; h: number } }
   | { tipo: "logo"; start: number; end: number; src: string; etiqueta?: string; fuente?: Fuente }
   | { tipo: "contador"; start: number; end: number; valor: number; prefijo?: string; sufijo?: string; etiqueta: string; decimales?: number; fuente?: Fuente }
   | { tipo: "lista"; start: number; end: number; titulo?: string; items: string[]; cada?: number; check?: boolean; fuente?: Fuente }
   | { tipo: "tarjeta"; start: number; end: number; pildora?: string; titulo: string; texto?: string; fuente?: Fuente }
+  // Animación a la medida de un reel (src/components/anims). marcas = segundos relativos al inicio del clip
+  // en los que entra cada elemento (sincronizados con palabras de Manuel).
+  | { tipo: "anim"; start: number; end: number; nombre: string; marcas?: number[]; fuente?: Fuente }
   // Composición B/C: stock de PERSONAS a pantalla completa + Manuel recortado (matte con alfa).
   | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente };
 
 export type Golpe =
   | { tipo: "jugada"; start: number; end: number }
   | { tipo: "numero"; start: number; end: number; valor: string; etiqueta?: string; fuente?: Fuente }
+  | { tipo: "frase"; start: number; end: number; arriba: string; abajo: string }
   | { tipo: "cierre"; start: number; end: number };
 
 export type Reel = {
@@ -43,6 +47,10 @@ export type Reel = {
   golpes: Golpe[];
   pasos?: { start: number; end: number; n: number }[];
   sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass" }[];
+  // "auto" (default): whoosh en cada cambio de clip. "manual": solo los whoosh listados en sfx.
+  whoosh?: "auto" | "manual";
+  // true: sin subtítulos ni audio (para exportar los B-rolls sueltos recortando el panel)
+  soloPanel?: boolean;
   portada?: { frase?: string; cuadro: number };
 };
 

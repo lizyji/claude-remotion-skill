@@ -59,6 +59,27 @@ const Jugada: React.FC<{ dur: number }> = ({ dur }) => {
   );
 };
 
+// Frase a pantalla completa con golpe de zoom: arriba en negro, abajo gigante en naranja
+const Frase: React.FC<{ dur: number; arriba: string; abajo: string }> = ({ dur, arriba, abajo }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const a = spring({ frame, fps, config: theme.spring.suave });
+  const b = spring({ frame: frame - 5, fps, config: theme.spring.golpe });
+  const respira = 1 + 0.01 * Math.sin(frame / 6);
+  return (
+    <Pantalla dur={dur}>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", textAlign: "center", padding: 60 }}>
+        <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 100, lineHeight: 1.05, color: color.negro, opacity: a, transform: `translateY(${interpolate(a, [0, 1], [40, 0])}px)` }}>
+          {arriba}
+        </div>
+        <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 190, lineHeight: 1, color: color.naranja, marginTop: 10, opacity: Math.min(1, b * 1.5), transform: `scale(${interpolate(b, [0, 1], [1.6, 1]) * respira})` }}>
+          {abajo}
+        </div>
+      </AbsoluteFill>
+    </Pantalla>
+  );
+};
+
 const Numero: React.FC<{ dur: number; valor: string; etiqueta?: string; fuente?: string }> = ({ dur, valor, etiqueta, fuente }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -173,6 +194,7 @@ export const GolpeView: React.FC<{ g: Golpe; palabras: Palabra[] }> = ({ g, pala
   const { fps } = useVideoConfig();
   const dur = Math.round((g.end - g.start) * fps);
   if (g.tipo === "jugada") return <Jugada dur={dur} />;
+  if (g.tipo === "frase") return <Frase dur={dur} arriba={g.arriba} abajo={g.abajo} />;
   if (g.tipo === "numero") return <Numero dur={dur} valor={g.valor} etiqueta={g.etiqueta} fuente={g.fuente} />;
   return <Cierre dur={dur} start={g.start} end={g.end} palabras={palabras} />;
 };

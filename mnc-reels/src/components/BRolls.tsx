@@ -2,6 +2,7 @@ import React from "react";
 import { Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig, spring } from "remotion";
 import { theme } from "../theme";
 import type { BRoll } from "../reel/types";
+import { ANIMS } from "./anims";
 import { Check, ConIA, Entra, FuentePie, Pildora, Tarjeta, useEntradaSalida } from "./Base";
 
 const { color, font, layout } = theme;
@@ -59,12 +60,20 @@ export const BRollView: React.FC<{ b: BRoll; conPaso?: boolean }> = ({ b, conPas
       const [z0, z1] = b.zoom ?? [1, 1.08];
       const z = interpolate(frame, [0, dur], [z0, z1], { extrapolateRight: "clamp", easing: theme.ease.inOut });
       const [fx, fy] = b.foco ?? [50, 50];
+      const pp = spring({ frame: frame - Math.round((b.pildoraEn ?? 0.6) * fps), fps, config: theme.spring.golpe });
       body = (
-        <div style={{ width: 960, height: 600, borderRadius: theme.card.radius, border: theme.card.border, overflow: "hidden", background: color.blanco }}>
-          <Img
-            src={staticFile(b.src)}
-            style={{ width: "100%", height: "100%", objectFit: b.fit ?? "cover", transform: `scale(${z})`, transformOrigin: `${fx}% ${fy}%` }}
-          />
+        <div style={{ position: "relative" }}>
+          <div style={{ width: 960, height: b.alto ?? 600, borderRadius: theme.card.radius, border: theme.card.border, overflow: "hidden", background: color.blanco }}>
+            <Img
+              src={staticFile(b.src)}
+              style={{ width: "100%", height: "100%", objectFit: b.fit ?? "cover", transform: `scale(${z})`, transformOrigin: `${fx}% ${fy}%` }}
+            />
+          </div>
+          {b.pildora ? (
+            <div style={{ position: "absolute", left: 0, right: 0, bottom: -34, display: "flex", justifyContent: "center", transform: `scale(${pp})` }}>
+              <Pildora style={{ fontSize: 52, padding: "14px 40px", fontFamily: font.titulo, fontWeight: 700 }}>{b.pildora}</Pildora>
+            </div>
+          ) : null}
         </div>
       );
       break;
@@ -170,6 +179,11 @@ export const BRollView: React.FC<{ b: BRoll; conPaso?: boolean }> = ({ b, conPas
         </Tarjeta>
       );
       break;
+    case "anim": {
+      const A = ANIMS[b.nombre];
+      body = A ? <A dur={dur} marcas={(b.marcas ?? []).map((m) => Math.round(m * fps))} /> : null;
+      break;
+    }
     case "silueta":
       return null; // se dibuja a pantalla completa en Reel.tsx
   }
