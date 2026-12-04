@@ -14,6 +14,19 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
   const zoom = 1.25;
   return (
     <AbsoluteFill style={{ background: color.verde }}>
+      {reel.portada?.foto ? (
+        <Img
+          src={staticFile(reel.portada.foto)}
+          style={{
+            position: "absolute",
+            width: layout.W,
+            height: layout.H,
+            objectFit: "cover",
+            transformOrigin: `50% ${caraY}px`,
+            transform: `translateY(${1250 - caraY}px) scale(${zoom})`,
+          }}
+        />
+      ) : (
       <OffthreadVideo
         src={staticFile(reel.manuel)}
         muted
@@ -27,6 +40,7 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
           transform: `translateY(${1250 - caraY}px) scale(${zoom})`,
         }}
       />
+      )}
       <AbsoluteFill
         style={{
           height: 1000,

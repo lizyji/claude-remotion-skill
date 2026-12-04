@@ -55,7 +55,7 @@ export type Reel = {
   sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass" }[];
   // Si existe, reemplaza los whoosh automáticos (uno por cambio de clip) por estos instantes.
   whoosh?: number[];
-  portada?: { frase?: string; cuadro: number; logo?: string };
+  portada?: { frase?: string; cuadro: number; logo?: string; foto?: string }; // foto: cuadro extraído (PNG) del video
 };
 
 export const FRASE_CIERRE =

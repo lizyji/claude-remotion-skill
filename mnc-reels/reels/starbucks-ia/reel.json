@@ -3060,9 +3060,10 @@
   ],
   "caraYFuente": 0.57,
   "portada": {
-    "frase": "Starbucks apagó su IA a los 9 meses",
-    "cuadro": 3.5,
+    "frase": "Starbucks apagó su IA a los 9 meses",
+    "cuadro": 3.7,
     "logo": "reels/starbucks-ia/starbucks_logo.png",
-    "_nota": "PROPUESTA: Manuel no mandó frase; reemplazar por la frase EXACTA"
+    "_nota": "PROPUESTA: Manuel no mandó frase; reemplazar por la frase EXACTA",
+    "foto": "reels/starbucks-ia/portada_cuadro.png"
   }
 }
