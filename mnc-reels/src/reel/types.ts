@@ -22,12 +22,19 @@ export type BRoll =
   | { tipo: "lista"; start: number; end: number; titulo?: string; items: string[]; cada?: number; check?: boolean; fuente?: Fuente }
   | { tipo: "tarjeta"; start: number; end: number; pildora?: string; titulo: string; texto?: string; fuente?: Fuente }
   // Composición B/C: stock de PERSONAS a pantalla completa + Manuel recortado (matte con alfa).
-  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente };
+  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente }
+  // Foto real de una persona con su nombre en píldora
+  | { tipo: "persona"; start: number; end: number; src: string; nombre: string; cargo?: string; fuente?: Fuente }
+  // Animación hecha a la medida del reel (src/components/animaciones). "en" = tiempos de cada
+  // elemento en segundos del reel (se sincronizan con las palabras de Manuel).
+  | { tipo: "anim"; start: number; end: number; nombre: string; en?: number[]; fuente?: Fuente };
 
 export type Golpe =
   | { tipo: "jugada"; start: number; end: number }
   | { tipo: "numero"; start: number; end: number; valor: string; etiqueta?: string; fuente?: Fuente }
-  | { tipo: "cierre"; start: number; end: number };
+  | { tipo: "cierre"; start: number; end: number }
+  // Frase corta a pantalla completa con golpe de zoom: "arriba" en negro, "grande" en naranja.
+  | { tipo: "texto"; start: number; end: number; arriba?: string; grande: string; abajo?: string; enAbajo?: number; icono?: "aceituna"; sinSalida?: boolean };
 
 export type Reel = {
   slug: string;
@@ -43,7 +50,9 @@ export type Reel = {
   golpes: Golpe[];
   pasos?: { start: number; end: number; n: number }[];
   sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass" }[];
-  portada?: { frase?: string; cuadro: number };
+  // false = sin whoosh automático en cada cambio de clip (se ponen a mano en sfx)
+  whooshAuto?: boolean;
+  portada?: { frase?: string; cuadro: number; foto?: string; zoom?: number; resaltar?: string[]; icono?: "aceituna" };
 };
 
 export const FRASE_CIERRE =

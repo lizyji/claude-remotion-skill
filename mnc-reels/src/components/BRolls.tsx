@@ -2,6 +2,7 @@ import React from "react";
 import { Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig, spring } from "remotion";
 import { theme } from "../theme";
 import type { BRoll } from "../reel/types";
+import { ANIMACIONES } from "./Animaciones";
 import { Check, ConIA, Entra, FuentePie, Pildora, Tarjeta, useEntradaSalida } from "./Base";
 
 const { color, font, layout } = theme;
@@ -170,6 +171,27 @@ export const BRollView: React.FC<{ b: BRoll; conPaso?: boolean }> = ({ b, conPas
         </Tarjeta>
       );
       break;
+    case "persona":
+      body = (
+        <div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
+          <div style={{ width: 460, height: 500, borderRadius: theme.card.radius, border: theme.card.border, overflow: "hidden", background: color.blanco }}>
+            <Img
+              src={staticFile(b.src)}
+              style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 20%", transform: `scale(${interpolate(frame, [0, dur], [1, 1.07])})` }}
+            />
+          </div>
+          <div style={{ marginTop: -36, display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
+            <Pildora tono="negro" style={{ fontSize: 46, padding: "12px 40px" }}>{b.nombre}</Pildora>
+            {b.cargo ? <Pildora style={{ fontSize: 30, padding: "8px 26px" }}>{b.cargo}</Pildora> : null}
+          </div>
+        </div>
+      );
+      break;
+    case "anim": {
+      const A = ANIMACIONES[b.nombre];
+      body = A ? <A start={b.start} en={b.en ?? []} /> : null;
+      break;
+    }
     case "silueta":
       return null; // se dibuja a pantalla completa en Reel.tsx
   }
