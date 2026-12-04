@@ -78,7 +78,7 @@ rel = lambda base, *xs: [round(x - base, 3) for x in xs]
 
 RD = "Fuente: Restaurant Dive, 16 jul 2019 · restaurantdive.com"
 DOM = "Fuente: Domino's Australia, campaña DOM Pizza Checker, may 2019"
-ELEVEN = "Fuente: Domino's Australia · comercial DOM Pizza Checker (Elevencom), 2019"
+FOTO_PIZZA = "Fuente: Gpkp, Wikimedia Commons, 2025 · CC BY-SA 4.0"
 
 b1_end = t("su calificación")
 b2_end = t("y en cuanto", T2)
@@ -103,10 +103,10 @@ reel["broll"] = [
     {"tipo": "imagen", "start": b4a_end, "end": b5, "src": "reels/dominos/dom_tienda.jpg", "foco": [60, 40], "zoom": [1.0, 1.1], "fuente": DOM, "pildora": "DOM Pizza Checker", "pildoraEn": 0.5},
     {"tipo": "anim", "nombre": "B5Revision", "start": b5, "end": b6, "fuente": RD,
      "marcas": rel(b5, t("ingredientes", b5 - 0.1) + 0.3, t("repartidos", b5), t("tamaño", b5), t("contra", b5), t("se vuelve", b5))},
-    {"tipo": "anim", "nombre": "B6Celular", "start": b6, "end": T4, "fuente": ELEVEN, "marcas": rel(b6, t("la foto", b6) - 0.2)},
+    {"tipo": "anim", "nombre": "B6Celular", "start": b6, "end": T4, "fuente": FOTO_PIZZA, "marcas": rel(b6, t("la foto", b6) - 0.2)},
     # TOMA 4 · lo que me voló la cabeza (B7 = golpe a pantalla completa)
     {"tipo": "anim", "nombre": "B8Tachado", "start": b8, "end": b8b, "marcas": rel(b8, fin("fíjate más", b8), t("pusieron", b8), t("nunca se cansa", b8))},
-    {"tipo": "imagen", "start": b8b, "end": T5, "src": "reels/dominos/restaurantdive_titular.png", "fit": "contain", "alto": 420, "zoom": [1.0, 1.04], "fuente": RD, "pildora": "+15% en 1 mes", "pildoraEn": round(t("15%", b8b) - b8b, 3)},
+    {"tipo": "imagen", "start": b8b, "end": T5, "src": "reels/dominos/restaurantdive_titular.png", "fit": "contain", "alto": 420, "zoom": [1.0, 1.0], "fuente": RD, "pildora": "+15% en 1 mes", "pildoraEn": round(t("15%", b8b) - b8b, 3)},
     # TOMA 5 · tu negocio
     {"tipo": "tarjeta", "start": T5, "end": b9, "pildora": "Tu negocio", "titulo": "¿Qué sale sin que nadie lo revise?"},
     {"tipo": "anim", "nombre": "B9Documentos", "start": b9, "end": b10, "marcas": rel(b9, b9, t("Un pedido", b9), t("Una factura", b9))},

@@ -261,9 +261,9 @@ const B6Celular: React.FC<AnimProps> = ({ marcas }) => {
   const frame = useCurrentFrame();
   return (
     <div style={{ position: "relative", width: 960, height: 600 }}>
-      {/* cuadro real del comercial DOM Pizza Checker (Elevencom, 2019) */}
+      {/* foto real de una pizza de Domino's (Gpkp, Wikimedia Commons, CC BY-SA 4.0) */}
       <div style={{ position: "absolute", left: 0, top: 30, width: 700, height: 540, borderRadius: theme.card.radius, border: theme.card.border, overflow: "hidden" }}>
-        <Img src={staticFile("reels/dominos/dom_clientes.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "60% 50%", transform: `scale(${1 + frame * 0.0012})` }} />
+        <Img src={staticFile("reels/dominos/dom_pizza_real.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 50%", transform: `scale(${1 + frame * 0.0012})` }} />
       </div>
     <div style={{ position: "absolute", right: 0, top: 0, transform: `translateY(${lerp(tel, 200, 0)}px)`, opacity: tel }}>
       <div style={{ width: 360, height: 600, background: color.negro, borderRadius: 56, padding: 16, boxSizing: "border-box" }}>
