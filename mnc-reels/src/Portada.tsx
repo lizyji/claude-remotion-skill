@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, OffthreadVideo, staticFile } from "remotion";
 import { theme } from "./theme";
 import type { Reel } from "./reel/types";
-import { ConIA } from "./components/Base";
+import { ConIA, Pildora } from "./components/Base";
 
 const { color, font, layout } = theme;
 
@@ -38,7 +38,7 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
       <div
         style={{
           position: "absolute",
-          top: 260,
+          top: 300,
           left: 70,
           right: 70,
           textAlign: "center",
@@ -50,6 +50,11 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
         }}
       >
         <ConIA texto={frase} />
+        {reel.portada?.pildora ? (
+          <div style={{ marginTop: 40 }}>
+            <Pildora style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 60, padding: "18px 48px" }}>{reel.portada.pildora}</Pildora>
+          </div>
+        ) : null}
       </div>
     </AbsoluteFill>
   );

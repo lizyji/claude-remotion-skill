@@ -125,7 +125,7 @@ reel.pop("musica", None)
 reel["whoosh"] = "manual"
 reel["sfx"] = [{"t": round(T3 - 0.08, 3), "s": "whoosh"}, {"t": round(T4 - 0.08, 3), "s": "whoosh"}, {"t": round(T6 - 0.08, 3), "s": "whoosh"}]
 # Portada: frase PROPUESTA (falta confirmar con Lizy; se cambia aquí y se re-renderiza el still)
-reel["portada"] = {"frase": "Domino's revisa cada pizza con IA", "cuadro": 31.5}
+reel["portada"] = {"frase": "Domino's revisa cada pizza con IA", "cuadro": 31.5, "pildora": "+15% de calidad en 1 mes"}
 
 R.write_text(json.dumps(reel, ensure_ascii=False, indent=1))
 for b in reel["broll"]:

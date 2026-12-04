@@ -51,7 +51,7 @@ export type Reel = {
   whoosh?: "auto" | "manual";
   // true: sin subtítulos ni audio (para exportar los B-rolls sueltos recortando el panel)
   soloPanel?: boolean;
-  portada?: { frase?: string; cuadro: number };
+  portada?: { frase?: string; cuadro: number; pildora?: string };
 };
 
 export const FRASE_CIERRE =
