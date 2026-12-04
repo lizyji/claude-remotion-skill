@@ -92,14 +92,19 @@ const Carton: React.FC<{ x: number; base: number; o: number; s: number }> = ({ x
     <rect x={24} y={-136} width={18} height={10} fill={color.negro} />
   </g>
 );
-const Botella: React.FC<{ x: number; base: number; o: number; s: number }> = ({ x, base, o, s }) => (
-  <g opacity={o} transform={`translate(${x + 22} ${base}) scale(${s}) translate(${-22} 0)`}>
-    <rect x={16} y={-146} width={12} height={22} fill={color.negro} />
-    <rect x={10} y={-126} width={24} height={18} rx={4} fill={color.gris} stroke={color.negro} strokeWidth={3} />
-    <rect x={0} y={-110} width={44} height={110} rx={10} fill={color.gris} stroke={color.negro} strokeWidth={3} />
-    <rect x={0} y={-80} width={44} height={36} fill={color.naranja} stroke={color.negro} strokeWidth={3} />
-  </g>
-);
+// fantasma: "la IA no la ve" → solo contorno gris punteado (sin transparencias que tiñan el naranja)
+const Botella: React.FC<{ x: number; base: number; o: number; s: number; fantasma?: boolean }> = ({ x, base, o, s, fantasma }) => {
+  const st = fantasma ? { stroke: color.gris, strokeWidth: 3, strokeDasharray: "7 6" } : { stroke: color.negro, strokeWidth: 3 };
+  const relleno = fantasma ? color.blanco : color.gris;
+  return (
+    <g opacity={o} transform={`translate(${x + 22} ${base}) scale(${s}) translate(${-22} 0)`}>
+      <rect x={16} y={-146} width={12} height={22} fill={fantasma ? color.blanco : color.negro} {...(fantasma ? st : {})} />
+      <rect x={10} y={-126} width={24} height={18} rx={4} fill={relleno} {...st} />
+      <rect x={0} y={-110} width={44} height={110} rx={10} fill={relleno} {...st} />
+      <rect x={0} y={-80} width={44} height={36} fill={fantasma ? color.blanco : color.naranja} {...st} />
+    </g>
+  );
+};
 const Caja: React.FC<{ x: number; base: number; o: number; s: number }> = ({ x, base, o, s }) => (
   <g opacity={o} transform={`translate(${x + 40} ${base}) scale(${s}) translate(${-40} 0)`}>
     <rect x={0} y={-84} width={80} height={84} fill={color.verde} stroke={color.negro} strokeWidth={3} />
@@ -141,7 +146,7 @@ export const Anaquel: React.FC<AnaquelProps> = ({ start, end, modo, t = {} }) =>
   const nJarabe = malJarabe > 0.05 ? "0" : "8";
   const sacudeL = malLeche > 0.05 ? Math.sin(frame * 1.7) * 5 * Math.max(0, 1 - (now - at("leche12")) / 0.6) : 0;
   const sacudeJ = malJarabe > 0.05 ? Math.sin(frame * 1.7) * 5 * Math.max(0, 1 - (now - at("jarabes0")) / 0.6) : 0;
-  const botOpac = modo === "mal" ? 1 - 0.7 * Math.min(1, malJarabe) : 1;
+  const fantasma = modo === "mal" && malJarabe > 0.3;
 
   // Reacomodar: leches ↔ cajas cambian de lugar, jarabes se aprietan
   const sw = modo === "reacomodar" ? Math.min(1, r(at("mueve1"))) : 0;
@@ -181,7 +186,7 @@ export const Anaquel: React.FC<AnaquelProps> = ({ start, end, modo, t = {} }) =>
         ))}
         {/* fila 2: 8 jarabes */}
         {Array.from({ length: 8 }).map((_, i) => (
-          <Botella key={`b${i}`} x={botX(i)} base={530 + lift(sw2) * (i % 2 ? 0.5 : 0.3)} o={Math.min(1, pJarabe) * botOpac} s={interpolate(pJarabe, [0, 1], [0.4, 1])} />
+          <Botella key={`b${i}`} x={botX(i)} base={530 + lift(sw2) * (i % 2 ? 0.5 : 0.3)} o={Math.min(1, pJarabe)} s={interpolate(pJarabe, [0, 1], [0.4, 1])} fantasma={fantasma} />
         ))}
         {/* "no veía las botellas": ojo tachado */}
         {modo === "mal" && malJarabe > 0.05 ? (
@@ -379,7 +384,7 @@ export const LineaBaja: React.FC<{ start: number; end: number; etiquetaY: string
       {marcas.map((m, i) => {
         const p = r(m.en, "golpe");
         return (
-          <div key={i} style={{ position: "absolute", right: 40, top: 70 + i * 86, opacity: Math.min(1, p), transform: `scale(${interpolate(p, [0, 1], [0.6, 1])})`, transformOrigin: "right center" }}>
+          <div key={i} style={{ position: "absolute", right: 40, top: 112 + i * 86, opacity: Math.min(1, p), transform: `scale(${interpolate(p, [0, 1], [0.6, 1])})`, transformOrigin: "right center" }}>
             <Pildora tono={i === marcas.length - 1 ? "naranja" : "negro"}>{m.txt}</Pildora>
           </div>
         );
