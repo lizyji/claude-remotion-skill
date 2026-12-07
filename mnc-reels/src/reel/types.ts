@@ -45,6 +45,10 @@ export type Golpe =
   // CTA a pantalla completa: fondo verde claro, texto negro, la palabra en naranja
   | { tipo: "cta"; start: number; end: number; antes: string; palabra: string; sub?: string };
 
+export type Overlay =
+  | { tipo: "logo"; start: number; end: number; src: string; ancho?: number; y?: number }
+  | { tipo: "cta"; start: number; end: number; antes: string; palabra: string; sub?: string; y?: number };
+
 export type Reel = {
   slug: string;
   duracion: number; // segundos
@@ -58,6 +62,10 @@ export type Reel = {
   broll: BRoll[];
   golpes: Golpe[];
   pasos?: { start: number; end: number; n: number }[];
+  // Elementos encima del video a pantalla completa (sin panel verde): logo con contorno blanco, CTA
+  overlays?: Overlay[];
+  // Zonas a difuminar sobre el video completo (datos privados o elementos de OMNA), en px del lienzo
+  tapar?: { start: number; end: number; x: number; y: number; w: number; h: number }[];
   soloPanel?: boolean; // true: solo el panel de B-roll (para exportar los B-rolls sueltos)
   whooshAuto?: boolean; // false: sin whoosh automático en cada cambio de clip (ponlos a mano en sfx)
   sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass" }[];

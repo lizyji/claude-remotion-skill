@@ -7,6 +7,7 @@ import { Manuel } from "./components/Manuel";
 import { BRollView } from "./components/BRolls";
 import { GolpeView } from "./components/Golpes";
 import { Paso, Subtitulos } from "./components/Subtitulos";
+import { OverlayView } from "./components/Overlays";
 import { FuentePie } from "./components/Base";
 
 const { color, layout } = theme;
@@ -30,6 +31,7 @@ const sfxAuto = (reel: ReelData) => {
   }
   for (const g of reel.golpes) out.push({ t: g.start, s: g.tipo === "cierre" && reel.whooshAuto !== false ? "whoosh" : "bass" });
   for (const p of reel.pasos ?? []) out.push({ t: p.start, s: "click" });
+  for (const o of reel.overlays ?? []) out.push({ t: o.start + 0.1, s: "pop" });
   return [...out, ...(reel.sfx ?? [])];
 };
 
@@ -61,6 +63,13 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
     <AbsoluteFill style={{ background: color.verde }}>
       {/* 1 · Manuel (con su audio, ya normalizado a −14 LUFS) */}
       {reel.soloPanel ? null : <Manuel src={reel.manuel} mezcla={m} zoom={zoom} caraYFuente={caraY} />}
+
+      {/* 1b · Difuminado de zonas que no deben verse (OMNA, datos privados) */}
+      {(reel.tapar ?? [])
+        .filter((z) => t >= z.start && t < z.end)
+        .map((z, i) => (
+          <div key={`tp${i}`} style={{ position: "absolute", left: z.x, top: z.y, width: z.w, height: z.h, backdropFilter: "blur(14px)", WebkitBackdropFilter: "blur(14px)", borderRadius: 12 }} />
+        ))}
 
       {/* 2 · Panel verde claro que se funde hacia Manuel (composición A) */}
       <AbsoluteFill
@@ -95,7 +104,17 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
       {paso && !golpe ? <Paso n={paso.n} p={spring({ frame: frame - f(paso.start), fps, config: theme.spring.golpe })} /> : null}
 
       {/* 5 · Subtítulos (ocultos en golpes y cierre) */}
-      {bloque && !golpe && !reel.soloPanel ? <Subtitulos bloque={bloque} t={t} /> : null}
+      {/*    con panel: en la unión (y=960); Manuel o su pantalla completos: abajo */}
+      {bloque && !golpe && !reel.soloPanel ? (
+        <Subtitulos bloque={bloque} t={t} y={interpolate(m, [0, 1], [layout.subYCompleta, layout.subY])} />
+      ) : null}
+
+      {/* 5b · Overlays sobre el video completo (logo con contorno blanco, CTA) */}
+      {(reel.overlays ?? []).map((o, i) => (
+        <Sequence key={`ov${i}`} from={f(o.start)} durationInFrames={Math.max(1, f(o.end) - f(o.start))} layout="none">
+          <OverlayView o={o} />
+        </Sequence>
+      ))}
 
       {/* 6 · Golpes a pantalla completa */}
       {reel.golpes.map((g, i) => (
