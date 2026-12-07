@@ -61,7 +61,7 @@ export type Reel = {
   soloPanel?: boolean; // true: solo el panel de B-roll (para exportar los B-rolls sueltos)
   whooshAuto?: boolean; // false: sin whoosh automático en cada cambio de clip (ponlos a mano en sfx)
   sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass" }[];
-  portada?: { frase?: string; cuadro: number };
+  portada?: { frase?: string; cuadro: number; resalta?: string; logo?: string; imagen?: string };
 };
 
 export const FRASE_CIERRE =

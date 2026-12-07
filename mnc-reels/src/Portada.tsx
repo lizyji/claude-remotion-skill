@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, OffthreadVideo, staticFile } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, staticFile } from "remotion";
 import { theme } from "./theme";
 import type { Reel } from "./reel/types";
 import { ConIA } from "./components/Base";
@@ -14,19 +14,27 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
   const zoom = 1.25;
   return (
     <AbsoluteFill style={{ background: color.verde }}>
+      {reel.portada?.imagen ? (
+        // cuadro ya extraído del video (más fiable que buscar el cuadro dentro de un still)
+        <Img
+          src={staticFile(reel.portada.imagen)}
+          style={{ position: "absolute", width: layout.W, height: layout.H, objectFit: "cover", transformOrigin: `50% ${caraY}px`, transform: `translateY(${1250 - caraY}px) scale(${zoom})` }}
+        />
+      ) : (
       <OffthreadVideo
-        src={staticFile(reel.manuel)}
-        muted
-        startFrom={Math.round((reel.portada?.cuadro ?? 1) * 30)}
-        style={{
-          position: "absolute",
-          width: layout.W,
-          height: layout.H,
-          objectFit: "cover",
-          transformOrigin: `50% ${caraY}px`,
-          transform: `translateY(${1250 - caraY}px) scale(${zoom})`,
-        }}
-      />
+          src={staticFile(reel.manuel)}
+          muted
+          startFrom={Math.round((reel.portada?.cuadro ?? 1) * 30)}
+          style={{
+            position: "absolute",
+            width: layout.W,
+            height: layout.H,
+            objectFit: "cover",
+            transformOrigin: `50% ${caraY}px`,
+            transform: `translateY(${1250 - caraY}px) scale(${zoom})`,
+          }}
+        />
+      )}
       <AbsoluteFill
         style={{
           height: 1000,
@@ -49,7 +57,18 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
           color: color.negro,
         }}
       >
-        <ConIA texto={frase} />
+        {reel.portada?.logo ? (
+          <Img src={staticFile(reel.portada.logo)} style={{ width: 300, display: "block", margin: "0 auto 40px" }} />
+        ) : null}
+        {reel.portada?.resalta && frase.includes(reel.portada.resalta) ? (
+          <>
+            <ConIA texto={frase.split(reel.portada.resalta)[0]} />
+            <span style={{ color: color.naranja }}>{reel.portada.resalta}</span>
+            <ConIA texto={frase.split(reel.portada.resalta).slice(1).join(reel.portada.resalta)} />
+          </>
+        ) : (
+          <ConIA texto={frase} />
+        )}
       </div>
     </AbsoluteFill>
   );

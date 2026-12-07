@@ -2422,6 +2422,9 @@
   "whooshAuto": false,
   "portada": {
     "frase": "Un ejército de agentes sin programar",
-    "cuadro": 20.0
+    "cuadro": 45.6,
+    "resalta": "sin programar",
+    "logo": "reels/grokbot-agentes/grok_logo.svg",
+    "imagen": "reels/grokbot-agentes/portada_cuadro.png"
   }
 }
