@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@800&family=Readex+Pro:wght@600;700&display=swap">
+<style>
+:root{--naranja:#fd5b02;--tinta:#050505;--blanco:#fff}
+body{margin:0}
+.reel{width:1080px;height:1920px;position:relative;overflow:hidden;background:url(fondo.png) center/cover}
+.manuel{position:absolute;left:50%;width:1134px;top:130px;transform:translateX(-50%)}
+.stack{position:absolute;left:60px;right:60px;top:325px;display:flex;flex-direction:column;align-items:center}
+.pill{background:var(--blanco);border-radius:32px;padding:30px 56px;height:150px;box-sizing:border-box;display:flex;align-items:center;margin-bottom:-6px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.28));position:relative;z-index:1}
+.pill img{height:90px}
+.grupo{filter:drop-shadow(0 10px 24px rgba(0,0,0,.28));display:flex;flex-direction:column;align-items:center;position:relative}
+.grupo.b{z-index:2}.grupo.n{z-index:3;margin-top:-16px}
+.l{font-family:Poppins;font-weight:800;letter-spacing:-.02em;line-height:1;padding:18px 40px 26px;border-radius:36px;white-space:nowrap}
+.l+.l{margin-top:-16px}
+.b .l{background:var(--blanco);color:var(--tinta);font-size:112px}
+.n .l{background:var(--naranja);color:var(--blanco);font-size:124px}
+.sub{position:relative;display:inline-block}
+.sub svg{position:absolute;left:-4%;width:108%;bottom:-14px;height:28px;overflow:visible}
+.rafaga{position:absolute;right:40px;top:8px;width:130px;height:130px;z-index:4}
+.sk{position:absolute;filter:drop-shadow(10px 0 0 #fff) drop-shadow(-10px 0 0 #fff) drop-shadow(0 10px 0 #fff) drop-shadow(0 -10px 0 #fff) drop-shadow(0 10px 24px rgba(0,0,0,.28))}
+.lbl{font:600 48px/1.1 'Readex Pro';letter-spacing:-.01em;fill:var(--tinta)}
+</style></head><body><div class="reel" id="reel">
+<img class="manuel" src="manuel_cut.png">
+<!-- Sticker izq: chat que solo responde -->
+<svg class="sk" style="left:64px;top:1070px" width="184" height="175" viewBox="0 0 210 200">
+  <path d="M20 16h170a14 14 0 0 1 14 14v96a14 14 0 0 1-14 14H82l-42 36v-36H20a14 14 0 0 1-14-14V30a14 14 0 0 1 14-14z" fill="#fff" stroke="#050505" stroke-width="12" stroke-linejoin="round"/>
+  <circle cx="64" cy="78" r="12" fill="#050505"/><circle cx="105" cy="78" r="12" fill="#050505"/><circle cx="146" cy="78" r="12" fill="#fd5b02"/>
+</svg>
+<!-- Sticker der: laptop cerrada + engrane (el agente sigue) -->
+<svg class="sk" style="left:828px;top:1056px" width="180" height="192" viewBox="0 0 206 220">
+  <circle cx="103" cy="78" r="62" fill="#fff" stroke="#050505" stroke-width="12"/>
+  <g stroke="#fd5b02" stroke-width="12" stroke-linecap="round"><path d="M103 34v14M103 108v14M59 78h14M133 78h14M72 47l10 10M124 99l10 10M72 109l10-10M124 57l10-10"/></g>
+  <circle cx="103" cy="78" r="18" fill="#fff" stroke="#fd5b02" stroke-width="12"/>
+  <rect x="22" y="168" width="162" height="22" rx="8" fill="#fff" stroke="#050505" stroke-width="12"/>
+  <path d="M10 206h186" stroke="#050505" stroke-width="12" stroke-linecap="round"/>
+</svg>
+<div class="stack">
+  <div class="pill"><img src="grok-logo-negro.svg"></div>
+  <div class="grupo b"><div class="l">Chat vs. agente</div><div class="l">uno responde,</div></div>
+  <div class="grupo n"><div class="l">otro <span class="sub">trabaja<svg viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M4 18 C 50 8, 140 6, 196 14" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg></span>.</div></div>
+  <svg class="rafaga" viewBox="0 0 120 120"><g fill="none" stroke-linecap="round"><g stroke="#fff" stroke-width="26"><path d="M28 70 L18 18"/><path d="M50 82 L98 40"/><path d="M60 104 L110 98"/></g><g stroke="#fd5b02" stroke-width="14"><path d="M28 70 L18 18"/><path d="M50 82 L98 40"/><path d="M60 104 L110 98"/></g></g></svg>
+</div>
+</div></body></html>
