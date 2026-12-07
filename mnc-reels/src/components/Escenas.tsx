@@ -143,7 +143,7 @@ export const Laptop: React.FC<{ titulo: string; resalta?: string; checks: string
           <path d="M14 204 H326 L306 232 H34 Z" fill={color.blanco} stroke={color.negro} strokeWidth="7" strokeLinejoin="round" />
           <rect x="140" y="204" width="60" height="9" rx="4" fill={color.naranja} />
         </svg>
-        <Tarjeta style={{ padding: "28px 36px", display: "flex", flexDirection: "column", gap: 18 }}>
+        <Tarjeta style={{ padding: "28px 36px", display: "flex", flexDirection: "column", gap: 18, opacity: Math.min(1, spring({ frame: frame - Math.round(0.75 * fps), fps, config: theme.spring.suave }) * 1.5) }}>
           {checks.map((c, i) => {
             const p = spring({ frame: frame - Math.round((0.9 + i * 0.7) * fps), fps, config: theme.spring.golpe });
             return (
