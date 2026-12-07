@@ -30,18 +30,26 @@ export const Subtitulos: React.FC<{ bloque: BloqueSub; t: number }> = ({ bloque,
         textAlign: "center",
       }}
     >
-      {bloque.words.map((w, i) => (
-        <span
-          key={i}
-          style={
-            stroke
-              ? { color: color.negro, WebkitTextStroke: `${sub.stroke * 2}px ${color.negro}`, strokeLinejoin: "round" }
-              : { color: w.key ? color.naranja : color.blanco }
-          }
-        >
-          {w.w}
-        </span>
-      ))}
+      {bloque.words.map((w, i) =>
+        w.br ? (
+          <div key={i} style={{ flexBasis: "100%", height: 0 }} />
+        ) : (
+          <span
+            key={i}
+            style={
+              stroke
+                ? { color: color.negro, WebkitTextStroke: `${sub.stroke * 2}px ${color.negro}`, strokeLinejoin: "round" }
+                : {
+                    color: w.key || w.nuevo ? color.naranja : color.blanco,
+                    // corrección: palabra tachada con raya naranja; el audio no se toca
+                    ...(w.tachado ? { textDecoration: "line-through", textDecorationColor: color.naranja, textDecorationThickness: 9 } : {}),
+                  }
+            }
+          >
+            {w.nuevo ? w.w.toUpperCase() : w.w}
+          </span>
+        ),
+      )}
     </div>
   );
   return (

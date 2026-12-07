@@ -3,6 +3,7 @@ import { Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideo
 import { theme } from "../theme";
 import type { BRoll } from "../reel/types";
 import { Check, ConIA, Entra, FuentePie, Pildora, Tarjeta, useEntradaSalida } from "./Base";
+import { Conexiones, Correccion, Cta, Formacion, Ideas, Laptop, Organigrama, Pregunta, TitularLogo } from "./Escenas";
 
 const { color, font, layout } = theme;
 const AREA = { left: 60, top: layout.panelTop, width: 960, height: layout.panelBottom - layout.panelTop };
@@ -52,6 +53,7 @@ export const BRollView: React.FC<{ b: BRoll; conPaso?: boolean }> = ({ b, conPas
       body = (
         <Tarjeta fondo={color.verde} style={{ width: 860, textAlign: "center" }}>
           <Titulo size={56} style={{ color: color.gris }}>[Grabación pendiente: {b.id}]</Titulo>
+          {b.nota ? <div style={{ fontFamily: font.texto, fontSize: 34, color: color.gris, marginTop: 16 }}>{b.nota}</div> : null}
         </Tarjeta>
       );
       break;
@@ -70,25 +72,32 @@ export const BRollView: React.FC<{ b: BRoll; conPaso?: boolean }> = ({ b, conPas
       break;
     }
     case "video": {
-      const z = interpolate(frame, [0, dur], [1, 1.05], { extrapolateRight: "clamp", easing: theme.ease.inOut });
+      const z = interpolate(frame, [0, dur], [1, 1.06], { extrapolateRight: "clamp", easing: theme.ease.inOut });
       const r = b.recorte ?? { x: 0, y: 0, w: 1, h: 1 };
+      const [W, H] = [960, 600];
+      const [fw, fh] = [b.fuenteW ?? 1080, b.fuenteH ?? 1920];
+      // escala para que el recorte cubra la tarjeta, centrado
+      const s = Math.max(W / (r.w * fw), H / (r.h * fh));
+      const left = -r.x * fw * s + (W - r.w * fw * s) / 2;
+      const top = -r.y * fh * s + (H - r.h * fh * s) / 2;
       body = (
-        <div style={{ width: 960, height: 600, borderRadius: theme.card.radius, border: theme.card.border, overflow: "hidden", background: color.negro, position: "relative" }}>
-          <div style={{ position: "absolute", inset: 0, transform: `scale(${z})` }}>
-            <OffthreadVideo
-              src={staticFile(b.src)}
-              muted
-              startFrom={Math.round((b.desde ?? 0) * fps)}
-              style={{
-                position: "absolute",
-                width: `${100 / r.w}%`,
-                height: `${100 / r.h}%`,
-                left: `${(-r.x / r.w) * 100}%`,
-                top: `${(-r.y / r.h) * 100}%`,
-                objectFit: b.fit ?? "cover",
-              }}
-            />
+        <div style={{ position: "relative" }}>
+          <div style={{ width: W, height: H, borderRadius: theme.card.radius, border: theme.card.border, overflow: "hidden", background: color.negro, position: "relative" }}>
+            <div style={{ position: "absolute", inset: 0, transform: `scale(${z})` }}>
+              <OffthreadVideo
+                src={staticFile(b.src)}
+                muted
+                playbackRate={b.velocidad ?? 1}
+                startFrom={Math.round((b.desde ?? 0) * fps)}
+                style={{ position: "absolute", left, top, width: fw * s, height: fh * s, maxWidth: "none" }}
+              />
+            </div>
           </div>
+          {b.etiqueta ? (
+            <div style={{ position: "absolute", left: 0, right: 0, top: -32, display: "flex", justifyContent: "center" }}>
+              <Pildora style={{ fontSize: 40, border: theme.card.border }}>{b.etiqueta}</Pildora>
+            </div>
+          ) : null}
         </div>
       );
       break;
@@ -169,6 +178,33 @@ export const BRollView: React.FC<{ b: BRoll; conPaso?: boolean }> = ({ b, conPas
           ) : null}
         </Tarjeta>
       );
+      break;
+    case "formacion":
+      body = <Formacion filas={b.filas} columnas={b.columnas} />;
+      break;
+    case "titularLogo":
+      body = <TitularLogo logo={b.logo} titulo={b.titulo} pildora={b.pildora} />;
+      break;
+    case "laptop":
+      body = <Laptop titulo={b.titulo} resalta={b.resalta} checks={b.checks} />;
+      break;
+    case "organigrama":
+      body = <Organigrama jefe={b.jefe} especialistas={b.especialistas} />;
+      break;
+    case "conexiones":
+      body = <Conexiones herramientas={b.herramientas} />;
+      break;
+    case "pregunta":
+      body = <Pregunta texto={b.texto} />;
+      break;
+    case "ideas":
+      body = <Ideas titulo={b.titulo} etiqueta={b.etiqueta} items={b.items} cada={b.cada} />;
+      break;
+    case "correccion":
+      body = <Correccion pildora={b.pildora} tachado={b.tachado} nuevo={b.nuevo} detalle={b.detalle} />;
+      break;
+    case "cta":
+      body = <Cta antes={b.antes} palabra={b.palabra} sub={b.sub} escala={0.85} />;
       break;
     case "silueta":
       return null; // se dibuja a pantalla completa en Reel.tsx

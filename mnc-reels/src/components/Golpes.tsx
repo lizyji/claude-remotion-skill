@@ -3,6 +3,7 @@ import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } fr
 import { theme } from "../theme";
 import { FRASE_CIERRE, type Golpe, type Palabra } from "../reel/types";
 import { FuentePie } from "./Base";
+import { Cta } from "./Escenas";
 
 const { color, font } = theme;
 
@@ -169,10 +170,25 @@ const Cierre: React.FC<{ dur: number; start: number; palabras: Palabra[]; end: n
   );
 };
 
+// CTA final a pantalla completa (fondo verde claro, texto negro, palabra en naranja). Se queda hasta el final.
+const CtaPantalla: React.FC<{ antes: string; palabra: string; sub?: string }> = (props) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = spring({ frame, fps, config: theme.spring.rapido });
+  return (
+    <AbsoluteFill style={{ background: color.verde, opacity: p, transform: `scale(${interpolate(p, [0, 1], [1.06, 1])})` }}>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", paddingBottom: 200 }}>
+        <Cta {...props} escala={1.15} />
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
 export const GolpeView: React.FC<{ g: Golpe; palabras: Palabra[] }> = ({ g, palabras }) => {
   const { fps } = useVideoConfig();
   const dur = Math.round((g.end - g.start) * fps);
   if (g.tipo === "jugada") return <Jugada dur={dur} />;
+  if (g.tipo === "cta") return <CtaPantalla antes={g.antes} palabra={g.palabra} sub={g.sub} />;
   if (g.tipo === "numero") return <Numero dur={dur} valor={g.valor} etiqueta={g.etiqueta} fuente={g.fuente} />;
   return <Cierre dur={dur} start={g.start} end={g.end} palabras={palabras} />;
 };

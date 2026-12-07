@@ -17,12 +17,18 @@ const dB = (x: number) => Math.pow(10, x / 20);
 const sfxAuto = (reel: ReelData) => {
   const out: { t: number; s: string }[] = [];
   for (const b of reel.broll) {
-    out.push({ t: Math.max(0, b.start - 0.08), s: "whoosh" });
+    if (reel.whooshAuto !== false) out.push({ t: Math.max(0, b.start - 0.08), s: "whoosh" });
     if (b.tipo === "lista") b.items.forEach((_, i) => out.push({ t: b.start + 0.35 + i * (b.cada ?? 1.2), s: "pop" }));
     if (b.tipo === "contador") out.push({ t: b.start + 0.2 + 1.0, s: "tick" });
-    if (b.tipo === "logo" || b.tipo === "cita" || b.tipo === "tarjeta") out.push({ t: b.start + 0.1, s: "pop" });
+    if (b.tipo === "logo" || b.tipo === "cita" || b.tipo === "tarjeta" || b.tipo === "titularLogo") out.push({ t: b.start + 0.1, s: "pop" });
+    if (b.tipo === "laptop") b.checks.forEach((_, i) => out.push({ t: b.start + 0.9 + i * 0.7, s: "pop" }));
+    if (b.tipo === "organigrama") b.especialistas.forEach((_, i) => out.push({ t: b.start + 0.9 + i * 0.2, s: "tick" }));
+    if (b.tipo === "conexiones") out.push({ t: b.start + 0.7, s: "click" });
+    if (b.tipo === "ideas") b.items.forEach((_, i) => out.push({ t: b.start + 0.5 + i * (b.cada ?? 0.45), s: "tick" }));
+    if (b.tipo === "pregunta" || b.tipo === "cta") out.push({ t: b.start + 0.15, s: "pop" });
+    if (b.tipo === "correccion") out.push({ t: b.start + 0.7, s: "click" }, { t: b.start + 1.05, s: "bass" });
   }
-  for (const g of reel.golpes) out.push({ t: g.start, s: g.tipo === "cierre" ? "whoosh" : "bass" });
+  for (const g of reel.golpes) out.push({ t: g.start, s: g.tipo === "cierre" && reel.whooshAuto !== false ? "whoosh" : "bass" });
   for (const p of reel.pasos ?? []) out.push({ t: p.start, s: "click" });
   return [...out, ...(reel.sfx ?? [])];
 };
@@ -54,7 +60,7 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
   return (
     <AbsoluteFill style={{ background: color.verde }}>
       {/* 1 · Manuel (con su audio, ya normalizado a −14 LUFS) */}
-      <Manuel src={reel.manuel} mezcla={m} zoom={zoom} caraYFuente={caraY} />
+      {reel.soloPanel ? null : <Manuel src={reel.manuel} mezcla={m} zoom={zoom} caraYFuente={caraY} />}
 
       {/* 2 · Panel verde claro que se funde hacia Manuel (composición A) */}
       <AbsoluteFill
@@ -89,7 +95,7 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
       {paso && !golpe ? <Paso n={paso.n} p={spring({ frame: frame - f(paso.start), fps, config: theme.spring.golpe })} /> : null}
 
       {/* 5 · Subtítulos (ocultos en golpes y cierre) */}
-      {bloque && !golpe ? <Subtitulos bloque={bloque} t={t} /> : null}
+      {bloque && !golpe && !reel.soloPanel ? <Subtitulos bloque={bloque} t={t} /> : null}
 
       {/* 6 · Golpes a pantalla completa */}
       {reel.golpes.map((g, i) => (
