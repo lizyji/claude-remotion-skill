@@ -45,11 +45,19 @@ export const Portada: React.FC<{ reel: Reel }> = ({ reel }) => {
           fontFamily: font.titulo,
           fontWeight: 700,
           fontSize: 104,
+          whiteSpace: "pre-line", // "\n" en la frase = salto de línea
           lineHeight: 1.08,
           color: color.negro,
         }}
       >
-        <ConIA texto={frase} />
+        {(reel.portada?.resalta ?? []).length
+          ? frase.split(" ").map((w, i) => (
+              <span key={i} style={{ color: reel.portada!.resalta!.includes(w.trim()) ? color.naranja : color.negro }}>
+                {i ? " " : ""}
+                {w}
+              </span>
+            ))
+          : <ConIA texto={frase} />}
       </div>
     </AbsoluteFill>
   );

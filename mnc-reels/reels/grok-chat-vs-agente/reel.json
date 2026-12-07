@@ -1,0 +1,1752 @@
+{
+  "broll": [
+    {
+      "tipo": "versus",
+      "start": 0.0,
+      "end": 2.65,
+      "izq": {
+        "etiqueta": "Chat",
+        "texto": "te responde",
+        "en": 0.05
+      },
+      "der": {
+        "etiqueta": "Agente",
+        "texto": "trabaja",
+        "en": 1.36
+      },
+      "archivo": "T1_B1_chat_vs_agente"
+    },
+    {
+      "tipo": "laptop",
+      "start": 2.65,
+      "end": 5.35,
+      "cierraEn": 2.75,
+      "items": [
+        "Responder correos",
+        "Actualizar el CRM",
+        "Mandar el reporte"
+      ],
+      "itemsEn": [
+        3.3,
+        4.04,
+        4.6
+      ],
+      "archivo": "T1_B2_laptop_cerrada"
+    },
+    {
+      "tipo": "chatRepetido",
+      "start": 5.35,
+      "end": 7.92,
+      "mensaje": "Te explico otra vez: mi negocio es…",
+      "en": [
+        5.5,
+        6.2,
+        6.84,
+        7.38,
+        7.62
+      ],
+      "archivo": "T2_B3_chat_x5"
+    },
+    {
+      "tipo": "unaVez",
+      "start": 7.92,
+      "end": 10.62,
+      "pildora": "Un agente",
+      "titulo": "Le describes el trabajo",
+      "golpe": "1 sola vez",
+      "golpeEn": 9.9,
+      "archivo": "T3_B4_una_sola_vez"
+    },
+    {
+      "nombre": "Tu agente",
+      "tipo": "gafete",
+      "start": 10.62,
+      "end": 12.98,
+      "pildora": "Empleado nuevo",
+      "pildoraEn": 12.02,
+      "notaTitulo": "Su trabajo:",
+      "nota": [
+        "Qué hace",
+        "Cómo lo hace",
+        "Cuándo avisarte"
+      ],
+      "archivo": "T3_B4b_empleado_nuevo"
+    },
+    {
+      "tipo": "nube",
+      "start": 12.98,
+      "end": 15.45,
+      "compuEn": 13.9,
+      "texto": "Su propia computadora",
+      "resalta": "en la nube",
+      "textoEn": 14.52,
+      "archivo": "T3_B5_compu_en_la_nube"
+    },
+    {
+      "tipo": "texto",
+      "start": 15.45,
+      "end": 17.3,
+      "lineas": [
+        {
+          "t": "Tú cierras la laptop…",
+          "en": 15.52,
+          "size": 76
+        },
+        {
+          "t": "él sigue",
+          "en": 16.64,
+          "naranja": true
+        }
+      ],
+      "checks": [
+        16.85,
+        17.0,
+        17.15
+      ],
+      "archivo": "T4_B6_el_sigue"
+    },
+    {
+      "tipo": "logoPildoras",
+      "start": 17.3,
+      "end": 21.62,
+      "src": "reels/grok-chat-vs-agente/grok-logo-negro.svg",
+      "arriba": "Este miércoles",
+      "logoEn": 17.8,
+      "pildoras": [
+        {
+          "t": "En vivo",
+          "en": 18.93,
+          "naranja": true,
+          "vivo": true
+        },
+        {
+          "t": "Sin programar",
+          "en": 20.49
+        }
+      ],
+      "fuente": "Fuente: logo oficial de Grok · grok.com",
+      "archivo": "T5_B7_grok_en_vivo"
+    },
+    {
+      "tipo": "evento",
+      "start": 21.62,
+      "end": 24.28,
+      "titulo": "Clase en vivo",
+      "fecha": "Miércoles 9 de diciembre",
+      "datos": [
+        {
+          "t": "1 hora",
+          "en": 22.69
+        },
+        {
+          "t": "En línea",
+          "en": 23.33
+        },
+        {
+          "t": "Gratis",
+          "en": 23.93,
+          "naranja": true
+        }
+      ],
+      "archivo": "T5_B8_clase"
+    },
+    {
+      "tipo": "versus",
+      "start": 24.28,
+      "end": 26.62,
+      "titulo": "La diferencia",
+      "izq": {
+        "etiqueta": "Chat",
+        "texto": "te responde",
+        "en": 24.6
+      },
+      "der": {
+        "etiqueta": "Agente",
+        "texto": "trabaja",
+        "en": 26.27
+      },
+      "archivo": "T5_B9a_diferencia"
+    },
+    {
+      "tipo": "texto",
+      "start": 26.62,
+      "end": 28.4,
+      "lineas": [
+        {
+          "t": "Tu primer agente",
+          "en": 26.67,
+          "size": 96
+        },
+        {
+          "t": "en minutos",
+          "en": 27.49,
+          "naranja": true,
+          "size": 140
+        },
+        {
+          "t": "Sin programar",
+          "en": 27.95,
+          "pildora": true
+        }
+      ],
+      "archivo": "T5_B9_primer_agente"
+    }
+  ],
+  "golpes": [
+    {
+      "tipo": "cta",
+      "start": 28.4,
+      "end": 31.6,
+      "antes": "Comenta",
+      "palabra": "GROK",
+      "abajo": "y te llega el link de la clase",
+      "abajoEn": 29.29
+    }
+  ],
+  "pasos": [],
+  "sfx": [
+    {
+      "t": 5.5,
+      "s": "pop"
+    },
+    {
+      "t": 6.2,
+      "s": "pop"
+    },
+    {
+      "t": 6.84,
+      "s": "pop"
+    },
+    {
+      "t": 7.38,
+      "s": "pop"
+    },
+    {
+      "t": 7.62,
+      "s": "pop"
+    },
+    {
+      "t": 12.02,
+      "s": "pop"
+    },
+    {
+      "t": 13.9,
+      "s": "pop"
+    },
+    {
+      "t": 18.93,
+      "s": "pop"
+    },
+    {
+      "t": 20.49,
+      "s": "pop"
+    },
+    {
+      "t": 21.7,
+      "s": "pop"
+    },
+    {
+      "t": 22.69,
+      "s": "pop"
+    },
+    {
+      "t": 23.33,
+      "s": "pop"
+    },
+    {
+      "t": 23.93,
+      "s": "pop"
+    },
+    {
+      "t": 26.27,
+      "s": "pop"
+    },
+    {
+      "t": 27.95,
+      "s": "pop"
+    },
+    {
+      "t": 1.36,
+      "s": "pop"
+    },
+    {
+      "t": 0.05,
+      "s": "pop"
+    },
+    {
+      "t": 7.95,
+      "s": "pop"
+    },
+    {
+      "t": 10.7,
+      "s": "pop"
+    },
+    {
+      "t": 17.4,
+      "s": "pop"
+    },
+    {
+      "t": 24.6,
+      "s": "pop"
+    },
+    {
+      "t": 3.3,
+      "s": "tick"
+    },
+    {
+      "t": 4.04,
+      "s": "tick"
+    },
+    {
+      "t": 4.6,
+      "s": "tick"
+    },
+    {
+      "t": 16.85,
+      "s": "tick"
+    },
+    {
+      "t": 17.0,
+      "s": "tick"
+    },
+    {
+      "t": 17.15,
+      "s": "tick"
+    },
+    {
+      "t": 9.9,
+      "s": "bass"
+    },
+    {
+      "t": 27.49,
+      "s": "click"
+    },
+    {
+      "t": 2.75,
+      "s": "click"
+    }
+  ],
+  "slug": "grok-chat-vs-agente",
+  "duracion": 31.6,
+  "manuel": "reels/grok-chat-vs-agente/manuel.mp4",
+  "cortes": [
+    17.293
+  ],
+  "palabras": [
+    {
+      "w": "Un",
+      "start": 0.0,
+      "end": 0.34,
+      "prob": 0.879
+    },
+    {
+      "w": "chat",
+      "start": 0.34,
+      "end": 0.48,
+      "prob": 0.998
+    },
+    {
+      "w": "te",
+      "start": 0.48,
+      "end": 0.66,
+      "prob": 0.998
+    },
+    {
+      "w": "responde;",
+      "start": 0.66,
+      "end": 1.1,
+      "prob": 1.0
+    },
+    {
+      "w": "un",
+      "start": 1.18,
+      "end": 1.36,
+      "prob": 0.658
+    },
+    {
+      "w": "agente",
+      "start": 1.36,
+      "end": 1.66,
+      "prob": 1.0
+    },
+    {
+      "w": "trabaja",
+      "start": 1.66,
+      "end": 2.16,
+      "prob": 1.0
+    },
+    {
+      "w": "aunque",
+      "start": 2.16,
+      "end": 2.48,
+      "prob": 0.982
+    },
+    {
+      "w": "ya",
+      "start": 2.48,
+      "end": 2.7,
+      "prob": 1.0
+    },
+    {
+      "w": "cerraste",
+      "start": 2.7,
+      "end": 3.1,
+      "prob": 0.999
+    },
+    {
+      "w": "la",
+      "start": 3.1,
+      "end": 3.22,
+      "prob": 0.991
+    },
+    {
+      "w": "laptop.",
+      "start": 3.22,
+      "end": 3.48,
+      "prob": 1.0
+    },
+    {
+      "w": "esa",
+      "start": 3.82,
+      "end": 4.04,
+      "prob": 0.999
+    },
+    {
+      "w": "es",
+      "start": 4.04,
+      "end": 4.48,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 4.48,
+      "end": 4.6,
+      "prob": 1.0
+    },
+    {
+      "w": "diferencia.",
+      "start": 4.6,
+      "end": 5.0,
+      "prob": 1.0
+    },
+    {
+      "w": "En",
+      "start": 5.42,
+      "end": 5.72,
+      "prob": 0.999
+    },
+    {
+      "w": "un",
+      "start": 5.72,
+      "end": 5.9,
+      "prob": 1.0
+    },
+    {
+      "w": "chat",
+      "start": 5.9,
+      "end": 6.14,
+      "prob": 1.0
+    },
+    {
+      "w": "tú",
+      "start": 6.14,
+      "end": 6.34,
+      "prob": 0.396
+    },
+    {
+      "w": "explicas",
+      "start": 6.34,
+      "end": 6.72,
+      "prob": 0.987
+    },
+    {
+      "w": "lo",
+      "start": 6.72,
+      "end": 6.84,
+      "prob": 1.0
+    },
+    {
+      "w": "mismo",
+      "start": 6.84,
+      "end": 7.04,
+      "prob": 1.0
+    },
+    {
+      "w": "una",
+      "start": 7.04,
+      "end": 7.38,
+      "prob": 0.998
+    },
+    {
+      "w": "y",
+      "start": 7.38,
+      "end": 7.48,
+      "prob": 1.0
+    },
+    {
+      "w": "otra",
+      "start": 7.48,
+      "end": 7.62,
+      "prob": 1.0
+    },
+    {
+      "w": "vez.",
+      "start": 7.62,
+      "end": 7.82,
+      "prob": 1.0
+    },
+    {
+      "w": "un",
+      "start": 7.96,
+      "end": 8.08,
+      "prob": 1.0
+    },
+    {
+      "w": "agente",
+      "start": 8.08,
+      "end": 8.38,
+      "prob": 1.0
+    },
+    {
+      "w": "es",
+      "start": 8.38,
+      "end": 8.54,
+      "prob": 0.999
+    },
+    {
+      "w": "distinto.",
+      "start": 8.54,
+      "end": 8.86,
+      "prob": 1.0
+    },
+    {
+      "w": "le",
+      "start": 9.08,
+      "end": 9.14,
+      "prob": 1.0
+    },
+    {
+      "w": "describes",
+      "start": 9.14,
+      "end": 9.42,
+      "prob": 0.958
+    },
+    {
+      "w": "el",
+      "start": 9.42,
+      "end": 9.62,
+      "prob": 1.0
+    },
+    {
+      "w": "trabajo",
+      "start": 9.62,
+      "end": 9.9,
+      "prob": 1.0
+    },
+    {
+      "w": "una",
+      "start": 9.9,
+      "end": 10.22,
+      "prob": 1.0
+    },
+    {
+      "w": "sola",
+      "start": 10.22,
+      "end": 10.42,
+      "prob": 1.0
+    },
+    {
+      "w": "vez,",
+      "start": 10.42,
+      "end": 10.68,
+      "prob": 1.0
+    },
+    {
+      "w": "como",
+      "start": 10.68,
+      "end": 10.96,
+      "prob": 0.753
+    },
+    {
+      "w": "te",
+      "start": 10.96,
+      "end": 11.08,
+      "prob": 0.957
+    },
+    {
+      "w": "lo",
+      "start": 11.08,
+      "end": 11.16,
+      "prob": 1.0
+    },
+    {
+      "w": "explicarías",
+      "start": 11.16,
+      "end": 11.64,
+      "prob": 0.991
+    },
+    {
+      "w": "a",
+      "start": 11.64,
+      "end": 11.9,
+      "prob": 1.0
+    },
+    {
+      "w": "un",
+      "start": 11.9,
+      "end": 12.02,
+      "prob": 1.0
+    },
+    {
+      "w": "empleado",
+      "start": 12.02,
+      "end": 12.32,
+      "prob": 1.0
+    },
+    {
+      "w": "nuevo",
+      "start": 12.32,
+      "end": 12.56,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 12.56,
+      "end": 13.04,
+      "prob": 0.972
+    },
+    {
+      "w": "se",
+      "start": 13.04,
+      "end": 13.18,
+      "prob": 1.0
+    },
+    {
+      "w": "queda",
+      "start": 13.18,
+      "end": 13.38,
+      "prob": 0.929
+    },
+    {
+      "w": "en",
+      "start": 13.38,
+      "end": 13.48,
+      "prob": 1.0
+    },
+    {
+      "w": "su",
+      "start": 13.48,
+      "end": 13.62,
+      "prob": 1.0
+    },
+    {
+      "w": "propia",
+      "start": 13.62,
+      "end": 13.9,
+      "prob": 1.0
+    },
+    {
+      "w": "computadora",
+      "start": 13.9,
+      "end": 14.52,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 14.52,
+      "end": 14.84,
+      "prob": 0.992
+    },
+    {
+      "w": "la",
+      "start": 14.84,
+      "end": 14.94,
+      "prob": 1.0
+    },
+    {
+      "w": "nube.",
+      "start": 14.94,
+      "end": 15.24,
+      "prob": 1.0
+    },
+    {
+      "w": "Tú",
+      "start": 15.52,
+      "end": 15.68,
+      "prob": 0.993
+    },
+    {
+      "w": "cierras",
+      "start": 15.68,
+      "end": 15.96,
+      "prob": 0.988
+    },
+    {
+      "w": "el",
+      "start": 15.96,
+      "end": 16.06,
+      "prob": 0.533
+    },
+    {
+      "w": "laptop",
+      "start": 16.06,
+      "end": 16.28,
+      "prob": 0.999
+    },
+    {
+      "w": "y",
+      "start": 16.28,
+      "end": 16.64,
+      "prob": 1.0
+    },
+    {
+      "w": "él",
+      "start": 16.64,
+      "end": 16.8,
+      "prob": 0.854
+    },
+    {
+      "w": "sigue.",
+      "start": 16.8,
+      "end": 17.08,
+      "prob": 1.0
+    },
+    {
+      "w": "Este",
+      "start": 17.373,
+      "end": 17.673,
+      "prob": 0.98
+    },
+    {
+      "w": "miércoles",
+      "start": 17.673,
+      "end": 18.073,
+      "prob": 0.998
+    },
+    {
+      "w": "te",
+      "start": 18.073,
+      "end": 18.233,
+      "prob": 1.0
+    },
+    {
+      "w": "lo",
+      "start": 18.233,
+      "end": 18.313,
+      "prob": 0.999
+    },
+    {
+      "w": "voy",
+      "start": 18.313,
+      "end": 18.453,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 18.453,
+      "end": 18.513,
+      "prob": 1.0
+    },
+    {
+      "w": "mostrar",
+      "start": 18.513,
+      "end": 18.773,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 18.773,
+      "end": 18.933,
+      "prob": 1.0
+    },
+    {
+      "w": "vivo",
+      "start": 18.933,
+      "end": 19.133,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 19.133,
+      "end": 19.493,
+      "prob": 0.997
+    },
+    {
+      "w": "Grok Bot",
+      "start": 19.493,
+      "end": 20.013,
+      "prob": 0.613,
+      "corregida": true
+    },
+    {
+      "w": "sin",
+      "start": 20.013,
+      "end": 20.293,
+      "prob": 0.997
+    },
+    {
+      "w": "que",
+      "start": 20.293,
+      "end": 20.493,
+      "prob": 1.0
+    },
+    {
+      "w": "sepas",
+      "start": 20.493,
+      "end": 20.893,
+      "prob": 1.0
+    },
+    {
+      "w": "programar,",
+      "start": 20.893,
+      "end": 21.433,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 21.693,
+      "end": 21.933,
+      "prob": 1.0
+    },
+    {
+      "w": "una",
+      "start": 21.933,
+      "end": 22.073,
+      "prob": 1.0
+    },
+    {
+      "w": "clase",
+      "start": 22.073,
+      "end": 22.373,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 22.373,
+      "end": 22.513,
+      "prob": 1.0
+    },
+    {
+      "w": "una",
+      "start": 22.513,
+      "end": 22.693,
+      "prob": 0.959
+    },
+    {
+      "w": "hora",
+      "start": 22.693,
+      "end": 22.933,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 22.933,
+      "end": 23.333,
+      "prob": 0.855
+    },
+    {
+      "w": "línea",
+      "start": 23.333,
+      "end": 23.633,
+      "prob": 0.955
+    },
+    {
+      "w": "y",
+      "start": 23.633,
+      "end": 23.933,
+      "prob": 1.0
+    },
+    {
+      "w": "gratis.",
+      "start": 23.933,
+      "end": 24.333,
+      "prob": 1.0
+    },
+    {
+      "w": "Vas",
+      "start": 24.333,
+      "end": 24.793,
+      "prob": 0.845
+    },
+    {
+      "w": "a",
+      "start": 24.793,
+      "end": 24.873,
+      "prob": 1.0
+    },
+    {
+      "w": "ver",
+      "start": 24.873,
+      "end": 24.993,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 24.993,
+      "end": 25.093,
+      "prob": 0.998
+    },
+    {
+      "w": "diferencia",
+      "start": 25.093,
+      "end": 25.413,
+      "prob": 1.0
+    },
+    {
+      "w": "entre",
+      "start": 25.413,
+      "end": 25.653,
+      "prob": 0.971
+    },
+    {
+      "w": "un",
+      "start": 25.653,
+      "end": 25.813,
+      "prob": 0.997
+    },
+    {
+      "w": "chat",
+      "start": 25.813,
+      "end": 26.013,
+      "prob": 0.999
+    },
+    {
+      "w": "y",
+      "start": 26.013,
+      "end": 26.173,
+      "prob": 0.958
+    },
+    {
+      "w": "un",
+      "start": 26.173,
+      "end": 26.273,
+      "prob": 0.749
+    },
+    {
+      "w": "agente",
+      "start": 26.273,
+      "end": 26.553,
+      "prob": 0.999
+    },
+    {
+      "w": "y",
+      "start": 26.553,
+      "end": 26.673,
+      "prob": 0.603
+    },
+    {
+      "w": "vas",
+      "start": 26.673,
+      "end": 26.793,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 26.793,
+      "end": 26.913,
+      "prob": 1.0
+    },
+    {
+      "w": "querer",
+      "start": 26.913,
+      "end": 27.093,
+      "prob": 0.376
+    },
+    {
+      "w": "el",
+      "start": 27.093,
+      "end": 27.193,
+      "prob": 0.9
+    },
+    {
+      "w": "primero",
+      "start": 27.193,
+      "end": 27.493,
+      "prob": 0.817
+    },
+    {
+      "w": "en",
+      "start": 27.493,
+      "end": 27.893,
+      "prob": 0.996
+    },
+    {
+      "w": "minutos.",
+      "start": 27.893,
+      "end": 28.213,
+      "prob": 0.999
+    },
+    {
+      "w": "Comenta",
+      "start": 28.453,
+      "end": 28.753,
+      "prob": 0.995
+    },
+    {
+      "w": "GROK",
+      "start": 28.753,
+      "end": 29.073,
+      "prob": 0.398
+    },
+    {
+      "w": "y",
+      "start": 29.073,
+      "end": 29.293,
+      "prob": 0.992
+    },
+    {
+      "w": "te",
+      "start": 29.293,
+      "end": 29.393,
+      "prob": 1.0
+    },
+    {
+      "w": "llega",
+      "start": 29.393,
+      "end": 29.593,
+      "prob": 0.992
+    },
+    {
+      "w": "el",
+      "start": 29.593,
+      "end": 29.713,
+      "prob": 0.999
+    },
+    {
+      "w": "link",
+      "start": 29.713,
+      "end": 29.933,
+      "prob": 0.999
+    },
+    {
+      "w": "de",
+      "start": 29.933,
+      "end": 30.153,
+      "prob": 0.999
+    },
+    {
+      "w": "la",
+      "start": 30.153,
+      "end": 30.273,
+      "prob": 1.0
+    },
+    {
+      "w": "clase.",
+      "start": 30.273,
+      "end": 30.533,
+      "prob": 0.999
+    }
+  ],
+  "subs": [
+    {
+      "start": 0.0,
+      "words": [
+        {
+          "w": "Un",
+          "start": 0.0
+        },
+        {
+          "w": "chat",
+          "start": 0.34
+        },
+        {
+          "w": "te",
+          "start": 0.48
+        },
+        {
+          "w": "responde",
+          "start": 0.66,
+          "key": true
+        }
+      ],
+      "end": 1.18
+    },
+    {
+      "start": 1.18,
+      "words": [
+        {
+          "w": "un",
+          "start": 1.18
+        },
+        {
+          "w": "agente",
+          "start": 1.36,
+          "key": true
+        },
+        {
+          "w": "trabaja",
+          "start": 1.66
+        }
+      ],
+      "end": 2.16
+    },
+    {
+      "start": 2.16,
+      "words": [
+        {
+          "w": "aunque",
+          "start": 2.16
+        },
+        {
+          "w": "ya",
+          "start": 2.48
+        },
+        {
+          "w": "cerraste",
+          "start": 2.7
+        }
+      ],
+      "end": 3.1
+    },
+    {
+      "start": 3.1,
+      "words": [
+        {
+          "w": "la",
+          "start": 3.1
+        },
+        {
+          "w": "laptop",
+          "start": 3.22,
+          "key": true
+        }
+      ],
+      "end": 3.82
+    },
+    {
+      "start": 3.82,
+      "words": [
+        {
+          "w": "Esa",
+          "start": 3.82
+        },
+        {
+          "w": "es",
+          "start": 4.04
+        },
+        {
+          "w": "la",
+          "start": 4.48
+        },
+        {
+          "w": "diferencia",
+          "start": 4.6,
+          "key": true
+        }
+      ],
+      "end": 5.42
+    },
+    {
+      "start": 5.42,
+      "words": [
+        {
+          "w": "En",
+          "start": 5.42
+        },
+        {
+          "w": "un",
+          "start": 5.72
+        },
+        {
+          "w": "chat",
+          "start": 5.9,
+          "key": true
+        }
+      ],
+      "end": 6.14
+    },
+    {
+      "start": 6.14,
+      "words": [
+        {
+          "w": "tú",
+          "start": 6.14
+        },
+        {
+          "w": "explicas",
+          "start": 6.34
+        },
+        {
+          "w": "lo",
+          "start": 6.72
+        },
+        {
+          "w": "mismo",
+          "start": 6.84
+        }
+      ],
+      "end": 7.04
+    },
+    {
+      "start": 7.04,
+      "words": [
+        {
+          "w": "una",
+          "start": 7.04
+        },
+        {
+          "w": "y",
+          "start": 7.38
+        },
+        {
+          "w": "otra",
+          "start": 7.48,
+          "key": true
+        },
+        {
+          "w": "vez",
+          "start": 7.62,
+          "key": true
+        }
+      ],
+      "end": 7.96
+    },
+    {
+      "start": 7.96,
+      "words": [
+        {
+          "w": "Un",
+          "start": 7.96
+        },
+        {
+          "w": "agente",
+          "start": 8.08,
+          "key": true
+        },
+        {
+          "w": "es",
+          "start": 8.38
+        },
+        {
+          "w": "distinto",
+          "start": 8.54
+        }
+      ],
+      "end": 9.08
+    },
+    {
+      "start": 9.08,
+      "words": [
+        {
+          "w": "Le",
+          "start": 9.08
+        },
+        {
+          "w": "describes",
+          "start": 9.14
+        },
+        {
+          "w": "el",
+          "start": 9.42
+        },
+        {
+          "w": "trabajo",
+          "start": 9.62,
+          "key": true
+        }
+      ],
+      "end": 9.9
+    },
+    {
+      "start": 9.9,
+      "words": [
+        {
+          "w": "una",
+          "start": 9.9
+        },
+        {
+          "w": "sola",
+          "start": 10.22,
+          "key": true
+        },
+        {
+          "w": "vez",
+          "start": 10.42,
+          "key": true
+        }
+      ],
+      "end": 10.68
+    },
+    {
+      "start": 10.68,
+      "words": [
+        {
+          "w": "como",
+          "start": 10.68
+        },
+        {
+          "w": "te",
+          "start": 10.96
+        },
+        {
+          "w": "lo",
+          "start": 11.08
+        },
+        {
+          "w": "explicarías",
+          "start": 11.16
+        }
+      ],
+      "end": 11.64
+    },
+    {
+      "start": 11.64,
+      "words": [
+        {
+          "w": "a",
+          "start": 11.64
+        },
+        {
+          "w": "un",
+          "start": 11.9
+        },
+        {
+          "w": "empleado",
+          "start": 12.02,
+          "key": true
+        },
+        {
+          "w": "nuevo",
+          "start": 12.32,
+          "key": true
+        }
+      ],
+      "end": 12.56
+    },
+    {
+      "start": 12.56,
+      "words": [
+        {
+          "w": "y",
+          "start": 12.56
+        },
+        {
+          "w": "se",
+          "start": 13.04
+        },
+        {
+          "w": "queda",
+          "start": 13.18
+        }
+      ],
+      "end": 13.38
+    },
+    {
+      "start": 13.38,
+      "words": [
+        {
+          "w": "en",
+          "start": 13.38
+        },
+        {
+          "w": "su",
+          "start": 13.48
+        },
+        {
+          "w": "propia",
+          "start": 13.62
+        },
+        {
+          "w": "computadora",
+          "start": 13.9,
+          "key": true
+        }
+      ],
+      "end": 14.52
+    },
+    {
+      "start": 14.52,
+      "words": [
+        {
+          "w": "en",
+          "start": 14.52
+        },
+        {
+          "w": "la",
+          "start": 14.84
+        },
+        {
+          "w": "nube",
+          "start": 14.94,
+          "key": true
+        }
+      ],
+      "end": 15.52
+    },
+    {
+      "start": 15.52,
+      "words": [
+        {
+          "w": "Tú",
+          "start": 15.52
+        },
+        {
+          "w": "cierras",
+          "start": 15.68,
+          "key": true
+        },
+        {
+          "w": "el",
+          "start": 15.96
+        },
+        {
+          "w": "laptop",
+          "start": 16.06
+        }
+      ],
+      "end": 16.28
+    },
+    {
+      "start": 16.28,
+      "words": [
+        {
+          "w": "y",
+          "start": 16.28
+        },
+        {
+          "w": "él",
+          "start": 16.64
+        },
+        {
+          "w": "sigue",
+          "start": 16.8,
+          "key": true
+        }
+      ],
+      "end": 17.373
+    },
+    {
+      "start": 17.373,
+      "words": [
+        {
+          "w": "Este",
+          "start": 17.373
+        },
+        {
+          "w": "miércoles",
+          "start": 17.673,
+          "key": true
+        }
+      ],
+      "end": 18.073
+    },
+    {
+      "start": 18.073,
+      "words": [
+        {
+          "w": "te",
+          "start": 18.073
+        },
+        {
+          "w": "lo",
+          "start": 18.233
+        },
+        {
+          "w": "voy",
+          "start": 18.313
+        },
+        {
+          "w": "a",
+          "start": 18.453
+        },
+        {
+          "w": "mostrar",
+          "start": 18.513
+        }
+      ],
+      "end": 18.773
+    },
+    {
+      "start": 18.773,
+      "words": [
+        {
+          "w": "en",
+          "start": 18.773
+        },
+        {
+          "w": "vivo",
+          "start": 18.933,
+          "key": true
+        },
+        {
+          "w": "en",
+          "start": 19.133
+        },
+        {
+          "w": "Grok Bot",
+          "start": 19.493,
+          "key": true
+        }
+      ],
+      "end": 20.013
+    },
+    {
+      "start": 20.013,
+      "words": [
+        {
+          "w": "sin",
+          "start": 20.013
+        },
+        {
+          "w": "que",
+          "start": 20.293
+        },
+        {
+          "w": "sepas",
+          "start": 20.493
+        },
+        {
+          "w": "programar",
+          "start": 20.893,
+          "key": true
+        }
+      ],
+      "end": 21.693
+    },
+    {
+      "start": 21.693,
+      "words": [
+        {
+          "w": "en",
+          "start": 21.693
+        },
+        {
+          "w": "una",
+          "start": 21.933
+        },
+        {
+          "w": "clase",
+          "start": 22.073
+        }
+      ],
+      "end": 22.373
+    },
+    {
+      "start": 22.373,
+      "words": [
+        {
+          "w": "de",
+          "start": 22.373
+        },
+        {
+          "w": "una",
+          "start": 22.513
+        },
+        {
+          "w": "hora",
+          "start": 22.693,
+          "key": true
+        }
+      ],
+      "end": 22.933
+    },
+    {
+      "start": 22.933,
+      "words": [
+        {
+          "w": "en",
+          "start": 22.933
+        },
+        {
+          "w": "línea",
+          "start": 23.333
+        },
+        {
+          "w": "y",
+          "start": 23.633
+        },
+        {
+          "w": "gratis",
+          "start": 23.933,
+          "key": true
+        }
+      ],
+      "end": 24.333
+    },
+    {
+      "start": 24.333,
+      "words": [
+        {
+          "w": "Vas",
+          "start": 24.333
+        },
+        {
+          "w": "a",
+          "start": 24.793
+        },
+        {
+          "w": "ver",
+          "start": 24.873
+        },
+        {
+          "w": "la",
+          "start": 24.993
+        },
+        {
+          "w": "diferencia",
+          "start": 25.093,
+          "key": true
+        }
+      ],
+      "end": 25.413
+    },
+    {
+      "start": 25.413,
+      "words": [
+        {
+          "w": "entre",
+          "start": 25.413
+        },
+        {
+          "w": "un",
+          "start": 25.653
+        },
+        {
+          "w": "chat",
+          "start": 25.813,
+          "key": true
+        }
+      ],
+      "end": 26.013
+    },
+    {
+      "start": 26.013,
+      "words": [
+        {
+          "w": "y",
+          "start": 26.013
+        },
+        {
+          "w": "un",
+          "start": 26.173
+        },
+        {
+          "w": "agente",
+          "start": 26.273,
+          "key": true
+        }
+      ],
+      "end": 26.553
+    },
+    {
+      "start": 26.553,
+      "words": [
+        {
+          "w": "y",
+          "start": 26.553
+        },
+        {
+          "w": "vas",
+          "start": 26.673
+        },
+        {
+          "w": "a",
+          "start": 26.793
+        },
+        {
+          "w": "querer",
+          "start": 26.913
+        }
+      ],
+      "end": 27.093
+    },
+    {
+      "start": 27.093,
+      "words": [
+        {
+          "w": "el",
+          "start": 27.093
+        },
+        {
+          "w": "primero",
+          "start": 27.193,
+          "key": true
+        },
+        {
+          "w": "en",
+          "start": 27.493
+        },
+        {
+          "w": "minutos",
+          "start": 27.893,
+          "key": true
+        }
+      ],
+      "end": 28.453
+    },
+    {
+      "start": 28.453,
+      "words": [
+        {
+          "w": "Comenta",
+          "start": 28.453
+        },
+        {
+          "w": "GROK",
+          "start": 28.753,
+          "key": true
+        }
+      ],
+      "end": 29.073
+    },
+    {
+      "start": 29.073,
+      "words": [
+        {
+          "w": "y",
+          "start": 29.073
+        },
+        {
+          "w": "te",
+          "start": 29.293
+        },
+        {
+          "w": "llega",
+          "start": 29.393
+        },
+        {
+          "w": "el",
+          "start": 29.593
+        },
+        {
+          "w": "link",
+          "start": 29.713,
+          "key": true
+        }
+      ],
+      "end": 29.933
+    },
+    {
+      "start": 29.933,
+      "words": [
+        {
+          "w": "de",
+          "start": 29.933
+        },
+        {
+          "w": "la",
+          "start": 30.153
+        },
+        {
+          "w": "clase",
+          "start": 30.273
+        }
+      ],
+      "end": 30.783
+    }
+  ],
+  "caraYFuente": 0.52,
+  "whoosh": [
+    5.35,
+    15.45,
+    28.4
+  ],
+  "portada": {
+    "frase": "Un chat te responde.\nUn agente trabaja.",
+    "resalta": [
+      "agente",
+      "trabaja."
+    ],
+    "cuadro": 4.3
+  }
+}

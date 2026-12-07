@@ -169,10 +169,38 @@ const Cierre: React.FC<{ dur: number; start: number; palabras: Palabra[]; end: n
   );
 };
 
+// CTA final a pantalla completa: fondo verde claro, texto negro, palabra en naranja con golpe de zoom
+const Cta: React.FC<{ dur: number; start: number; antes: string; palabra: string; abajo?: string; abajoEn?: number }> = ({ dur, start, antes, palabra, abajo, abajoEn }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const a = spring({ frame, fps, config: theme.spring.suave });
+  const b = spring({ frame: frame - 5, fps, config: theme.spring.golpe });
+  const c = spring({ frame: frame - Math.round(((abajoEn ?? start + 0.9) - start) * fps), fps, config: theme.spring.suave });
+  const respira = 1 + 0.012 * Math.sin(frame / 6);
+  return (
+    <Pantalla dur={dur + 10}>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", paddingBottom: 80 }}>
+        <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 150, color: color.negro, lineHeight: 1, opacity: a, transform: `translateY(${interpolate(a, [0, 1], [40, 0])}px)` }}>
+          {antes}
+        </div>
+        <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 300, lineHeight: 1.05, color: color.naranja, opacity: Math.min(1, b * 1.5), transform: `scale(${interpolate(b, [0, 1], [1.7, 1]) * respira})` }}>
+          {palabra}
+        </div>
+        {abajo ? (
+          <div style={{ fontFamily: font.texto, fontWeight: 600, fontSize: 54, color: color.negro, textAlign: "center", marginTop: 30, padding: "0 90px", lineHeight: 1.2, opacity: c, transform: `translateY(${interpolate(c, [0, 1], [30, 0])}px)` }}>
+            {abajo}
+          </div>
+        ) : null}
+      </AbsoluteFill>
+    </Pantalla>
+  );
+};
+
 export const GolpeView: React.FC<{ g: Golpe; palabras: Palabra[] }> = ({ g, palabras }) => {
   const { fps } = useVideoConfig();
   const dur = Math.round((g.end - g.start) * fps);
   if (g.tipo === "jugada") return <Jugada dur={dur} />;
+  if (g.tipo === "cta") return <Cta dur={dur} start={g.start} antes={g.antes} palabra={g.palabra} abajo={g.abajo} abajoEn={g.abajoEn} />;
   if (g.tipo === "numero") return <Numero dur={dur} valor={g.valor} etiqueta={g.etiqueta} fuente={g.fuente} />;
   return <Cierre dur={dur} start={g.start} end={g.end} palabras={palabras} />;
 };
