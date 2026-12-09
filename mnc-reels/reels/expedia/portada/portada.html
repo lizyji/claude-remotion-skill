@@ -1,0 +1,57 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:'Poppins';src:url(../../../public/fonts/Poppins-ExtraBold.ttf);font-weight:800}
+  @font-face{font-family:'Readex Pro';src:url(../../../public/fonts/ReadexPro.ttf);font-weight:100 900}
+  :root{--naranja:#FD5B02;--tinta:#050505;--blanco:#FFFFFF;--verde:#6EB83E}
+  html,body{margin:0;padding:0}
+  .reel{width:1080px;height:1920px;position:relative;overflow:hidden;background:#222}
+  .fondo{position:absolute;inset:0;background:url(../../../public/reels/expedia/expedia_sede_seattle.jpg) center/cover;filter:brightness(.82) blur(2px);transform:scale(1.04)}
+  .manuel{position:absolute;left:var(--mx);top:var(--my);width:var(--mw)}
+  .stack{position:absolute;left:60px;right:60px;top:372px;display:flex;flex-direction:column;align-items:center}
+  .pill{background:var(--blanco);border-radius:32px;height:124px;padding:0 48px;display:flex;align-items:center;box-shadow:0 10px 24px rgba(0,0,0,.28);margin-bottom:-6px;position:relative;z-index:1}
+  .pill img{height:76px}
+  .grupo{filter:drop-shadow(0 10px 24px rgba(0,0,0,.28));display:flex;flex-direction:column;align-items:center;position:relative}
+  .grupo+.grupo{margin-top:-16px}
+  .b{z-index:2}.n{z-index:3}
+  .l{font-family:'Poppins';font-weight:800;letter-spacing:-.02em;line-height:1;padding:18px 40px 26px;border-radius:36px;white-space:nowrap}
+  .l+.l{margin-top:-16px}
+  .b .l{background:var(--blanco);color:var(--tinta);font-size:112px}
+  .n .l{background:var(--naranja);color:var(--blanco);font-size:124px}
+  .sub{position:relative;display:inline-block}
+  .sub svg{position:absolute;left:-4%;width:108%;bottom:-14px;height:28px;overflow:visible}
+  .rafaga{position:absolute;right:-6px;top:-46px;width:112px;height:112px;z-index:4}
+  .sticker{position:absolute;width:250px;height:250px}
+  .sticker.logo{width:auto;height:auto;background:#fff;border:12px solid #050505;border-radius:30px;padding:18px 20px;box-shadow:0 0 0 10px #fff,0 10px 24px rgba(0,0,0,.28)}
+  .sticker.logo img{height:40px;display:block}
+</style></head>
+<body>
+<div class="reel" style="--mx:-20px;--my:124px;--mw:1134px">
+  <div class="fondo"></div>
+  <img class="manuel" src="manuel_cut.png">
+  <!-- sticker izquierdo: campo "Empresa" borrado con la goma -->
+  <svg class="sticker" style="left:60px;top:1250px" viewBox="0 0 250 250">
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <rect x="20" y="70" width="210" height="96" rx="22" fill="#fff" stroke="#fff" stroke-width="32"/>
+      <rect x="20" y="70" width="210" height="96" rx="22" fill="#fff" stroke="#050505" stroke-width="12"/>
+      <path d="M48 118 H140" stroke="#050505" stroke-width="12" stroke-dasharray="2 22" opacity=".35"/>
+      <g transform="rotate(-22 170 150)">
+        <rect x="112" y="128" width="128" height="62" rx="16" fill="#fff" stroke="#fff" stroke-width="32"/>
+        <rect x="112" y="128" width="128" height="62" rx="16" fill="#FD5B02" stroke="#050505" stroke-width="12"/>
+        <rect x="190" y="128" width="50" height="62" rx="14" fill="#fff" stroke="#050505" stroke-width="12"/>
+      </g>
+    </g>
+  </svg>
+  <!-- sticker derecho: logo oficial de Expedia en tarjeta blanca -->
+  <div class="sticker logo" style="right:60px;top:1336px"><img src="../../../public/reels/expedia/expedia_logo.png"></div>
+  <div class="stack">
+    <svg class="rafaga" viewBox="0 0 120 120"><g fill="none" stroke-linecap="round"><g stroke="#fff" stroke-width="26"><path d="M28 70 L18 18"/><path d="M50 82 L98 40"/><path d="M60 104 L110 98"/></g><g stroke="#FD5B02" stroke-width="14"><path d="M28 70 L18 18"/><path d="M50 82 L98 40"/><path d="M60 104 L110 98"/></g></g></svg>
+
+    <div class="grupo b"><div class="l">Expedia borró</div><div class="l">un solo campo</div></div>
+    <div class="grupo n">
+      <div class="l">y ganó <span class="sub">$12M<svg viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M4 18 C 50 8, 140 6, 196 14" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg></span></div>
+      <div class="l">más al año.</div>
+    </div>
+  </div>
+</div>
+</body></html>
