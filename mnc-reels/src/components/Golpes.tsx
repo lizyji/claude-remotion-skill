@@ -3,6 +3,7 @@ import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } fr
 import { theme } from "../theme";
 import { FRASE_CIERRE, type Golpe, type Palabra } from "../reel/types";
 import { FuentePie } from "./Base";
+import { Aceituna } from "./Anims";
 
 const { color, font } = theme;
 
@@ -92,6 +93,44 @@ const Numero: React.FC<{ dur: number; valor: string; etiqueta?: string; fuente?:
   );
 };
 
+// Golpe de frase: línea chica en negro + línea gigante en naranja con golpe de zoom
+const Frase: React.FC<{ dur: number; arriba: string; abajo: string; icono?: "aceituna" }> = ({ dur, arriba, abajo, icono }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const a = spring({ frame, fps, config: theme.spring.suave });
+  const b = spring({ frame: frame - 4, fps, config: theme.spring.golpe });
+  const c = spring({ frame: frame - 9, fps, config: theme.spring.golpe });
+  const respira = 1 + 0.01 * Math.sin(frame / 6);
+  return (
+    <Pantalla dur={dur}>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", padding: "0 60px" }}>
+        {icono === "aceituna" ? (
+          <div style={{ opacity: c, transform: `scale(${interpolate(c, [0, 1], [0.3, 1])}) rotate(${interpolate(c, [0, 1], [-40, 0])}deg)`, marginBottom: 30 }}>
+            <Aceituna size={260} />
+          </div>
+        ) : null}
+        <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 110, color: color.negro, opacity: a, transform: `translateY(${interpolate(a, [0, 1], [40, 0])}px)`, textAlign: "center" }}>
+          {arriba}
+        </div>
+        <div
+          style={{
+            fontFamily: font.titulo,
+            fontWeight: 700,
+            fontSize: abajo.length > 7 ? 165 : 200,
+            lineHeight: 1.02,
+            color: color.naranja,
+            textAlign: "center",
+            opacity: Math.min(1, b * 1.5),
+            transform: `scale(${interpolate(b, [0, 1], [1.6, 1]) * respira})`,
+          }}
+        >
+          {abajo}
+        </div>
+      </AbsoluteFill>
+    </Pantalla>
+  );
+};
+
 const norm = (s: string) =>
   s
     .toLowerCase()
@@ -173,6 +212,7 @@ export const GolpeView: React.FC<{ g: Golpe; palabras: Palabra[] }> = ({ g, pala
   const { fps } = useVideoConfig();
   const dur = Math.round((g.end - g.start) * fps);
   if (g.tipo === "jugada") return <Jugada dur={dur} />;
+  if (g.tipo === "frase") return <Frase dur={dur} arriba={g.arriba} abajo={g.abajo} icono={g.icono} />;
   if (g.tipo === "numero") return <Numero dur={dur} valor={g.valor} etiqueta={g.etiqueta} fuente={g.fuente} />;
   return <Cierre dur={dur} start={g.start} end={g.end} palabras={palabras} />;
 };

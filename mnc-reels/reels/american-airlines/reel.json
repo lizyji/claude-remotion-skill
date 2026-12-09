@@ -1,0 +1,2324 @@
+{
+ "broll": [
+  {
+   "id": "T1_B1_aceituna_40mil",
+   "tipo": "anim",
+   "nombre": "gancho",
+   "start": 0.0,
+   "end": 5.06,
+   "props": {
+    "logo": "reels/american-airlines/logo_aa.svg",
+    "tOliva": 1.5,
+    "tCifra": 3.27
+   },
+   "fuente": "Fuente: Britannica, 2024 · britannica.com"
+  },
+  {
+   "id": "T2_B2_american_anios80",
+   "tipo": "anim",
+   "nombre": "anios80",
+   "start": 5.06,
+   "end": 7.33,
+   "props": {
+    "logo": "reels/american-airlines/logo_aa.svg"
+   }
+  },
+  {
+   "id": "T2_B2b_robert_crandall",
+   "tipo": "anim",
+   "nombre": "crandall",
+   "start": 7.33,
+   "end": 9.56,
+   "props": {
+    "tObsesion": 1.79
+   },
+   "fuente": "Fuente: Wikipedia (Robert Crandall) · wikipedia.org"
+  },
+  {
+   "id": "T2_B3_ensalada",
+   "tipo": "anim",
+   "nombre": "ensalada",
+   "start": 9.56,
+   "end": 15.68,
+   "props": {
+    "items": [
+     "Lechuga",
+     "Jitomate",
+     "Pepino",
+     "1 aceituna"
+    ],
+    "tItems": [
+     0.68,
+     0.94,
+     1.58,
+     1.82
+    ],
+    "tQuitar": 3.5
+   }
+  },
+  {
+   "id": "T3_B4_multiplicacion",
+   "tipo": "anim",
+   "nombre": "multiplicacion",
+   "start": 15.68,
+   "end": 22.815,
+   "props": {
+    "pasos": [
+     {
+      "txt": "1 aceituna",
+      "t": 0.1
+     },
+     {
+      "txt": "ensaladas",
+      "t": 2.32
+     },
+     {
+      "txt": "vuelos",
+      "t": 3.04
+     },
+     {
+      "txt": "365 días",
+      "t": 3.54
+     }
+    ],
+    "tTotal": 6.13
+   },
+   "fuente": "Fuente: Britannica, 2024 · britannica.com"
+  },
+  {
+   "id": "T4_B6a_lista_a_mano",
+   "tipo": "anim",
+   "nombre": "listaCostos",
+   "start": 24.685,
+   "end": 27.315,
+   "props": {
+    "modo": "mano"
+   }
+  },
+  {
+   "id": "T4_B6b_lista_con_ia",
+   "tipo": "anim",
+   "nombre": "listaCostos",
+   "start": 27.315,
+   "end": 29.962,
+   "props": {
+    "modo": "ia"
+   }
+  },
+  {
+   "id": "T4_B6c_cual_es_tu_aceituna",
+   "tipo": "anim",
+   "nombre": "listaCostos",
+   "start": 29.962,
+   "end": 33.402,
+   "props": {
+    "modo": "pregunta",
+    "tPregunta": 0.36
+   }
+  },
+  {
+   "id": "T5_B7_tres_aceitunas",
+   "tipo": "anim",
+   "nombre": "tresAceitunas",
+   "start": 33.402,
+   "end": 39.179,
+   "props": {
+    "etiquetas": [
+     "empaque de más",
+     "suscripción sin usar",
+     "envío urgente"
+    ],
+    "tEtiquetas": [
+     1.64,
+     2.5,
+     3.8
+    ]
+   }
+  },
+  {
+   "id": "T5_B10_prompt_claude_planB",
+   "tipo": "anim",
+   "nombre": "promptClaude",
+   "start": 39.179,
+   "end": 41.549,
+   "props": {
+    "logo": "reels/american-airlines/logo_claude.svg",
+    "prompt": "Te adjunto mi lista de costos. ¿Cuál es mi aceituna? Dime los 5 gastos chiquitos que más se repiten y cuánto suman al año."
+   }
+  }
+ ],
+ "golpes": [
+  {
+   "id": "T4_B5_me_volo_la_cabeza",
+   "tipo": "frase",
+   "start": 22.815,
+   "end": 24.685,
+   "arriba": "Esto me voló",
+   "abajo": "la cabeza"
+  },
+  {
+   "id": "T6_B8_busca_tu_aceituna",
+   "tipo": "frase",
+   "start": 41.549,
+   "end": 43.089,
+   "arriba": "Busca tu",
+   "abajo": "aceituna",
+   "icono": "aceituna"
+  },
+  {
+   "id": "T6_B9_frase_cierre",
+   "tipo": "cierre",
+   "start": 43.089,
+   "end": 47.98
+  }
+ ],
+ "pasos": [],
+ "sfx": [
+  {
+   "t": 4.96,
+   "s": "whoosh"
+  },
+  {
+   "t": 22.71,
+   "s": "whoosh"
+  },
+  {
+   "t": 41.45,
+   "s": "whoosh"
+  },
+  {
+   "t": 1.5,
+   "s": "pop"
+  },
+  {
+   "t": 4.17,
+   "s": "tick"
+  },
+  {
+   "t": 10.24,
+   "s": "pop"
+  },
+  {
+   "t": 10.5,
+   "s": "pop"
+  },
+  {
+   "t": 11.14,
+   "s": "pop"
+  },
+  {
+   "t": 11.38,
+   "s": "pop"
+  },
+  {
+   "t": 13.06,
+   "s": "click"
+  },
+  {
+   "t": 15.78,
+   "s": "pop"
+  },
+  {
+   "t": 18.0,
+   "s": "pop"
+  },
+  {
+   "t": 18.72,
+   "s": "pop"
+  },
+  {
+   "t": 19.22,
+   "s": "pop"
+  },
+  {
+   "t": 22.61,
+   "s": "tick"
+  },
+  {
+   "t": 30.26,
+   "s": "click"
+  },
+  {
+   "t": 30.32,
+   "s": "pop"
+  },
+  {
+   "t": 35.04,
+   "s": "pop"
+  },
+  {
+   "t": 35.9,
+   "s": "pop"
+  },
+  {
+   "t": 37.2,
+   "s": "pop"
+  },
+  {
+   "t": 7.43,
+   "s": "pop"
+  }
+ ],
+ "slug": "american-airlines",
+ "duracion": 47.98,
+ "manuel": "reels/american-airlines/manuel.mp4",
+ "cortes": [
+  20.817,
+  29.882,
+  39.099
+ ],
+ "palabras": [
+  {
+   "w": "American",
+   "start": 0.08,
+   "end": 0.52,
+   "prob": 0.934
+  },
+  {
+   "w": "Airlines",
+   "start": 0.52,
+   "end": 0.9,
+   "prob": 0.995
+  },
+  {
+   "w": "quitó",
+   "start": 0.9,
+   "end": 1.38,
+   "prob": 0.982
+  },
+  {
+   "w": "una",
+   "start": 1.38,
+   "end": 1.5,
+   "prob": 0.97
+  },
+  {
+   "w": "aceituna",
+   "start": 1.5,
+   "end": 1.94,
+   "prob": 0.999
+  },
+  {
+   "w": "de",
+   "start": 1.94,
+   "end": 2.02,
+   "prob": 0.999
+  },
+  {
+   "w": "cada",
+   "start": 2.02,
+   "end": 2.2,
+   "prob": 0.999
+  },
+  {
+   "w": "ensalada",
+   "start": 2.2,
+   "end": 2.58,
+   "prob": 0.999
+  },
+  {
+   "w": "y",
+   "start": 2.58,
+   "end": 2.84,
+   "prob": 0.985
+  },
+  {
+   "w": "se",
+   "start": 2.84,
+   "end": 2.94,
+   "prob": 0.991
+  },
+  {
+   "w": "ahorró",
+   "start": 2.94,
+   "end": 3.32,
+   "prob": 0.996
+  },
+  {
+   "w": "40",
+   "start": 3.32,
+   "end": 3.74,
+   "prob": 0.733
+  },
+  {
+   "w": "mil",
+   "start": 3.74,
+   "end": 4.1,
+   "prob": 0.95
+  },
+  {
+   "w": "dólares",
+   "start": 4.1,
+   "end": 4.34,
+   "prob": 0.992
+  },
+  {
+   "w": "al",
+   "start": 4.34,
+   "end": 4.62,
+   "prob": 0.998
+  },
+  {
+   "w": "año.",
+   "start": 4.62,
+   "end": 4.84,
+   "prob": 1.0
+  },
+  {
+   "w": "En",
+   "start": 5.06,
+   "end": 5.5,
+   "prob": 0.989
+  },
+  {
+   "w": "los",
+   "start": 5.5,
+   "end": 5.58,
+   "prob": 1.0
+  },
+  {
+   "w": "años",
+   "start": 5.58,
+   "end": 5.74,
+   "prob": 0.998
+  },
+  {
+   "w": "80,",
+   "start": 5.74,
+   "end": 6.06,
+   "prob": 0.994
+  },
+  {
+   "w": "el",
+   "start": 6.2,
+   "end": 6.34,
+   "prob": 0.999
+  },
+  {
+   "w": "que",
+   "start": 6.34,
+   "end": 6.4,
+   "prob": 1.0
+  },
+  {
+   "w": "dirigía",
+   "start": 6.4,
+   "end": 6.76,
+   "prob": 0.978
+  },
+  {
+   "w": "la",
+   "start": 6.76,
+   "end": 6.88,
+   "prob": 0.971
+  },
+  {
+   "w": "aerolínea,",
+   "start": 6.88,
+   "end": 7.34,
+   "prob": 0.998
+  },
+  {
+   "w": "Robert",
+   "start": 7.38,
+   "end": 7.64,
+   "prob": 1.0
+  },
+  {
+   "w": "Crandall,",
+   "start": 7.64,
+   "end": 8.2,
+   "prob": 0.993
+  },
+  {
+   "w": "se",
+   "start": 8.3,
+   "end": 8.42,
+   "prob": 1.0
+  },
+  {
+   "w": "obsesionó",
+   "start": 8.42,
+   "end": 8.84,
+   "prob": 1.0
+  },
+  {
+   "w": "con",
+   "start": 8.84,
+   "end": 9.0,
+   "prob": 1.0
+  },
+  {
+   "w": "los",
+   "start": 9.0,
+   "end": 9.12,
+   "prob": 1.0
+  },
+  {
+   "w": "costos.",
+   "start": 9.12,
+   "end": 9.56,
+   "prob": 1.0
+  },
+  {
+   "w": "Revisó",
+   "start": 9.56,
+   "end": 9.96,
+   "prob": 0.997
+  },
+  {
+   "w": "hasta",
+   "start": 9.96,
+   "end": 10.08,
+   "prob": 1.0
+  },
+  {
+   "w": "la",
+   "start": 10.08,
+   "end": 10.24,
+   "prob": 1.0
+  },
+  {
+   "w": "comida",
+   "start": 10.24,
+   "end": 10.5,
+   "prob": 1.0
+  },
+  {
+   "w": "ingrediente",
+   "start": 10.5,
+   "end": 11.14,
+   "prob": 0.777
+  },
+  {
+   "w": "por",
+   "start": 11.14,
+   "end": 11.38,
+   "prob": 0.999
+  },
+  {
+   "w": "ingrediente.",
+   "start": 11.38,
+   "end": 11.86,
+   "prob": 0.998
+  },
+  {
+   "w": "Y",
+   "start": 12.18,
+   "end": 12.62,
+   "prob": 1.0
+  },
+  {
+   "w": "decidió",
+   "start": 12.62,
+   "end": 13.06,
+   "prob": 1.0
+  },
+  {
+   "w": "quitar",
+   "start": 13.06,
+   "end": 13.34,
+   "prob": 1.0
+  },
+  {
+   "w": "una",
+   "start": 13.34,
+   "end": 13.62,
+   "prob": 1.0
+  },
+  {
+   "w": "aceituna",
+   "start": 13.62,
+   "end": 14.02,
+   "prob": 1.0
+  },
+  {
+   "w": "de",
+   "start": 14.02,
+   "end": 14.18,
+   "prob": 1.0
+  },
+  {
+   "w": "las",
+   "start": 14.18,
+   "end": 14.26,
+   "prob": 1.0
+  },
+  {
+   "w": "ensaladas",
+   "start": 14.26,
+   "end": 14.74,
+   "prob": 1.0
+  },
+  {
+   "w": "de",
+   "start": 14.74,
+   "end": 14.9,
+   "prob": 1.0
+  },
+  {
+   "w": "primera",
+   "start": 14.9,
+   "end": 15.16,
+   "prob": 1.0
+  },
+  {
+   "w": "clase.",
+   "start": 15.16,
+   "end": 15.46,
+   "prob": 1.0
+  },
+  {
+   "w": "Una",
+   "start": 15.68,
+   "end": 15.84,
+   "prob": 1.0
+  },
+  {
+   "w": "aceituna",
+   "start": 15.84,
+   "end": 16.2,
+   "prob": 1.0
+  },
+  {
+   "w": "no",
+   "start": 16.2,
+   "end": 16.4,
+   "prob": 1.0
+  },
+  {
+   "w": "es",
+   "start": 16.4,
+   "end": 16.48,
+   "prob": 1.0
+  },
+  {
+   "w": "nada,",
+   "start": 16.48,
+   "end": 16.64,
+   "prob": 1.0
+  },
+  {
+   "w": "pero",
+   "start": 16.74,
+   "end": 16.92,
+   "prob": 1.0
+  },
+  {
+   "w": "multiplícala",
+   "start": 16.92,
+   "end": 17.52,
+   "prob": 0.988
+  },
+  {
+   "w": "por",
+   "start": 17.52,
+   "end": 17.78,
+   "prob": 1.0
+  },
+  {
+   "w": "cada",
+   "start": 17.78,
+   "end": 18.0,
+   "prob": 1.0
+  },
+  {
+   "w": "ensalada",
+   "start": 18.0,
+   "end": 18.42,
+   "prob": 1.0
+  },
+  {
+   "w": "de",
+   "start": 18.42,
+   "end": 18.5,
+   "prob": 0.98
+  },
+  {
+   "w": "cada",
+   "start": 18.5,
+   "end": 18.72,
+   "prob": 1.0
+  },
+  {
+   "w": "vuelo,",
+   "start": 18.72,
+   "end": 19.06,
+   "prob": 0.999
+  },
+  {
+   "w": "cada",
+   "start": 19.06,
+   "end": 19.22,
+   "prob": 1.0
+  },
+  {
+   "w": "día,",
+   "start": 19.22,
+   "end": 19.54,
+   "prob": 1.0
+  },
+  {
+   "w": "de",
+   "start": 19.56,
+   "end": 19.7,
+   "prob": 1.0
+  },
+  {
+   "w": "todo",
+   "start": 19.7,
+   "end": 19.96,
+   "prob": 1.0
+  },
+  {
+   "w": "el",
+   "start": 19.96,
+   "end": 20.38,
+   "prob": 1.0
+  },
+  {
+   "w": "año.",
+   "start": 20.38,
+   "end": 20.62,
+   "prob": 1.0
+  },
+  {
+   "w": "Y",
+   "start": 20.835,
+   "end": 21.275,
+   "prob": 1.0
+  },
+  {
+   "w": "te",
+   "start": 21.275,
+   "end": 21.375,
+   "prob": 1.0
+  },
+  {
+   "w": "da",
+   "start": 21.375,
+   "end": 21.555,
+   "prob": 1.0
+  },
+  {
+   "w": "unos",
+   "start": 21.555,
+   "end": 21.855,
+   "prob": 1.0
+  },
+  {
+   "w": "40",
+   "start": 21.855,
+   "end": 22.155,
+   "prob": 1.0
+  },
+  {
+   "w": "mil",
+   "start": 22.155,
+   "end": 22.415,
+   "prob": 1.0
+  },
+  {
+   "w": "dólares.",
+   "start": 22.415,
+   "end": 22.635,
+   "prob": 1.0
+  },
+  {
+   "w": "Y",
+   "start": 22.815,
+   "end": 22.975,
+   "prob": 1.0
+  },
+  {
+   "w": "a",
+   "start": 22.975,
+   "end": 23.115,
+   "prob": 1.0
+  },
+  {
+   "w": "mí,",
+   "start": 23.115,
+   "end": 23.215,
+   "prob": 0.997
+  },
+  {
+   "w": "esto",
+   "start": 23.275,
+   "end": 23.575,
+   "prob": 0.991
+  },
+  {
+   "w": "es",
+   "start": 23.575,
+   "end": 23.675,
+   "prob": 1.0
+  },
+  {
+   "w": "lo",
+   "start": 23.675,
+   "end": 23.735,
+   "prob": 1.0
+  },
+  {
+   "w": "que",
+   "start": 23.735,
+   "end": 23.835,
+   "prob": 1.0
+  },
+  {
+   "w": "me",
+   "start": 23.835,
+   "end": 23.955,
+   "prob": 1.0
+  },
+  {
+   "w": "voló",
+   "start": 23.955,
+   "end": 24.195,
+   "prob": 0.979
+  },
+  {
+   "w": "la",
+   "start": 24.195,
+   "end": 24.275,
+   "prob": 1.0
+  },
+  {
+   "w": "cabeza.",
+   "start": 24.275,
+   "end": 24.515,
+   "prob": 1.0
+  },
+  {
+   "w": "Crandall",
+   "start": 24.735,
+   "end": 25.155,
+   "prob": 0.999
+  },
+  {
+   "w": "lo",
+   "start": 25.155,
+   "end": 25.415,
+   "prob": 0.999
+  },
+  {
+   "w": "encontró",
+   "start": 25.415,
+   "end": 25.855,
+   "prob": 1.0
+  },
+  {
+   "w": "a",
+   "start": 25.855,
+   "end": 25.935,
+   "prob": 1.0
+  },
+  {
+   "w": "mano,",
+   "start": 25.935,
+   "end": 26.095,
+   "prob": 1.0
+  },
+  {
+   "w": "revisando",
+   "start": 26.155,
+   "end": 26.555,
+   "prob": 1.0
+  },
+  {
+   "w": "línea",
+   "start": 26.555,
+   "end": 26.775,
+   "prob": 0.999
+  },
+  {
+   "w": "por",
+   "start": 26.775,
+   "end": 27.075,
+   "prob": 1.0
+  },
+  {
+   "w": "línea.",
+   "start": 27.075,
+   "end": 27.315,
+   "prob": 1.0
+  },
+  {
+   "w": "Hoy,",
+   "start": 27.315,
+   "end": 27.675,
+   "prob": 0.364
+  },
+  {
+   "w": "eso",
+   "start": 27.795,
+   "end": 28.135,
+   "prob": 0.962
+  },
+  {
+   "w": "lo",
+   "start": 28.135,
+   "end": 28.275,
+   "prob": 0.963
+  },
+  {
+   "w": "haría",
+   "start": 28.275,
+   "end": 28.395,
+   "prob": 0.5,
+   "corregida": true
+  },
+  {
+   "w": "la",
+   "start": 28.395,
+   "end": 28.515,
+   "prob": 0.5,
+   "corregida": true
+  },
+  {
+   "w": "IA",
+   "start": 28.515,
+   "end": 28.635,
+   "prob": 0.5,
+   "corregida": true
+  },
+  {
+   "w": "en",
+   "start": 28.635,
+   "end": 28.975,
+   "prob": 0.984
+  },
+  {
+   "w": "minutos.",
+   "start": 28.975,
+   "end": 29.455,
+   "prob": 0.989
+  },
+  {
+   "w": "Tal",
+   "start": 29.962,
+   "end": 30.322,
+   "prob": 0.97
+  },
+  {
+   "w": "cual,",
+   "start": 30.322,
+   "end": 30.562,
+   "prob": 0.991
+  },
+  {
+   "w": "le",
+   "start": 30.602,
+   "end": 30.702,
+   "prob": 0.99
+  },
+  {
+   "w": "pasas",
+   "start": 30.702,
+   "end": 30.982,
+   "prob": 0.998
+  },
+  {
+   "w": "tu",
+   "start": 30.982,
+   "end": 31.062,
+   "prob": 0.988
+  },
+  {
+   "w": "lista",
+   "start": 31.062,
+   "end": 31.222,
+   "prob": 0.99
+  },
+  {
+   "w": "de",
+   "start": 31.222,
+   "end": 31.362,
+   "prob": 0.999
+  },
+  {
+   "w": "costos",
+   "start": 31.362,
+   "end": 31.862,
+   "prob": 0.996
+  },
+  {
+   "w": "y",
+   "start": 31.862,
+   "end": 31.942,
+   "prob": 0.961
+  },
+  {
+   "w": "le",
+   "start": 31.942,
+   "end": 32.022,
+   "prob": 0.996
+  },
+  {
+   "w": "preguntas",
+   "start": 32.022,
+   "end": 32.322,
+   "prob": 0.986
+  },
+  {
+   "w": "¿Cuál",
+   "start": 32.322,
+   "end": 32.742,
+   "prob": 0.502
+  },
+  {
+   "w": "es",
+   "start": 32.742,
+   "end": 32.862,
+   "prob": 0.999
+  },
+  {
+   "w": "mi",
+   "start": 32.862,
+   "end": 32.942,
+   "prob": 0.997
+  },
+  {
+   "w": "aceituna?",
+   "start": 32.942,
+   "end": 33.342,
+   "prob": 0.997
+  },
+  {
+   "w": "En",
+   "start": 33.402,
+   "end": 33.582,
+   "prob": 0.999
+  },
+  {
+   "w": "tu",
+   "start": 33.582,
+   "end": 33.702,
+   "prob": 0.999
+  },
+  {
+   "w": "negocio",
+   "start": 33.702,
+   "end": 34.142,
+   "prob": 1.0
+  },
+  {
+   "w": "hay",
+   "start": 34.142,
+   "end": 34.362,
+   "prob": 0.93
+  },
+  {
+   "w": "aceitunas.",
+   "start": 34.362,
+   "end": 34.922,
+   "prob": 1.0
+  },
+  {
+   "w": "El",
+   "start": 34.922,
+   "end": 35.042,
+   "prob": 0.999
+  },
+  {
+   "w": "empaque",
+   "start": 35.042,
+   "end": 35.402,
+   "prob": 0.999
+  },
+  {
+   "w": "de",
+   "start": 35.402,
+   "end": 35.502,
+   "prob": 0.974
+  },
+  {
+   "w": "más,",
+   "start": 35.502,
+   "end": 35.622,
+   "prob": 0.927
+  },
+  {
+   "w": "la",
+   "start": 35.782,
+   "end": 35.902,
+   "prob": 1.0
+  },
+  {
+   "w": "suscripción",
+   "start": 35.902,
+   "end": 36.362,
+   "prob": 0.99
+  },
+  {
+   "w": "que",
+   "start": 36.362,
+   "end": 36.482,
+   "prob": 1.0
+  },
+  {
+   "w": "nadie",
+   "start": 36.482,
+   "end": 36.622,
+   "prob": 1.0
+  },
+  {
+   "w": "usa,",
+   "start": 36.622,
+   "end": 36.902,
+   "prob": 1.0
+  },
+  {
+   "w": "el",
+   "start": 37.022,
+   "end": 37.202,
+   "prob": 1.0
+  },
+  {
+   "w": "envío",
+   "start": 37.202,
+   "end": 37.502,
+   "prob": 1.0
+  },
+  {
+   "w": "urgente",
+   "start": 37.502,
+   "end": 37.902,
+   "prob": 0.999
+  },
+  {
+   "w": "que",
+   "start": 37.902,
+   "end": 38.002,
+   "prob": 0.998
+  },
+  {
+   "w": "se",
+   "start": 38.002,
+   "end": 38.102,
+   "prob": 1.0
+  },
+  {
+   "w": "volvió",
+   "start": 38.102,
+   "end": 38.342,
+   "prob": 1.0
+  },
+  {
+   "w": "costumbre.",
+   "start": 38.342,
+   "end": 38.882,
+   "prob": 1.0
+  },
+  {
+   "w": "Son",
+   "start": 39.179,
+   "end": 39.539,
+   "prob": 0.997
+  },
+  {
+   "w": "chiquitas",
+   "start": 39.539,
+   "end": 39.899,
+   "prob": 0.999
+  },
+  {
+   "w": "una",
+   "start": 39.899,
+   "end": 40.039,
+   "prob": 0.985
+  },
+  {
+   "w": "por",
+   "start": 40.039,
+   "end": 40.199,
+   "prob": 1.0
+  },
+  {
+   "w": "una,",
+   "start": 40.199,
+   "end": 40.419,
+   "prob": 1.0
+  },
+  {
+   "w": "enormes",
+   "start": 40.479,
+   "end": 41.179,
+   "prob": 1.0
+  },
+  {
+   "w": "al",
+   "start": 41.179,
+   "end": 41.319,
+   "prob": 1.0
+  },
+  {
+   "w": "año.",
+   "start": 41.319,
+   "end": 41.499,
+   "prob": 1.0
+  },
+  {
+   "w": "Busca",
+   "start": 41.599,
+   "end": 41.879,
+   "prob": 0.999
+  },
+  {
+   "w": "tu",
+   "start": 41.879,
+   "end": 42.019,
+   "prob": 1.0
+  },
+  {
+   "w": "aceituna",
+   "start": 42.019,
+   "end": 42.379,
+   "prob": 1.0
+  },
+  {
+   "w": "esta",
+   "start": 42.379,
+   "end": 42.699,
+   "prob": 0.999
+  },
+  {
+   "w": "semana.",
+   "start": 42.699,
+   "end": 43.019,
+   "prob": 1.0
+  },
+  {
+   "w": "Y",
+   "start": 43.119,
+   "end": 43.279,
+   "prob": 0.999
+  },
+  {
+   "w": "si",
+   "start": 43.279,
+   "end": 43.359,
+   "prob": 0.999
+  },
+  {
+   "w": "todavía",
+   "start": 43.359,
+   "end": 43.579,
+   "prob": 1.0
+  },
+  {
+   "w": "no",
+   "start": 43.579,
+   "end": 43.739,
+   "prob": 1.0
+  },
+  {
+   "w": "sabes",
+   "start": 43.739,
+   "end": 43.919,
+   "prob": 1.0
+  },
+  {
+   "w": "cómo",
+   "start": 43.919,
+   "end": 44.099,
+   "prob": 0.999
+  },
+  {
+   "w": "implementar",
+   "start": 44.099,
+   "end": 44.359,
+   "prob": 0.917,
+   "corregida": true
+  },
+  {
+   "w": "IA",
+   "start": 44.359,
+   "end": 44.619,
+   "prob": 0.917,
+   "corregida": true
+  },
+  {
+   "w": "en",
+   "start": 44.619,
+   "end": 44.779,
+   "prob": 0.999
+  },
+  {
+   "w": "tu",
+   "start": 44.779,
+   "end": 44.839,
+   "prob": 1.0
+  },
+  {
+   "w": "negocio,",
+   "start": 44.839,
+   "end": 45.219,
+   "prob": 1.0
+  },
+  {
+   "w": "esta",
+   "start": 45.259,
+   "end": 45.559,
+   "prob": 1.0
+  },
+  {
+   "w": "cuenta",
+   "start": 45.559,
+   "end": 45.799,
+   "prob": 1.0
+  },
+  {
+   "w": "es",
+   "start": 45.799,
+   "end": 46.259,
+   "prob": 1.0
+  },
+  {
+   "w": "para",
+   "start": 46.259,
+   "end": 46.459,
+   "prob": 1.0
+  },
+  {
+   "w": "ti.",
+   "start": 46.459,
+   "end": 46.579,
+   "prob": 1.0
+  }
+ ],
+ "subs": [
+  {
+   "start": 0.08,
+   "end": 1.38,
+   "words": [
+    {
+     "w": "American",
+     "start": 0.08
+    },
+    {
+     "w": "Airlines",
+     "start": 0.52
+    },
+    {
+     "w": "quitó",
+     "start": 0.9
+    }
+   ]
+  },
+  {
+   "start": 1.38,
+   "end": 1.94,
+   "words": [
+    {
+     "w": "una",
+     "start": 1.38
+    },
+    {
+     "w": "aceituna",
+     "start": 1.5,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 1.94,
+   "end": 2.58,
+   "words": [
+    {
+     "w": "de",
+     "start": 1.94
+    },
+    {
+     "w": "cada",
+     "start": 2.02
+    },
+    {
+     "w": "ensalada",
+     "start": 2.2,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 2.58,
+   "end": 4.1,
+   "words": [
+    {
+     "w": "y",
+     "start": 2.58
+    },
+    {
+     "w": "se",
+     "start": 2.84
+    },
+    {
+     "w": "ahorró",
+     "start": 2.94,
+     "key": true
+    },
+    {
+     "w": "40",
+     "start": 3.32,
+     "key": true
+    },
+    {
+     "w": "mil",
+     "start": 3.74
+    }
+   ]
+  },
+  {
+   "start": 4.1,
+   "end": 5.06,
+   "words": [
+    {
+     "w": "dólares",
+     "start": 4.1,
+     "key": true
+    },
+    {
+     "w": "al",
+     "start": 4.34
+    },
+    {
+     "w": "año",
+     "start": 4.62
+    }
+   ]
+  },
+  {
+   "start": 5.06,
+   "end": 6.2,
+   "words": [
+    {
+     "w": "En",
+     "start": 5.06
+    },
+    {
+     "w": "los",
+     "start": 5.5
+    },
+    {
+     "w": "años",
+     "start": 5.58
+    },
+    {
+     "w": "80",
+     "start": 5.74,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 6.2,
+   "end": 6.76,
+   "words": [
+    {
+     "w": "el",
+     "start": 6.2
+    },
+    {
+     "w": "que",
+     "start": 6.34
+    },
+    {
+     "w": "dirigía",
+     "start": 6.4,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 6.76,
+   "end": 7.38,
+   "words": [
+    {
+     "w": "la",
+     "start": 6.76
+    },
+    {
+     "w": "aerolínea",
+     "start": 6.88,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 7.38,
+   "end": 8.3,
+   "words": [
+    {
+     "w": "Robert",
+     "start": 7.38,
+     "key": true
+    },
+    {
+     "w": "Crandall",
+     "start": 7.64
+    }
+   ]
+  },
+  {
+   "start": 8.3,
+   "end": 8.84,
+   "words": [
+    {
+     "w": "se",
+     "start": 8.3
+    },
+    {
+     "w": "obsesionó",
+     "start": 8.42
+    }
+   ]
+  },
+  {
+   "start": 8.84,
+   "end": 9.56,
+   "words": [
+    {
+     "w": "con",
+     "start": 8.84
+    },
+    {
+     "w": "los",
+     "start": 9.0
+    },
+    {
+     "w": "costos",
+     "start": 9.12,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 9.56,
+   "end": 10.5,
+   "words": [
+    {
+     "w": "Revisó",
+     "start": 9.56
+    },
+    {
+     "w": "hasta",
+     "start": 9.96
+    },
+    {
+     "w": "la",
+     "start": 10.08
+    },
+    {
+     "w": "comida",
+     "start": 10.24,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 10.5,
+   "end": 12.18,
+   "words": [
+    {
+     "w": "ingrediente",
+     "start": 10.5,
+     "key": true
+    },
+    {
+     "w": "por",
+     "start": 11.14
+    },
+    {
+     "w": "ingrediente",
+     "start": 11.38
+    }
+   ]
+  },
+  {
+   "start": 12.18,
+   "end": 13.34,
+   "words": [
+    {
+     "w": "Y",
+     "start": 12.18
+    },
+    {
+     "w": "decidió",
+     "start": 12.62
+    },
+    {
+     "w": "quitar",
+     "start": 13.06,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 13.34,
+   "end": 14.02,
+   "words": [
+    {
+     "w": "una",
+     "start": 13.34
+    },
+    {
+     "w": "aceituna",
+     "start": 13.62,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 14.02,
+   "end": 14.74,
+   "words": [
+    {
+     "w": "de",
+     "start": 14.02
+    },
+    {
+     "w": "las",
+     "start": 14.18
+    },
+    {
+     "w": "ensaladas",
+     "start": 14.26,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 14.74,
+   "end": 15.68,
+   "words": [
+    {
+     "w": "de",
+     "start": 14.74
+    },
+    {
+     "w": "primera",
+     "start": 14.9,
+     "key": true
+    },
+    {
+     "w": "clase",
+     "start": 15.16
+    }
+   ]
+  },
+  {
+   "start": 15.68,
+   "end": 16.74,
+   "words": [
+    {
+     "w": "Una",
+     "start": 15.68
+    },
+    {
+     "w": "aceituna",
+     "start": 15.84,
+     "key": true
+    },
+    {
+     "w": "no",
+     "start": 16.2
+    },
+    {
+     "w": "es",
+     "start": 16.4
+    },
+    {
+     "w": "nada",
+     "start": 16.48,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 16.74,
+   "end": 17.52,
+   "words": [
+    {
+     "w": "pero",
+     "start": 16.74
+    },
+    {
+     "w": "multiplícala",
+     "start": 16.92,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 17.52,
+   "end": 18.42,
+   "words": [
+    {
+     "w": "por",
+     "start": 17.52
+    },
+    {
+     "w": "cada",
+     "start": 17.78
+    },
+    {
+     "w": "ensalada",
+     "start": 18.0,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 18.42,
+   "end": 19.06,
+   "words": [
+    {
+     "w": "de",
+     "start": 18.42
+    },
+    {
+     "w": "cada",
+     "start": 18.5
+    },
+    {
+     "w": "vuelo",
+     "start": 18.72,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 19.06,
+   "end": 19.56,
+   "words": [
+    {
+     "w": "cada",
+     "start": 19.06
+    },
+    {
+     "w": "día",
+     "start": 19.22,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 19.56,
+   "end": 20.835,
+   "words": [
+    {
+     "w": "de",
+     "start": 19.56
+    },
+    {
+     "w": "todo",
+     "start": 19.7
+    },
+    {
+     "w": "el",
+     "start": 19.96
+    },
+    {
+     "w": "año",
+     "start": 20.38,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 20.835,
+   "end": 21.855,
+   "words": [
+    {
+     "w": "Y",
+     "start": 20.835
+    },
+    {
+     "w": "te",
+     "start": 21.275
+    },
+    {
+     "w": "da",
+     "start": 21.375
+    },
+    {
+     "w": "unos",
+     "start": 21.555
+    }
+   ]
+  },
+  {
+   "start": 21.855,
+   "end": 22.815,
+   "words": [
+    {
+     "w": "40",
+     "start": 21.855,
+     "key": true
+    },
+    {
+     "w": "mil",
+     "start": 22.155
+    },
+    {
+     "w": "dólares",
+     "start": 22.415
+    }
+   ]
+  },
+  {
+   "start": 22.815,
+   "end": 23.275,
+   "words": [
+    {
+     "w": "Y",
+     "start": 22.815
+    },
+    {
+     "w": "a",
+     "start": 22.975
+    },
+    {
+     "w": "mí",
+     "start": 23.115
+    }
+   ]
+  },
+  {
+   "start": 23.275,
+   "end": 23.955,
+   "words": [
+    {
+     "w": "esto",
+     "start": 23.275
+    },
+    {
+     "w": "es",
+     "start": 23.575
+    },
+    {
+     "w": "lo",
+     "start": 23.675
+    },
+    {
+     "w": "que",
+     "start": 23.735
+    },
+    {
+     "w": "me",
+     "start": 23.835
+    }
+   ]
+  },
+  {
+   "start": 23.955,
+   "end": 24.735,
+   "words": [
+    {
+     "w": "voló",
+     "start": 23.955
+    },
+    {
+     "w": "la",
+     "start": 24.195
+    },
+    {
+     "w": "cabeza",
+     "start": 24.275
+    }
+   ]
+  },
+  {
+   "start": 24.735,
+   "end": 25.855,
+   "words": [
+    {
+     "w": "Crandall",
+     "start": 24.735,
+     "key": true
+    },
+    {
+     "w": "lo",
+     "start": 25.155
+    },
+    {
+     "w": "encontró",
+     "start": 25.415
+    }
+   ]
+  },
+  {
+   "start": 25.855,
+   "end": 26.155,
+   "words": [
+    {
+     "w": "a",
+     "start": 25.855
+    },
+    {
+     "w": "mano",
+     "start": 25.935,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 26.155,
+   "end": 26.555,
+   "words": [
+    {
+     "w": "revisando",
+     "start": 26.155
+    }
+   ]
+  },
+  {
+   "start": 26.555,
+   "end": 27.315,
+   "words": [
+    {
+     "w": "línea",
+     "start": 26.555,
+     "key": true
+    },
+    {
+     "w": "por",
+     "start": 26.775
+    },
+    {
+     "w": "línea",
+     "start": 27.075
+    }
+   ]
+  },
+  {
+   "start": 27.315,
+   "end": 28.395,
+   "words": [
+    {
+     "w": "Hoy",
+     "start": 27.315
+    },
+    {
+     "w": "eso",
+     "start": 27.795
+    },
+    {
+     "w": "lo",
+     "start": 28.135
+    },
+    {
+     "w": "haría",
+     "start": 28.275
+    }
+   ]
+  },
+  {
+   "start": 28.395,
+   "end": 29.962,
+   "words": [
+    {
+     "w": "la",
+     "start": 28.395
+    },
+    {
+     "w": "IA",
+     "start": 28.515,
+     "key": true
+    },
+    {
+     "w": "en",
+     "start": 28.635
+    },
+    {
+     "w": "minutos",
+     "start": 28.975
+    }
+   ]
+  },
+  {
+   "start": 29.962,
+   "end": 30.602,
+   "words": [
+    {
+     "w": "Tal",
+     "start": 29.962
+    },
+    {
+     "w": "cual",
+     "start": 30.322
+    }
+   ]
+  },
+  {
+   "start": 30.602,
+   "end": 31.222,
+   "words": [
+    {
+     "w": "le",
+     "start": 30.602
+    },
+    {
+     "w": "pasas",
+     "start": 30.702
+    },
+    {
+     "w": "tu",
+     "start": 30.982
+    },
+    {
+     "w": "lista",
+     "start": 31.062,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 31.222,
+   "end": 31.862,
+   "words": [
+    {
+     "w": "de",
+     "start": 31.222
+    },
+    {
+     "w": "costos",
+     "start": 31.362,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 31.862,
+   "end": 32.322,
+   "words": [
+    {
+     "w": "y",
+     "start": 31.862
+    },
+    {
+     "w": "le",
+     "start": 31.942
+    },
+    {
+     "w": "preguntas",
+     "start": 32.022,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 32.322,
+   "end": 33.402,
+   "words": [
+    {
+     "w": "¿Cuál",
+     "start": 32.322
+    },
+    {
+     "w": "es",
+     "start": 32.742
+    },
+    {
+     "w": "mi",
+     "start": 32.862
+    },
+    {
+     "w": "aceituna?",
+     "start": 32.942,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 33.402,
+   "end": 34.142,
+   "words": [
+    {
+     "w": "En",
+     "start": 33.402
+    },
+    {
+     "w": "tu",
+     "start": 33.582
+    },
+    {
+     "w": "negocio",
+     "start": 33.702,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 34.142,
+   "end": 34.922,
+   "words": [
+    {
+     "w": "hay",
+     "start": 34.142
+    },
+    {
+     "w": "aceitunas",
+     "start": 34.362,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 34.922,
+   "end": 35.782,
+   "words": [
+    {
+     "w": "El",
+     "start": 34.922
+    },
+    {
+     "w": "empaque",
+     "start": 35.042,
+     "key": true
+    },
+    {
+     "w": "de",
+     "start": 35.402
+    },
+    {
+     "w": "más",
+     "start": 35.502
+    }
+   ]
+  },
+  {
+   "start": 35.782,
+   "end": 36.362,
+   "words": [
+    {
+     "w": "la",
+     "start": 35.782
+    },
+    {
+     "w": "suscripción",
+     "start": 35.902,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 36.362,
+   "end": 37.022,
+   "words": [
+    {
+     "w": "que",
+     "start": 36.362
+    },
+    {
+     "w": "nadie",
+     "start": 36.482,
+     "key": true
+    },
+    {
+     "w": "usa",
+     "start": 36.622
+    }
+   ]
+  },
+  {
+   "start": 37.022,
+   "end": 37.902,
+   "words": [
+    {
+     "w": "el",
+     "start": 37.022
+    },
+    {
+     "w": "envío",
+     "start": 37.202
+    },
+    {
+     "w": "urgente",
+     "start": 37.502,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 37.902,
+   "end": 39.179,
+   "words": [
+    {
+     "w": "que",
+     "start": 37.902
+    },
+    {
+     "w": "se",
+     "start": 38.002
+    },
+    {
+     "w": "volvió",
+     "start": 38.102
+    },
+    {
+     "w": "costumbre",
+     "start": 38.342,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 39.179,
+   "end": 39.899,
+   "words": [
+    {
+     "w": "Son",
+     "start": 39.179
+    },
+    {
+     "w": "chiquitas",
+     "start": 39.539,
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 39.899,
+   "end": 40.479,
+   "words": [
+    {
+     "w": "una",
+     "start": 39.899
+    },
+    {
+     "w": "por",
+     "start": 40.039
+    },
+    {
+     "w": "una",
+     "start": 40.199
+    }
+   ]
+  },
+  {
+   "start": 40.479,
+   "end": 41.599,
+   "words": [
+    {
+     "w": "enormes",
+     "start": 40.479,
+     "key": true
+    },
+    {
+     "w": "al",
+     "start": 41.179
+    },
+    {
+     "w": "año",
+     "start": 41.319
+    }
+   ]
+  },
+  {
+   "start": 41.599,
+   "end": 43.119,
+   "words": [
+    {
+     "w": "Busca",
+     "start": 41.599
+    },
+    {
+     "w": "tu",
+     "start": 41.879
+    },
+    {
+     "w": "aceituna",
+     "start": 42.019,
+     "key": true
+    },
+    {
+     "w": "esta",
+     "start": 42.379
+    },
+    {
+     "w": "semana",
+     "start": 42.699
+    }
+   ]
+  },
+  {
+   "start": 43.119,
+   "end": 46.829,
+   "words": [
+    {
+     "w": "Y",
+     "start": 43.119
+    },
+    {
+     "w": "si",
+     "start": 43.279
+    },
+    {
+     "w": "todavía",
+     "start": 43.359
+    },
+    {
+     "w": "no",
+     "start": 43.579
+    },
+    {
+     "w": "sabes",
+     "start": 43.739
+    },
+    {
+     "w": "cómo",
+     "start": 43.919
+    },
+    {
+     "w": "implementar",
+     "start": 44.099
+    },
+    {
+     "w": "IA",
+     "start": 44.359,
+     "key": true
+    },
+    {
+     "w": "en",
+     "start": 44.619
+    },
+    {
+     "w": "tu",
+     "start": 44.779
+    },
+    {
+     "w": "negocio",
+     "start": 44.839,
+     "key": true
+    },
+    {
+     "w": "esta",
+     "start": 45.259
+    },
+    {
+     "w": "cuenta",
+     "start": 45.559
+    },
+    {
+     "w": "es",
+     "start": 45.799
+    },
+    {
+     "w": "para",
+     "start": 46.259
+    },
+    {
+     "w": "ti",
+     "start": 46.459
+    }
+   ]
+  }
+ ],
+ "whooshAuto": false,
+ "caraYFuente": 0.53,
+ "portada": {
+  "cuadro": 0
+ }
+}

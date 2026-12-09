@@ -1,0 +1,74 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:Poppins;font-weight:800;src:url(../../../public/fonts/Poppins-ExtraBold.ttf)}
+  @font-face{font-family:'Readex Pro';font-weight:100 900;src:url(../../../public/fonts/ReadexPro.ttf)}
+  :root{--naranja:#FD5B02;--tinta:#050505;--blanco:#FFFFFF}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+  .reel{position:relative;width:1080px;height:1920px;background:#141414;overflow:hidden}
+  .patron{position:absolute;inset:0}
+  .manuel{position:absolute;width:1100px;left:-10px;top:120px}
+  .stack{position:absolute;left:60px;right:60px;top:325px;display:flex;flex-direction:column;align-items:center}
+  .pill{display:flex;align-items:center;gap:26px;background:var(--blanco);border-radius:32px;height:150px;box-sizing:border-box;padding:0 48px;box-shadow:0 10px 24px rgba(0,0,0,.28);position:relative;z-index:1}
+  .pill img{height:96px}
+  .pill span{font:800 64px/1 Poppins;letter-spacing:-.02em;color:var(--tinta)}
+  .grupo{filter:drop-shadow(0 10px 24px rgba(0,0,0,.28));display:flex;flex-direction:column;align-items:center;position:relative}
+  .pill+.grupo{margin-top:-6px}
+  .grupo+.grupo{margin-top:-16px;z-index:3}
+  .l{font-family:Poppins;font-weight:800;letter-spacing:-.02em;line-height:1;padding:18px 40px 26px;border-radius:36px;white-space:nowrap}
+  .l+.l{margin-top:-16px}
+  .b .l{background:var(--blanco);color:var(--tinta);font-size:112px}
+  .n .l{background:var(--naranja);color:var(--blanco);font-size:124px}
+  .sub{position:relative;display:inline-block}
+  .sub svg{position:absolute;left:-4%;width:108%;bottom:-14px;height:28px;overflow:visible}
+  .rafaga{position:absolute;width:124px;height:124px;z-index:4}
+  .sticker{position:absolute;filter:drop-shadow(0 10px 24px rgba(0,0,0,.28))}
+</style></head>
+<body><div class="reel">
+  <!-- Fondo: textura neutra de aceitunas (sin fondo original) -->
+  <svg class="patron" viewBox="0 0 1080 1920" id="patron"></svg>
+  <img class="manuel" src="manuel_cut.png">
+  <!-- Stickers: aceituna (izq.) y avión (der.) -->
+  <svg class="sticker" style="left:60px;top:1100px" width="225" height="198" viewBox="0 0 250 220">
+    <g transform="rotate(-18 125 110)" stroke-linejoin="round">
+      <ellipse cx="125" cy="110" rx="100" ry="74" fill="#fff" stroke="#fff" stroke-width="32"/>
+      <ellipse cx="125" cy="110" rx="100" ry="74" fill="#141414" stroke="#050505" stroke-width="12"/>
+      <ellipse cx="96" cy="82" rx="26" ry="10" fill="#4A4A4A" transform="rotate(-20 96 82)"/>
+      <ellipse cx="198" cy="110" rx="24" ry="31" fill="#FD5B02" stroke="#050505" stroke-width="10"/>
+    </g>
+  </svg>
+  <svg class="sticker" style="left:776px;top:1070px" width="244" height="244" viewBox="0 0 244 244">
+    <g transform="rotate(-35 122 122)" stroke-linejoin="round" stroke-linecap="round">
+      <g stroke="#fff" stroke-width="32" fill="#fff">
+        <path d="M122 20 C134 20 138 34 138 50 L138 98 L214 140 L214 160 L138 138 L138 184 L162 202 L162 218 L122 208 L82 218 L82 202 L106 184 L106 138 L30 160 L30 140 L106 98 L106 50 C106 34 110 20 122 20 Z"/>
+      </g>
+      <path d="M122 20 C134 20 138 34 138 50 L138 98 L214 140 L214 160 L138 138 L138 184 L162 202 L162 218 L122 208 L82 218 L82 202 L106 184 L106 138 L30 160 L30 140 L106 98 L106 50 C106 34 110 20 122 20 Z" fill="#fff" stroke="#050505" stroke-width="12"/>
+      <path d="M112 52 L132 52" stroke="#FD5B02" stroke-width="12"/>
+    </g>
+  </svg>
+  <div class="stack" id="stack">
+    <div class="pill"><img src="logo_aa.svg"><span>American Airlines</span></div>
+    <div class="grupo b"><div class="l">Una aceituna</div></div>
+    <div class="grupo n"><div class="l">= <span class="sub">$40,000<svg viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M4 18 C 50 8, 140 6, 196 14" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg></span></div><div class="l">al año.</div></div>
+    <svg class="rafaga" id="rafaga" viewBox="0 0 120 120"><g fill="none" stroke-linecap="round"><g stroke="#fff" stroke-width="26"><path d="M28 70 L18 18"/><path d="M50 82 L98 40"/><path d="M60 104 L110 98"/></g><g stroke="#FD5B02" stroke-width="14"><path d="M28 70 L18 18"/><path d="M50 82 L98 40"/><path d="M60 104 L110 98"/></g></g></svg>
+  </div>
+</div>
+<script>
+  // patrón de aceitunas grises sobre tinta (plano, sin degradados)
+  const p=document.getElementById('patron');let s='';
+  for(let r=0;r<9;r++)for(let c=0;c<5;c++){const x=c*240+(r%2?120:0)-20,y=r*230+40;
+    s+=`<g transform="translate(${x} ${y}) rotate(-18)"><ellipse rx="70" ry="52" fill="#262626"/><ellipse cx="52" rx="16" ry="21" fill="#333"/></g>`}
+  p.innerHTML=s;
+  // ráfaga en la esquina superior derecha del bloque de cajas (dentro de la zona útil)
+  document.fonts.ready.then(()=>{
+    const ls=[...document.querySelectorAll('.l')];
+    const top=ls[0].getBoundingClientRect(), st=document.getElementById('stack').getBoundingClientRect();
+    const rf=document.getElementById('rafaga');
+    const right=Math.min(1020, Math.max(...ls.map(l=>l.getBoundingClientRect().right))+70);
+    const pill=document.querySelector('.pill').getBoundingClientRect(); rf.style.left=(1020-124-st.left)+'px'; rf.style.top='0px';
+    window.__medidas={lineas:ls.map(l=>Math.round(l.getBoundingClientRect().width)),
+      fin:Math.round(st.bottom), inicio:Math.round(st.top), rafaga:rf.getBoundingClientRect().toJSON()};
+    document.body.dataset.listo='1';
+  });
+</script>
+</body></html>
