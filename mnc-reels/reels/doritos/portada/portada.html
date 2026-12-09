@@ -1,0 +1,73 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Poppins;font-weight:800;src:url(../../../public/fonts/Poppins-ExtraBold.ttf)}
+@font-face{font-family:'Readex Pro';font-weight:100 900;src:url(../../../public/fonts/ReadexPro.ttf)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+.reel{position:relative;width:1080px;height:1920px;background:#E5EAE5;overflow:hidden}
+.bg{position:absolute;inset:0}
+.manuel{position:absolute;left:50%;top:0;width:1080px;height:1920px;transform-origin:540px 1040px;transform:translate(-50%,110px) scale(1.0)}
+.stack{position:absolute;left:60px;right:60px;top:325px;display:flex;flex-direction:column;align-items:center}
+.pill{background:#fff;border-radius:32px;height:150px;padding:0 36px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.28);margin-bottom:-6px;position:relative;z-index:0}
+.pill img{height:118px;border-radius:14px}
+.grupo{filter:drop-shadow(0 10px 24px rgba(0,0,0,.28));display:flex;flex-direction:column;align-items:center;position:relative}
+.grupo+.grupo{margin-top:-16px}
+.l{font-family:Poppins;font-weight:800;letter-spacing:-.02em;line-height:1;padding:18px 40px 26px;border-radius:36px;white-space:nowrap}
+.l+.l{margin-top:-16px}
+.b{z-index:1}.n{z-index:2}
+.b .l{background:#fff;color:#050505;font-size:112px}
+.n .l{background:#FD5B02;color:#fff;font-size:124px}
+.sub{position:relative;display:inline-block}
+.sub svg{position:absolute;left:-4%;width:108%;bottom:-16px;height:28px;overflow:visible}
+.rafaga{position:absolute;right:-28px;top:-62px;width:110px;height:110px;z-index:3}
+.tag{margin-top:-6px;position:relative;z-index:1;background:#fff;border:6px solid #050505;border-radius:999px;padding:10px 44px 18px;font:700 84px/1 'Readex Pro';color:#050505;letter-spacing:-.02em;box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.sticker{position:absolute;filter:drop-shadow(0 10px 24px rgba(0,0,0,.28))}
+.dato{position:absolute;right:60px;top:1210px;width:172px;background:#fff;border-radius:36px;padding:26px 18px 30px;text-align:center;box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.dato .c{font:700 96px/1 'Readex Pro';color:#FD5B02;letter-spacing:-.02em}
+.dato .t{font:600 40px/1.05 'Readex Pro';color:#050505;margin-top:8px}
+</style></head><body>
+<div class="reel">
+  <!-- Fondo temático plano: engranes y ondas (las máquinas que "escuchan") -->
+  <svg class="bg" viewBox="0 0 1080 1920">
+    <defs>
+      <g id="eng"><path id="gp" fill="none" stroke="#C9D1C9" stroke-width="14" stroke-linejoin="round"/></g>
+    </defs>
+    <g fill="none" stroke="#CBD3CB" stroke-width="14" stroke-linecap="round">
+      <path d="M-40 1460 Q 60 1380 160 1460 T 360 1460 T 560 1460 T 760 1460 T 960 1460 T 1160 1460"/>
+      <path d="M-40 1560 Q 60 1500 160 1560 T 360 1560 T 560 1560 T 760 1560 T 960 1560 T 1160 1560" opacity=".7"/>
+      <path d="M-40 300 Q 60 220 160 300 T 360 300 T 560 300 T 760 300 T 960 300 T 1160 300" opacity=".6"/>
+    </g>
+    <g id="gears" fill="none" stroke="#CBD3CB" stroke-width="14" stroke-linejoin="round"></g>
+  </svg>
+  <img class="manuel" src="manuel_cut.png">
+  <!-- Sticker izquierdo: engrane con oreja -->
+  <svg class="sticker" style="left:52px;top:1228px" width="215" height="215" viewBox="-145 -145 290 290">
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <path id="g1" fill="#fff" stroke="#fff" stroke-width="32"/>
+      <path id="g2" fill="#fff" stroke="#050505" stroke-width="12"/>
+      <circle cx="-22" cy="22" r="34" fill="#FD5B02" stroke="#050505" stroke-width="12"/>
+      <g transform="translate(58,-52) scale(.95)">
+        <path d="M-4,-70 C40,-74 66,-40 64,-4 C62,22 44,34 34,50 C26,64 22,84 0,86 C-18,88 -28,74 -28,60 L-44,-8 C-52,-34 -40,-66 -4,-70Z" fill="#fff" stroke="#fff" stroke-width="32"/>
+        <path d="M-4,-70 C40,-74 66,-40 64,-4 C62,22 44,34 34,50 C26,64 22,84 0,86 C-18,88 -28,74 -28,60" fill="#fff" stroke="#050505" stroke-width="12"/>
+        <path d="M-4,-70 C-40,-66 -52,-34 -44,-8" fill="none" stroke="#050505" stroke-width="12"/>
+        <path d="M-6,-36 C18,-38 34,-20 32,0 C30,14 20,18 12,26" fill="none" stroke="#FD5B02" stroke-width="12"/>
+      </g>
+    </g>
+  </svg>
+  <div class="dato"><div class="c">0</div><div class="t">paros sorpresa</div></div>
+  <div class="stack">
+    <div class="pill"><img src="fritolay_logo_crop.png"></div>
+    <div class="grupo b"><svg class="rafaga" viewBox="0 0 120 120"><g fill="none" stroke-linecap="round"><g stroke="#fff" stroke-width="26"><path d="M28 70 L18 18"/><path d="M50 82 L98 40"/><path d="M60 104 L110 98"/></g><g stroke="#FD5B02" stroke-width="14"><path d="M28 70 L18 18"/><path d="M50 82 L98 40"/><path d="M60 104 L110 98"/></g></g></svg><div class="l">La empresa de</div><div class="l">los Doritos</div></div>
+    <div class="grupo n"><div class="l">le puso <span class="sub">orejas<svg viewBox="0 0 200 28" preserveAspectRatio="none"><path d="M4 18 C 50 8, 140 6, 196 14" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/></svg></span></div>
+    </div>
+    <div class="tag">a sus máquinas.</div>
+  </div>
+</div>
+<script>
+function gear(r,teeth=10,depth=.22,cx=0,cy=0){const n=teeth*4;let d='';for(let i=0;i<n;i++){const a=i/n*Math.PI*2;const rr=i%4<2?r:r*(1-depth);d+=(i?'L':'M')+(cx+Math.cos(a)*rr).toFixed(1)+','+(cy+Math.sin(a)*rr).toFixed(1)}return d+'Z'}
+const g=document.getElementById('gears');
+[[110,560,190],[960,640,150],[90,1780,170],[1000,1820,210],[200,860,90]].forEach(([x,y,r])=>{const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',gear(r,10,.22,x,y));g.appendChild(p);const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',r*.36);g.appendChild(c)});
+document.getElementById('g1').setAttribute('d',gear(96,10,.22,-22,22));
+document.getElementById('g2').setAttribute('d',gear(96,10,.22,-22,22));
+</script>
+</body></html>

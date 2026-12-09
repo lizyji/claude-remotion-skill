@@ -22,12 +22,16 @@ export type BRoll =
   | { tipo: "lista"; start: number; end: number; titulo?: string; items: string[]; cada?: number; check?: boolean; fuente?: Fuente }
   | { tipo: "tarjeta"; start: number; end: number; pildora?: string; titulo: string; texto?: string; fuente?: Fuente }
   // Composición B/C: stock de PERSONAS a pantalla completa + Manuel recortado (matte con alfa).
-  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente };
+  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente }
+  // Animación propia de un reel (src/reels/<slug>/), registrada por nombre en src/reels/index.ts
+  | { tipo: "custom"; start: number; end: number; comp: string; props?: Record<string, unknown>; fuente?: Fuente };
 
 export type Golpe =
   | { tipo: "jugada"; start: number; end: number }
   | { tipo: "numero"; start: number; end: number; valor: string; etiqueta?: string; fuente?: Fuente }
-  | { tipo: "cierre"; start: number; end: number };
+  | { tipo: "cierre"; start: number; end: number }
+  // Frase tipográfica a pantalla completa; las palabras de "resaltar" van en naranja
+  | { tipo: "frase"; start: number; end: number; texto: string; resaltar?: string };
 
 export type Reel = {
   slug: string;
@@ -42,6 +46,8 @@ export type Reel = {
   broll: BRoll[];
   golpes: Golpe[];
   pasos?: { start: number; end: number; n: number }[];
+  // false = sin whoosh automático en cada cambio de clip (se ponen a mano en sfx)
+  whooshAuto?: boolean;
   sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass" }[];
   portada?: { frase?: string; cuadro: number };
 };

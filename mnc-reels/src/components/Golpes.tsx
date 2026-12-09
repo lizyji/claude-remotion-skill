@@ -87,7 +87,7 @@ const Numero: React.FC<{ dur: number; valor: string; etiqueta?: string; fuente?:
           </div>
         ) : null}
       </AbsoluteFill>
-      {fuente ? <div style={{ position: "absolute", top: 1500, left: 0, right: 0 }}><FuentePie texto={fuente} /></div> : null}
+      {fuente ? <div style={{ position: "absolute", top: 1480 - theme.layout.fuenteY, left: 0, right: 0, height: 0 }}><FuentePie texto={fuente} /></div> : null}
     </Pantalla>
   );
 };
@@ -169,10 +169,35 @@ const Cierre: React.FC<{ dur: number; start: number; palabras: Palabra[]; end: n
   );
 };
 
+const Frase: React.FC<{ dur: number; texto: string; resaltar?: string }> = ({ dur, texto, resaltar }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const marcadas = new Set((resaltar ?? "").split(" ").filter(Boolean));
+  const palabras = texto.split(" ");
+  return (
+    <Pantalla dur={dur}>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", padding: "0 90px" }}>
+        <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "0 0.26em", fontFamily: font.titulo, fontWeight: 700, fontSize: 124, lineHeight: 1.1, textAlign: "center" }}>
+          {palabras.map((w, i) => {
+            const p = spring({ frame: frame - i * 3, fps, config: theme.spring.golpe });
+            const on = marcadas.has(w.replace(/[^\p{L}\p{N}]/gu, ""));
+            return (
+              <span key={i} style={{ display: "inline-block", color: on ? color.naranja : color.negro, opacity: Math.min(1, p * 1.4), transform: `translateY(${interpolate(p, [0, 1], [50, 0])}px) scale(${interpolate(p, [0, 1], [1.3, 1])})` }}>
+                {w}
+              </span>
+            );
+          })}
+        </div>
+      </AbsoluteFill>
+    </Pantalla>
+  );
+};
+
 export const GolpeView: React.FC<{ g: Golpe; palabras: Palabra[] }> = ({ g, palabras }) => {
   const { fps } = useVideoConfig();
   const dur = Math.round((g.end - g.start) * fps);
   if (g.tipo === "jugada") return <Jugada dur={dur} />;
+  if (g.tipo === "frase") return <Frase dur={dur} texto={g.texto} resaltar={g.resaltar} />;
   if (g.tipo === "numero") return <Numero dur={dur} valor={g.valor} etiqueta={g.etiqueta} fuente={g.fuente} />;
   return <Cierre dur={dur} start={g.start} end={g.end} palabras={palabras} />;
 };
