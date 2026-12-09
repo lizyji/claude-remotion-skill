@@ -30,9 +30,17 @@ def extraer_audio(video, desde=None, hasta=None):
     return tmp
 
 
+a_prompt = "Manuel NoCode habla de IA, Claude, Airtable, Make, automatización, Grok Bot."
+
+
 def transcribir(modelo, wav, offset=0.0):
-    segs, _ = modelo.transcribe(str(wav), language="es", word_timestamps=True, vad_filter=True,
-                                initial_prompt="Manuel NoCode habla de IA, Claude, Airtable, Make, automatización, Grok Bot.")
+    # Decodifica con ffmpeg (evita incompatibilidades de PyAV entre versiones)
+    import numpy as np, subprocess
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                         check=True, capture_output=True).stdout
+    audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
+    segs, _ = modelo.transcribe(audio, language="es", word_timestamps=True, vad_filter=True,
+                                initial_prompt=a_prompt)
     out = []
     for s in segs:
         for w in s.words or []:

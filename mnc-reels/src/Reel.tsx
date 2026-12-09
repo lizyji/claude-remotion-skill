@@ -16,13 +16,15 @@ const dB = (x: number) => Math.pow(10, x / 20);
 // tick al terminar un contador, bass en cada golpe a pantalla completa.
 const sfxAuto = (reel: ReelData) => {
   const out: { t: number; s: string }[] = [];
+  if (reel.whoosh) reel.whoosh.forEach((t) => out.push({ t: Math.max(0, t - 0.08), s: "whoosh" }));
+  if (reel.sfxManual) return [...out, ...(reel.sfx ?? [])];
   for (const b of reel.broll) {
-    out.push({ t: Math.max(0, b.start - 0.08), s: "whoosh" });
+    if (!reel.whoosh) out.push({ t: Math.max(0, b.start - 0.08), s: "whoosh" });
     if (b.tipo === "lista") b.items.forEach((_, i) => out.push({ t: b.start + 0.35 + i * (b.cada ?? 1.2), s: "pop" }));
     if (b.tipo === "contador") out.push({ t: b.start + 0.2 + 1.0, s: "tick" });
     if (b.tipo === "logo" || b.tipo === "cita" || b.tipo === "tarjeta") out.push({ t: b.start + 0.1, s: "pop" });
   }
-  for (const g of reel.golpes) out.push({ t: g.start, s: g.tipo === "cierre" ? "whoosh" : "bass" });
+  for (const g of reel.golpes) if (!(reel.whoosh && g.tipo === "cierre")) out.push({ t: g.start, s: g.tipo === "cierre" ? "whoosh" : "bass" });
   for (const p of reel.pasos ?? []) out.push({ t: p.start, s: "click" });
   return [...out, ...(reel.sfx ?? [])];
 };
@@ -89,7 +91,7 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
       {paso && !golpe ? <Paso n={paso.n} p={spring({ frame: frame - f(paso.start), fps, config: theme.spring.golpe })} /> : null}
 
       {/* 5 · Subtítulos (ocultos en golpes y cierre) */}
-      {bloque && !golpe ? <Subtitulos bloque={bloque} t={t} /> : null}
+      {bloque && !golpe ? <Subtitulos bloque={bloque} t={t} y={interpolate(m, [0, 1], [layout.subYSolo, layout.subY])} /> : null}
 
       {/* 6 · Golpes a pantalla completa */}
       {reel.golpes.map((g, i) => (

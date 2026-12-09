@@ -3,6 +3,7 @@ import { Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideo
 import { theme } from "../theme";
 import type { BRoll } from "../reel/types";
 import { Check, ConIA, Entra, FuentePie, Pildora, Tarjeta, useEntradaSalida } from "./Base";
+import { ESCENAS } from "./escenas";
 
 const { color, font, layout } = theme;
 const AREA = { left: 60, top: layout.panelTop, width: 960, height: layout.panelBottom - layout.panelTop };
@@ -115,7 +116,7 @@ export const BRollView: React.FC<{ b: BRoll; conPaso?: boolean }> = ({ b, conPas
       });
       body = (
         <Tarjeta style={{ width: 860, textAlign: "center" }}>
-          <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 210, color: color.naranja, lineHeight: 1, transform: `scale(${s})` }}>
+          <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: (b.prefijo ?? "").length + txt.length + (b.sufijo ?? "").length > 5 ? 160 : 210, color: color.naranja, lineHeight: 1, transform: `scale(${s})` }}>
             {b.prefijo ?? ""}
             {txt}
             {b.sufijo ?? ""}
@@ -170,6 +171,11 @@ export const BRollView: React.FC<{ b: BRoll; conPaso?: boolean }> = ({ b, conPas
         </Tarjeta>
       );
       break;
+    case "escena": {
+      const E = ESCENAS[b.escena];
+      body = E ? <E dur={dur} b={b} /> : <Titulo>[escena desconocida: {b.escena}]</Titulo>;
+      break;
+    }
     case "silueta":
       return null; // se dibuja a pantalla completa en Reel.tsx
   }

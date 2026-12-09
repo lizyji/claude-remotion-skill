@@ -22,12 +22,16 @@ export type BRoll =
   | { tipo: "lista"; start: number; end: number; titulo?: string; items: string[]; cada?: number; check?: boolean; fuente?: Fuente }
   | { tipo: "tarjeta"; start: number; end: number; pildora?: string; titulo: string; texto?: string; fuente?: Fuente }
   // Composición B/C: stock de PERSONAS a pantalla completa + Manuel recortado (matte con alfa).
-  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente };
+  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente }
+  // Animación a la medida de un reel (src/components/escenas): "escena" = id registrado
+  | { tipo: "escena"; start: number; end: number; escena: string; fuente?: Fuente; leyenda?: string; src?: string };
 
 export type Golpe =
   | { tipo: "jugada"; start: number; end: number }
   | { tipo: "numero"; start: number; end: number; valor: string; etiqueta?: string; fuente?: Fuente }
-  | { tipo: "cierre"; start: number; end: number };
+  | { tipo: "cierre"; start: number; end: number }
+  // Golpe de texto a pantalla completa: línea 1 en negro, línea 2 gigante en naranja
+  | { tipo: "texto"; start: number; end: number; linea1: string; linea2: string };
 
 export type Reel = {
   slug: string;
@@ -43,6 +47,10 @@ export type Reel = {
   golpes: Golpe[];
   pasos?: { start: number; end: number; n: number }[];
   sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass" }[];
+  // Si viene, los whoosh automáticos se apagan y solo suenan en estos instantes
+  whoosh?: number[];
+  // Sin SFX automáticos de pop/tick/bass (solo los de `sfx`)
+  sfxManual?: boolean;
   portada?: { frase?: string; cuadro: number };
 };
 

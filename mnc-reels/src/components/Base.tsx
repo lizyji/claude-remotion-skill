@@ -98,7 +98,7 @@ export const FuentePie: React.FC<{ texto?: string; p?: number }> = ({ texto, p =
         opacity: p,
       }}
     >
-      {texto.startsWith("Fuente") ? texto : `Fuente: ${texto}`}
+      {/^(Fuente|Foto|Dato|Ejemplo|Aproximado)/.test(texto) ? texto : `Fuente: ${texto}`}
     </div>
   ) : null;
 

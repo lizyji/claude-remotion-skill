@@ -45,6 +45,7 @@ export const theme = {
     panelBottom: 820, // fin del contenido del panel
     fuenteY: 836, // línea de "Fuente: …"
     subY: 960, // centro vertical de los subtítulos (unión panel/Manuel)
+    subYSolo: 1470, // con Manuel a pantalla completa los subtítulos bajan al pecho (no tapan la cara)
     fadeFrom: 900, // el panel es sólido hasta aquí…
     fadeTo: 1080, // …y se funde hacia Manuel hasta aquí
     caraY: 1440, // centro de la mitad inferior: ahí cae la cara de Manuel

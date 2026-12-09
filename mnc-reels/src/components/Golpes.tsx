@@ -59,6 +59,36 @@ const Jugada: React.FC<{ dur: number }> = ({ dur }) => {
   );
 };
 
+const Texto: React.FC<{ dur: number; linea1: string; linea2: string }> = ({ dur, linea1, linea2 }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const a = spring({ frame, fps, config: theme.spring.suave });
+  const b = spring({ frame: frame - 5, fps, config: theme.spring.golpe });
+  const respira = 1 + 0.01 * Math.sin(frame / 6);
+  return (
+    <Pantalla dur={dur}>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", textAlign: "center", padding: "0 60px" }}>
+        <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 104, color: color.negro, opacity: a, transform: `translateY(${interpolate(a, [0, 1], [40, 0])}px)` }}>
+          {linea1}
+        </div>
+        <div
+          style={{
+            fontFamily: font.titulo,
+            fontWeight: 700,
+            fontSize: 196,
+            lineHeight: 1,
+            color: color.naranja,
+            opacity: Math.min(1, b * 1.5),
+            transform: `scale(${interpolate(b, [0, 1], [1.6, 1]) * respira})`,
+          }}
+        >
+          {linea2}
+        </div>
+      </AbsoluteFill>
+    </Pantalla>
+  );
+};
+
 const Numero: React.FC<{ dur: number; valor: string; etiqueta?: string; fuente?: string }> = ({ dur, valor, etiqueta, fuente }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -67,7 +97,7 @@ const Numero: React.FC<{ dur: number; valor: string; etiqueta?: string; fuente?:
   return (
     <Pantalla dur={dur}>
       <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", padding: 60 }}>
-        <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 280, lineHeight: 1, color: color.naranja, transform: `scale(${interpolate(g, [0, 1], [1.5, 1])})` }}>
+        <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: valor.length > 6 ? 200 : 280, lineHeight: 1, color: color.naranja, whiteSpace: "nowrap", transform: `scale(${interpolate(g, [0, 1], [1.5, 1])})` }}>
           {valor}
         </div>
         {etiqueta ? (
@@ -173,6 +203,7 @@ export const GolpeView: React.FC<{ g: Golpe; palabras: Palabra[] }> = ({ g, pala
   const { fps } = useVideoConfig();
   const dur = Math.round((g.end - g.start) * fps);
   if (g.tipo === "jugada") return <Jugada dur={dur} />;
+  if (g.tipo === "texto") return <Texto dur={dur} linea1={g.linea1} linea2={g.linea2} />;
   if (g.tipo === "numero") return <Numero dur={dur} valor={g.valor} etiqueta={g.etiqueta} fuente={g.fuente} />;
   return <Cierre dur={dur} start={g.start} end={g.end} palabras={palabras} />;
 };
