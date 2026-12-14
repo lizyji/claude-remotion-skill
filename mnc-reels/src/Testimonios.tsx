@@ -140,3 +140,10 @@ export const MedidorTarjetas: React.FC<{ data: TestimoniosData }> = ({ data }) =
     ))}
   </AbsoluteFill>
 );
+
+// Un comentario suelto, como "screenshot" individual (PNG con fondo transparente fuera del panel)
+export const ComentarioPNG: React.FC<{ data: TestimoniosData; i: number }> = ({ data, i }) => (
+  <AbsoluteFill style={{ backgroundColor: "transparent" }}>
+    <ChatTarjeta m={data.tarjetas[i]} ancho={data.tarjetas[i].W} />
+  </AbsoluteFill>
+);

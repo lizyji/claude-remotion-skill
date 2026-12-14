@@ -6,7 +6,7 @@ import type { Reel as ReelData } from "./reel/types";
 import demo from "../reels/demo/reel.json";
 import { Recap, type RecapData } from "./Recap";
 import recapDemo from "../reels/recap-grokbot/recap.json";
-import { MedidorTarjetas, Testimonios, type TestimoniosData } from "./Testimonios";
+import { ComentarioPNG, MedidorTarjetas, Testimonios, type TestimoniosData } from "./Testimonios";
 import testimoniosDemo from "../reels/recap-grokbot/testimonios.json";
 
 // Elige el reel con:  --props='{"reel": <contenido de reels/<slug>/reel.json>}'
@@ -51,6 +51,14 @@ export const Root: React.FC = () => (
       calculateMetadata={({ props }) => ({ durationInFrames: Math.round(props.data.duracion * 30) })}
     />
     <Still id="MedidorTarjetas" component={MedidorTarjetas} defaultProps={{ data: testimonios }} width={1300} height={5200} />
+    <Still
+      id="ComentarioPNG"
+      component={ComentarioPNG}
+      defaultProps={{ data: testimonios, i: 0 }}
+      width={1240}
+      height={400}
+      calculateMetadata={({ props }) => ({ width: props.data.tarjetas[props.i].W, height: props.data.tarjetas[props.i].H })}
+    />
     <Still id="Portada" component={Portada} defaultProps={{ reel }} width={1080} height={1920} />
   </>
 );
