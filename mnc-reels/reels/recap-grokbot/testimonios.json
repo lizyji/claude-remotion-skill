@@ -1,0 +1,207 @@
+{
+ "duracion": 9.9,
+ "chat": {
+  "src": "reels/recap-grokbot/chat_lento.mp4"
+ },
+ "escala": 0.8,
+ "maxZoom": 1.3,
+ "traslape": 22,
+ "gap": 16,
+ "zona": {
+  "top": 215,
+  "bottom": 1590,
+  "left": 30,
+  "right": 1050
+ },
+ "tarjetas": [
+  {
+   "nombre": "Urantia Fraccionamiento",
+   "hora": "7:49 p.m.",
+   "texto": "Muchas gracias por la información Manuel! Espero poder calarlo en estos días y regresar con más dudas",
+   "fila": 0,
+   "col": "full",
+   "W": 1240,
+   "H": 244,
+   "start": 0.45,
+   "dx": -10,
+   "inicial": {
+    "letra": "",
+    "color": "#80868B"
+   }
+  },
+  {
+   "nombre": "Dargo Global",
+   "hora": "7:49 p.m.",
+   "texto": "Muchas gracias por la información Manuel! 🙌🏻",
+   "fila": 1,
+   "col": "izq",
+   "W": 600,
+   "H": 291,
+   "start": 1.85,
+   "inicial": {
+    "letra": "",
+    "color": "#80868B"
+   }
+  },
+  {
+   "nombre": "GERARDO RUBIO",
+   "hora": "7:55 p.m.",
+   "texto": "Gracias Manuel, excelente clase!! está increíble el alcance que tiene esta herramienta, me va a ser super útil para la prospección quirúrgica y expansión para los servicios de Logística.",
+   "fila": 2,
+   "col": "full",
+   "W": 1240,
+   "H": 338,
+   "start": 3.05,
+   "avatar": "reels/recap-grokbot/av_gerardo.png",
+   "dx": 12
+  },
+  {
+   "nombre": "Gestor TI Digital",
+   "hora": "7:55 p.m.",
+   "texto": "Gracias Manuel. Hay mucho que aprender. Nos seguiremos viendo. Feliz noche!!!!",
+   "fila": 3,
+   "col": "full",
+   "W": 1240,
+   "H": 244,
+   "start": 4.05,
+   "avatar": "reels/recap-grokbot/av_gestor.png",
+   "dx": -14
+  },
+  {
+   "nombre": "Sylvia Avila",
+   "hora": "7:56 p.m.",
+   "texto": "Muy buena clase de Grok Bot ! 👏🏽👏🏽 Gracias Manuel !!",
+   "fila": 1,
+   "col": "der",
+   "W": 600,
+   "H": 291,
+   "start": 4.85,
+   "avatar": "reels/recap-grokbot/av_sylvia.png"
+  },
+  {
+   "nombre": "Lucio Oliva",
+   "hora": "7:57 p.m.",
+   "texto": "Muchas gracias, Manuel, por tu tiempo y por compartir tus conocimientos. Aprendí mucho y me llevo buenas ideas para aplicar lo aprendido.",
+   "fila": 4,
+   "col": "full",
+   "W": 1240,
+   "H": 291,
+   "start": 5.45,
+   "inicial": {
+    "letra": "L",
+    "color": "#61A40A"
+   },
+   "dx": 10
+  },
+  {
+   "nombre": "El Mago del Tablero",
+   "hora": "7:57 p.m.",
+   "texto": "gracias por la clase",
+   "fila": 5,
+   "col": "izq",
+   "W": 600,
+   "H": 197,
+   "start": 5.95,
+   "inicial": {
+    "letra": "",
+    "color": "#80868B"
+   }
+  },
+  {
+   "nombre": "Urantia Fraccionamiento",
+   "hora": "7:58 p.m.",
+   "texto": "Muchas gracias Manuel! Estaremos al pendiente en el grupo! Super valiosa la información!",
+   "fila": 6,
+   "col": "full",
+   "W": 1240,
+   "H": 244,
+   "start": 6.4,
+   "dx": -8,
+   "inicial": {
+    "letra": "",
+    "color": "#80868B"
+   }
+  },
+  {
+   "nombre": "Miguel Pazos",
+   "hora": "7:58 p.m.",
+   "texto": "Muchas gracias",
+   "fila": 5,
+   "col": "der",
+   "W": 600,
+   "H": 197,
+   "start": 6.8,
+   "inicial": {
+    "letra": "",
+    "color": "#80868B"
+   }
+  },
+  {
+   "nombre": "Rafael Garcia",
+   "hora": "7:58 p.m.",
+   "texto": "muchas gracias!",
+   "fila": 7,
+   "col": "der",
+   "W": 600,
+   "H": 197,
+   "start": 7.15,
+   "dx": 40,
+   "inicial": {
+    "letra": "",
+    "color": "#80868B"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.47,
+   "s": "recap/pk1",
+   "v": 0.6
+  },
+  {
+   "t": 1.87,
+   "s": "recap/pk2",
+   "v": 0.6
+  },
+  {
+   "t": 3.07,
+   "s": "recap/pk3",
+   "v": 0.6
+  },
+  {
+   "t": 4.07,
+   "s": "recap/pk4",
+   "v": 0.6
+  },
+  {
+   "t": 4.87,
+   "s": "recap/pk5",
+   "v": 0.6
+  },
+  {
+   "t": 5.47,
+   "s": "recap/pk6",
+   "v": 0.6
+  },
+  {
+   "t": 5.97,
+   "s": "recap/pk7",
+   "v": 0.6
+  },
+  {
+   "t": 6.42,
+   "s": "recap/pk8",
+   "v": 0.6
+  },
+  {
+   "t": 6.82,
+   "s": "recap/pk9",
+   "v": 0.6
+  },
+  {
+   "t": 7.17,
+   "s": "recap/pk10",
+   "v": 0.6
+  }
+ ]
+}
