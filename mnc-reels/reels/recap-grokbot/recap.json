@@ -1,0 +1,309 @@
+{
+ "slug": "recap-grokbot",
+ "duracion": 20.3,
+ "intro": {
+  "src": "reels/recap-grokbot/manuel.mp4",
+  "fin": 7.9,
+  "cortes": [
+   4.433,
+   5.065,
+   6.676
+  ],
+  "subs": [
+   {
+    "start": 0.0,
+    "end": 0.18,
+    "words": [
+     {
+      "w": "¿Ves?"
+     }
+    ]
+   },
+   {
+    "start": 0.18,
+    "end": 1.08,
+    "words": [
+     {
+      "w": "Hace"
+     },
+     {
+      "w": "los"
+     },
+     {
+      "w": "pasos",
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 1.08,
+    "end": 1.68,
+    "words": [
+     {
+      "w": "y"
+     },
+     {
+      "w": "te"
+     },
+     {
+      "w": "avisa",
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 1.68,
+    "end": 2.34,
+    "words": [
+     {
+      "w": "cuando"
+     },
+     {
+      "w": "ya"
+     },
+     {
+      "w": "acabó.",
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 2.34,
+    "end": 2.88,
+    "words": [
+     {
+      "w": "Es"
+     },
+     {
+      "w": "decir,"
+     }
+    ]
+   },
+   {
+    "start": 2.88,
+    "end": 4.42,
+    "words": [
+     {
+      "w": "no"
+     },
+     {
+      "w": "estás"
+     },
+     {
+      "w": "pegado",
+      "key": true
+     },
+     {
+      "w": "con"
+     },
+     {
+      "w": "él."
+     }
+    ]
+   },
+   {
+    "start": 4.42,
+    "end": 4.76,
+    "words": [
+     {
+      "w": "Ahora,"
+     }
+    ]
+   },
+   {
+    "start": 4.76,
+    "end": 6.52,
+    "words": [
+     {
+      "w": "hay"
+     },
+     {
+      "w": "seis",
+      "key": true
+     },
+     {
+      "w": "componentes"
+     }
+    ]
+   },
+   {
+    "start": 6.52,
+    "end": 7.9,
+    "words": [
+     {
+      "w": "que"
+     },
+     {
+      "w": "forman"
+     },
+     {
+      "w": "un"
+     },
+     {
+      "w": "agente.",
+      "key": true
+     }
+    ]
+   }
+  ],
+  "subY": 1430,
+  "titulo": {
+   "antes": "Así vivimos nuestra clase de",
+   "clave": "Grok Bot",
+   "start": 0.15,
+   "end": 7.7
+  },
+  "foco": [
+   654,
+   795
+  ]
+ },
+ "chat": {
+  "src": "reels/recap-grokbot/chat.mp4",
+  "start": 7.7,
+  "end": 16.1,
+  "ancho": 940
+ },
+ "pops": [
+  {
+   "nombre": "GERARDO RUBIO",
+   "hora": "7:55 p.m.",
+   "avatar": "reels/recap-grokbot/av_gerardo.png",
+   "texto": "Gracias Manuel, excelente clase!! está increíble el alcance que tiene esta herramienta, me va a ser super útil para la prospección quirúrgica y expansión para los servicios de Logística.",
+   "resalta": "excelente clase!!",
+   "start": 8.4,
+   "resaltaEn": 12.9,
+   "top": 215,
+   "left": 50,
+   "desdeY": 1000,
+   "lado": -1
+  },
+  {
+   "nombre": "Gestor TI Digital",
+   "hora": "7:55 p.m.",
+   "avatar": "reels/recap-grokbot/av_gestor.png",
+   "texto": "Gracias Manuel. Hay mucho que aprender. Nos seguiremos viendo. Feliz noche!!!!",
+   "resalta": "Hay mucho que aprender.",
+   "start": 9.9,
+   "resaltaEn": 13.15,
+   "top": 619,
+   "left": 90,
+   "desdeY": 1000,
+   "lado": 1
+  },
+  {
+   "nombre": "Sylvia Avila",
+   "hora": "7:56 p.m.",
+   "avatar": "reels/recap-grokbot/av_sylvia.png",
+   "texto": "Muy buena clase de Grok Bot ! 👏 👏 Gracias Manuel !!",
+   "resalta": "Muy buena clase de Grok Bot !",
+   "start": 11.15,
+   "resaltaEn": 13.4,
+   "top": 929,
+   "left": 50,
+   "desdeY": 900,
+   "lado": -1
+  },
+  {
+   "nombre": "Lucio Oliva",
+   "hora": "7:57 p.m.",
+   "inicial": {
+    "letra": "L",
+    "color": "#61A40A"
+   },
+   "texto": "Muchas gracias, Manuel, por tu tiempo y por compartir tus conocimientos. Aprendí mucho y me llevo buenas ideas para aplicar lo aprendido.",
+   "resalta": "Aprendí mucho",
+   "start": 12.15,
+   "resaltaEn": 13.65,
+   "top": 1195,
+   "left": 90,
+   "desdeY": 1300,
+   "lado": 1
+  }
+ ],
+ "cierre": {
+  "start": 16.0,
+  "linea1": "Esto apenas comienza.",
+  "linea2": "Nos vemos en la próxima clase de",
+  "pildora": "Brújula IA",
+  "firma": "@manuelnocode"
+ },
+ "musica": {
+  "src": "reels/recap-grokbot/musica.wav",
+  "introDb": -11,
+  "chatDb": 0,
+  "cierreDb": -2
+ },
+ "sfx": [
+  {
+   "t": 0.15,
+   "s": "recap/tick1",
+   "v": 0.3
+  },
+  {
+   "t": 7.45,
+   "s": "recap/whoosh",
+   "v": 0.5
+  },
+  {
+   "t": 8.42,
+   "s": "recap/pop1",
+   "v": 0.6
+  },
+  {
+   "t": 9.92,
+   "s": "recap/pop2",
+   "v": 0.6
+  },
+  {
+   "t": 11.17,
+   "s": "recap/pop3",
+   "v": 0.6
+  },
+  {
+   "t": 12.17,
+   "s": "recap/pop4",
+   "v": 0.6
+  },
+  {
+   "t": 12.9,
+   "s": "recap/tick1",
+   "v": 0.45
+  },
+  {
+   "t": 13.15,
+   "s": "recap/tick2",
+   "v": 0.45
+  },
+  {
+   "t": 13.4,
+   "s": "recap/tick3",
+   "v": 0.45
+  },
+  {
+   "t": 13.65,
+   "s": "recap/tick4",
+   "v": 0.45
+  },
+  {
+   "t": 15.7,
+   "s": "recap/whoosh",
+   "v": 0.5
+  },
+  {
+   "t": 16.5,
+   "s": "recap/bop",
+   "v": 0.6
+  },
+  {
+   "t": 17.3,
+   "s": "recap/pop5",
+   "v": 0.5
+  },
+  {
+   "t": 17.7,
+   "s": "recap/tick2",
+   "v": 0.35
+  }
+ ]
+}

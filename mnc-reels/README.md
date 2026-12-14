@@ -12,6 +12,8 @@ según [`INSTRUCCIONES.md`](INSTRUCCIONES.md), que es la fuente de verdad del pr
 | `src/Portada.tsx` | Portada (still): cuadro de Manuel con la cara grande y la frase EXACTA de `portada.frase`. |
 | `src/theme.ts` | MNC Carousel Design System: colores planos, Readex Pro + Poppins (locales, OFL), zonas seguras, resortes. |
 | `src/components/` | `Manuel` (encuadre 100/112 % en cada corte), `BRolls` (tarjeta, cita plan B, pendiente, imagen, video, logo, contador, lista, silueta), `Golpes` ("Aquí está la jugada", número grande, frase de cierre con palabras que se iluminan), `Subtitulos` + `Paso`. |
+| `src/Recap.tsx` + `components/ChatPopup.tsx` | Formato "recap de clase": intro de Manuel → chat real de fondo con testimonios en pop-up (mensajes reales, recreados en alta resolución) → cierre. Datos en `reels/<slug>/recap.json`. Render: `npx remotion render src/index.ts Recap out/<slug>.mp4 --codec h264 --crf 17 --props='{"recap":'"$(cat reels/<slug>/recap.json)"'}'` |
+| `scripts/gen_recap_audio.py` | Música instrumental original (sin derechos de terceros) con el "drop" en el cambio de escena + SFX pop/tick/whoosh/bop en `public/sfx/recap/`. |
 | `scripts/transcribir.py` | Transcripción con tiempos por palabra (faster-whisper) + `correcciones.json` (Cloud → Claude, el table → Airtable…). Sirve también para identificar la toma correcta (`--primeros 12`) y re-transcribir fragmentos dudosos. |
 | `scripts/preparar.py` | Recorta silencios (−38 dB, ≥ 0.3 s, deja 0.10 s / 0.08 s, nunca corta palabras), normaliza a −14 LUFS, re-mapea palabras y genera los bloques de subtítulos. |
 | `scripts/bloques.py` | Bloques de ≤ 5 palabras / 24 caracteres, sin terminar en artículo o preposición, 1 palabra clave en naranja. |
