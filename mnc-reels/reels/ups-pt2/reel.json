@@ -1,0 +1,3421 @@
+{
+  "broll": [
+    {
+      "tipo": "anim",
+      "id": "ups-b1",
+      "start": 0.0,
+      "end": 2.95,
+      "marcas": {
+        "senal": 1.38
+      },
+      "datos": {
+        "foto": "reels/ups-pt2/camion1.jpg"
+      },
+      "fuente": "Foto: Wikimedia Commons (CC BY)"
+    },
+    {
+      "tipo": "anim",
+      "id": "contador",
+      "start": 2.95,
+      "end": 5.95,
+      "marcas": {
+        "cuenta": 0.35,
+        "etiqueta": 1.27
+      },
+      "datos": {
+        "valor": 10000000,
+        "etiqueta": "galones al año"
+      },
+      "fuente": "Fuente: UPS vía Quartz / Time, 2017"
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b3",
+      "start": 6.0,
+      "end": 9.4,
+      "marcas": {
+        "reloj": 1.867,
+        "gas": 2.567
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b3b",
+      "start": 9.4,
+      "end": 13.45,
+      "marcas": {
+        "motor": 1.227,
+        "choque": 3.147
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b4",
+      "start": 13.45,
+      "end": 17.25,
+      "marcas": {
+        "n2": 0.535,
+        "n3": 1.475,
+        "n4": 1.715,
+        "miles": 1.715,
+        "dias": 2.435
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b5",
+      "start": 17.3,
+      "end": 19.85,
+      "marcas": {
+        "software": 1.803
+      },
+      "datos": {
+        "foto": "reels/ups-pt2/camion1.jpg",
+        "foco": "70% 50%"
+      },
+      "fuente": "Foto: Wikimedia Commons (CC BY)"
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b6",
+      "start": 19.85,
+      "end": 24.3,
+      "marcas": {
+        "evita": 1.813
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b6b",
+      "start": 24.3,
+      "end": 27.15,
+      "marcas": {
+        "largo": 1.551
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b7a",
+      "start": 27.15,
+      "end": 28.65,
+      "marcas": {},
+      "fuente": "Fuente: Time, 21 abr 2017 · time.com"
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b7",
+      "start": 28.65,
+      "end": 33.42,
+      "marcas": {
+        "galones": -0.01,
+        "paquetes": 2.27
+      },
+      "fuente": "Fuente: UPS vía Quartz / Time, 2017"
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b8",
+      "start": 33.45,
+      "end": 35.6,
+      "marcas": {
+        "nada": 0.86
+      },
+      "datos": {
+        "foto": "reels/ups-pt2/camion1.jpg",
+        "foco": "35% 50%"
+      },
+      "fuente": "Foto: Wikimedia Commons (CC BY)"
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b9",
+      "start": 35.6,
+      "end": 39.3,
+      "marcas": {
+        "letrero": 0.99,
+        "junta": 1.69,
+        "sistema": 2.07
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b9b",
+      "start": 39.3,
+      "end": 42.5,
+      "marcas": {
+        "dias": 0.47,
+        "choferes": 1.61
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b10a",
+      "start": 42.5,
+      "end": 44.8,
+      "marcas": {
+        "dinero": 1.827
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b10",
+      "start": 44.8,
+      "end": 50.35,
+      "marcas": {
+        "r1": 0.067,
+        "r2": 1.627,
+        "r3": 3.047
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b10c",
+      "start": 50.35,
+      "end": 53.8,
+      "marcas": {
+        "olvidar": 2.797
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b11a",
+      "start": 53.8,
+      "end": 59.5,
+      "marcas": {
+        "hojas": 0.927,
+        "excel": 2.947,
+        "memoria": 4.467
+      },
+      "datos": {}
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b11b",
+      "start": 59.5,
+      "end": 63.45,
+      "marcas": {
+        "sistema": 0.267,
+        "ia": 1.867
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "ups-b11c",
+      "start": 63.45,
+      "end": 67.6,
+      "marcas": {
+        "modernizar": 1.877,
+        "automatizar": 2.737,
+        "negocio": 3.357
+      }
+    },
+    {
+      "tipo": "anim",
+      "id": "cierre-panel",
+      "start": 67.6,
+      "end": 71.7,
+      "marcas": {},
+      "ocultaSubs": true,
+      "datos": {
+        "lineas": [
+          [
+            {
+              "w": "Si",
+              "t": 0.147
+            },
+            {
+              "w": "quieres",
+              "t": 0.247
+            },
+            {
+              "w": "aprender",
+              "t": 0.447
+            },
+            {
+              "w": "cómo",
+              "t": 0.727
+            }
+          ],
+          [
+            {
+              "w": "utilizar",
+              "t": 1.087
+            },
+            {
+              "w": "inteligencia",
+              "t": 1.487,
+              "ia": true
+            },
+            {
+              "w": "artificial,",
+              "t": 2.087,
+              "ia": true
+            }
+          ],
+          [
+            {
+              "w": "esta",
+              "t": 2.287
+            },
+            {
+              "w": "cuenta",
+              "t": 2.827
+            },
+            {
+              "w": "es",
+              "t": 3.027
+            },
+            {
+              "w": "para",
+              "t": 3.467
+            },
+            {
+              "w": "ti.",
+              "t": 3.667
+            }
+          ]
+        ]
+      }
+    }
+  ],
+  "golpes": [],
+  "pasos": [],
+  "sfx": [
+    {
+      "t": 1.38,
+      "s": "pop"
+    },
+    {
+      "t": 4.7,
+      "s": "tick"
+    },
+    {
+      "t": 5.92,
+      "s": "whoosh"
+    },
+    {
+      "t": 12.547,
+      "s": "pop"
+    },
+    {
+      "t": 15.165,
+      "s": "pop"
+    },
+    {
+      "t": 19.103,
+      "s": "pop"
+    },
+    {
+      "t": 21.663,
+      "s": "pop"
+    },
+    {
+      "t": 29.94,
+      "s": "tick"
+    },
+    {
+      "t": 32.12,
+      "s": "tick"
+    },
+    {
+      "t": 33.37,
+      "s": "whoosh"
+    },
+    {
+      "t": 34.31,
+      "s": "pop"
+    },
+    {
+      "t": 36.59,
+      "s": "pop"
+    },
+    {
+      "t": 37.67,
+      "s": "pop"
+    },
+    {
+      "t": 44.867,
+      "s": "pop"
+    },
+    {
+      "t": 46.427,
+      "s": "pop"
+    },
+    {
+      "t": 47.847,
+      "s": "pop"
+    },
+    {
+      "t": 53.447,
+      "s": "tick"
+    },
+    {
+      "t": 56.747,
+      "s": "pop"
+    },
+    {
+      "t": 62.227,
+      "s": "pop"
+    },
+    {
+      "t": 63.37,
+      "s": "whoosh"
+    },
+    {
+      "t": 65.327,
+      "s": "pop"
+    },
+    {
+      "t": 66.187,
+      "s": "pop"
+    }
+  ],
+  "slug": "ups-pt2",
+  "duracion": 71.7,
+  "manuel": "reels/ups-pt2/manuel.mp4",
+  "cortes": [
+    5.987,
+    13.425,
+    17.339,
+    24.311,
+    27.15,
+    42.507
+  ],
+  "palabras": [
+    {
+      "w": "Los",
+      "start": 0.0,
+      "end": 0.36,
+      "prob": 0.977
+    },
+    {
+      "w": "camiones",
+      "start": 0.36,
+      "end": 0.72,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 0.72,
+      "end": 0.84,
+      "prob": 0.999
+    },
+    {
+      "w": "UPS",
+      "start": 0.84,
+      "end": 1.12,
+      "prob": 0.99
+    },
+    {
+      "w": "casi",
+      "start": 1.12,
+      "end": 1.38,
+      "prob": 0.995
+    },
+    {
+      "w": "nunca",
+      "start": 1.38,
+      "end": 1.66,
+      "prob": 1.0
+    },
+    {
+      "w": "dan",
+      "start": 1.66,
+      "end": 1.94,
+      "prob": 0.999
+    },
+    {
+      "w": "vuelta",
+      "start": 1.94,
+      "end": 2.12,
+      "prob": 0.998
+    },
+    {
+      "w": "a",
+      "start": 2.12,
+      "end": 2.24,
+      "prob": 0.999
+    },
+    {
+      "w": "la",
+      "start": 2.24,
+      "end": 2.26,
+      "prob": 1.0
+    },
+    {
+      "w": "izquierda",
+      "start": 2.26,
+      "end": 2.62,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 2.62,
+      "end": 2.76,
+      "prob": 0.908
+    },
+    {
+      "w": "eso",
+      "start": 2.76,
+      "end": 2.96,
+      "prob": 1.0
+    },
+    {
+      "w": "les",
+      "start": 2.96,
+      "end": 3.12,
+      "prob": 1.0
+    },
+    {
+      "w": "ahorra",
+      "start": 3.12,
+      "end": 3.4,
+      "prob": 1.0
+    },
+    {
+      "w": "10",
+      "start": 3.4,
+      "end": 3.76,
+      "prob": 0.998
+    },
+    {
+      "w": "millones",
+      "start": 3.76,
+      "end": 3.98,
+      "prob": 0.999
+    },
+    {
+      "w": "de",
+      "start": 3.98,
+      "end": 4.22,
+      "prob": 1.0
+    },
+    {
+      "w": "galones",
+      "start": 4.22,
+      "end": 4.56,
+      "prob": 0.998
+    },
+    {
+      "w": "de",
+      "start": 4.56,
+      "end": 4.7,
+      "prob": 1.0
+    },
+    {
+      "w": "gasolina",
+      "start": 4.7,
+      "end": 5.02,
+      "prob": 1.0
+    },
+    {
+      "w": "al",
+      "start": 5.02,
+      "end": 5.38,
+      "prob": 1.0
+    },
+    {
+      "w": "año.",
+      "start": 5.38,
+      "end": 5.62,
+      "prob": 1.0
+    },
+    {
+      "w": "Piensa",
+      "start": 6.067,
+      "end": 6.547,
+      "prob": 0.95
+    },
+    {
+      "w": "en",
+      "start": 6.547,
+      "end": 6.667,
+      "prob": 1.0
+    },
+    {
+      "w": "dar",
+      "start": 6.667,
+      "end": 6.847,
+      "prob": 1.0
+    },
+    {
+      "w": "vuelta",
+      "start": 6.847,
+      "end": 7.207,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 7.207,
+      "end": 7.487,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 7.487,
+      "end": 7.607,
+      "prob": 1.0
+    },
+    {
+      "w": "izquierda,",
+      "start": 7.607,
+      "end": 7.927,
+      "prob": 1.0
+    },
+    {
+      "w": "te",
+      "start": 7.967,
+      "end": 8.067,
+      "prob": 1.0
+    },
+    {
+      "w": "quedas",
+      "start": 8.067,
+      "end": 8.327,
+      "prob": 1.0
+    },
+    {
+      "w": "parado",
+      "start": 8.327,
+      "end": 8.567,
+      "prob": 1.0
+    },
+    {
+      "w": "esperando",
+      "start": 8.567,
+      "end": 8.767,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 8.767,
+      "end": 8.967,
+      "prob": 0.588
+    },
+    {
+      "w": "que",
+      "start": 8.967,
+      "end": 9.087,
+      "prob": 1.0
+    },
+    {
+      "w": "pasen",
+      "start": 9.087,
+      "end": 9.347,
+      "prob": 1.0
+    },
+    {
+      "w": "los",
+      "start": 9.347,
+      "end": 9.447,
+      "prob": 1.0
+    },
+    {
+      "w": "coches",
+      "start": 9.447,
+      "end": 9.707,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 9.707,
+      "end": 9.807,
+      "prob": 1.0
+    },
+    {
+      "w": "enfrente",
+      "start": 9.807,
+      "end": 10.207,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 10.207,
+      "end": 10.447,
+      "prob": 0.929
+    },
+    {
+      "w": "el",
+      "start": 10.447,
+      "end": 10.627,
+      "prob": 1.0
+    },
+    {
+      "w": "motor",
+      "start": 10.627,
+      "end": 10.847,
+      "prob": 1.0
+    },
+    {
+      "w": "prendido",
+      "start": 10.847,
+      "end": 11.347,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 11.347,
+      "end": 11.867,
+      "prob": 0.974
+    },
+    {
+      "w": "es",
+      "start": 11.867,
+      "end": 12.067,
+      "prob": 1.0
+    },
+    {
+      "w": "donde",
+      "start": 12.067,
+      "end": 12.287,
+      "prob": 1.0
+    },
+    {
+      "w": "más",
+      "start": 12.287,
+      "end": 12.547,
+      "prob": 1.0
+    },
+    {
+      "w": "choques",
+      "start": 12.547,
+      "end": 12.947,
+      "prob": 1.0
+    },
+    {
+      "w": "hay.",
+      "start": 12.947,
+      "end": 13.147,
+      "prob": 1.0
+    },
+    {
+      "w": "Ahora",
+      "start": 13.505,
+      "end": 13.985,
+      "prob": 1.0
+    },
+    {
+      "w": "multiplica",
+      "start": 13.985,
+      "end": 14.745,
+      "prob": 0.947
+    },
+    {
+      "w": "eso",
+      "start": 14.745,
+      "end": 14.925,
+      "prob": 1.0
+    },
+    {
+      "w": "por",
+      "start": 14.925,
+      "end": 15.165,
+      "prob": 1.0
+    },
+    {
+      "w": "miles",
+      "start": 15.165,
+      "end": 15.365,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 15.365,
+      "end": 15.545,
+      "prob": 1.0
+    },
+    {
+      "w": "camiones",
+      "start": 15.545,
+      "end": 15.885,
+      "prob": 1.0
+    },
+    {
+      "w": "todos",
+      "start": 15.885,
+      "end": 16.425,
+      "prob": 1.0
+    },
+    {
+      "w": "los",
+      "start": 16.425,
+      "end": 16.685,
+      "prob": 1.0
+    },
+    {
+      "w": "días.",
+      "start": 16.685,
+      "end": 16.985,
+      "prob": 1.0
+    },
+    {
+      "w": "Entonces",
+      "start": 17.343,
+      "end": 17.823,
+      "prob": 1.0
+    },
+    {
+      "w": "UPS",
+      "start": 17.823,
+      "end": 18.303,
+      "prob": 0.973
+    },
+    {
+      "w": "lo",
+      "start": 18.303,
+      "end": 18.643,
+      "prob": 1.0
+    },
+    {
+      "w": "metió",
+      "start": 18.643,
+      "end": 18.943,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 18.943,
+      "end": 19.043,
+      "prob": 1.0
+    },
+    {
+      "w": "su",
+      "start": 19.043,
+      "end": 19.103,
+      "prob": 1.0
+    },
+    {
+      "w": "software",
+      "start": 19.103,
+      "end": 19.363,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 19.363,
+      "end": 19.523,
+      "prob": 1.0
+    },
+    {
+      "w": "rutas,",
+      "start": 19.523,
+      "end": 19.903,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 19.903,
+      "end": 20.043,
+      "prob": 1.0
+    },
+    {
+      "w": "sistema",
+      "start": 20.043,
+      "end": 20.343,
+      "prob": 0.999
+    },
+    {
+      "w": "arma",
+      "start": 20.343,
+      "end": 20.663,
+      "prob": 0.178
+    },
+    {
+      "w": "la",
+      "start": 20.663,
+      "end": 20.843,
+      "prob": 0.946
+    },
+    {
+      "w": "ruta",
+      "start": 20.843,
+      "end": 21.123,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 21.123,
+      "end": 21.223,
+      "prob": 1.0
+    },
+    {
+      "w": "cada",
+      "start": 21.223,
+      "end": 21.343,
+      "prob": 1.0
+    },
+    {
+      "w": "chofer",
+      "start": 21.343,
+      "end": 21.663,
+      "prob": 0.998
+    },
+    {
+      "w": "evitando",
+      "start": 21.663,
+      "end": 22.183,
+      "prob": 0.965
+    },
+    {
+      "w": "las",
+      "start": 22.183,
+      "end": 22.323,
+      "prob": 1.0
+    },
+    {
+      "w": "vueltas",
+      "start": 22.323,
+      "end": 22.663,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 22.663,
+      "end": 22.743,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 22.743,
+      "end": 22.763,
+      "prob": 1.0
+    },
+    {
+      "w": "izquierda",
+      "start": 22.763,
+      "end": 23.083,
+      "prob": 1.0
+    },
+    {
+      "w": "siempre",
+      "start": 23.083,
+      "end": 23.443,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 23.443,
+      "end": 23.703,
+      "prob": 1.0
+    },
+    {
+      "w": "se",
+      "start": 23.703,
+      "end": 23.803,
+      "prob": 1.0
+    },
+    {
+      "w": "pueda.",
+      "start": 23.803,
+      "end": 24.043,
+      "prob": 1.0
+    },
+    {
+      "w": "Inclusive",
+      "start": 24.391,
+      "end": 24.871,
+      "prob": 1.0
+    },
+    {
+      "w": "aunque",
+      "start": 24.871,
+      "end": 25.051,
+      "prob": 0.996
+    },
+    {
+      "w": "a",
+      "start": 25.051,
+      "end": 25.231,
+      "prob": 1.0
+    },
+    {
+      "w": "veces",
+      "start": 25.231,
+      "end": 25.371,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 25.371,
+      "end": 25.491,
+      "prob": 1.0
+    },
+    {
+      "w": "camino",
+      "start": 25.491,
+      "end": 25.671,
+      "prob": 0.999
+    },
+    {
+      "w": "sea",
+      "start": 25.671,
+      "end": 25.851,
+      "prob": 1.0
+    },
+    {
+      "w": "un",
+      "start": 25.851,
+      "end": 25.951,
+      "prob": 1.0
+    },
+    {
+      "w": "poco",
+      "start": 25.951,
+      "end": 26.171,
+      "prob": 1.0
+    },
+    {
+      "w": "más",
+      "start": 26.171,
+      "end": 26.471,
+      "prob": 1.0
+    },
+    {
+      "w": "largo.",
+      "start": 26.471,
+      "end": 26.871,
+      "prob": 1.0
+    },
+    {
+      "w": "Según",
+      "start": 27.23,
+      "end": 27.67,
+      "prob": 0.76
+    },
+    {
+      "w": "UPS",
+      "start": 27.67,
+      "end": 27.95,
+      "prob": 0.963
+    },
+    {
+      "w": "así",
+      "start": 27.95,
+      "end": 28.31,
+      "prob": 0.355
+    },
+    {
+      "w": "gasta",
+      "start": 28.31,
+      "end": 28.69,
+      "prob": 0.996
+    },
+    {
+      "w": "10",
+      "start": 28.69,
+      "end": 28.97,
+      "prob": 0.989
+    },
+    {
+      "w": "millones",
+      "start": 28.97,
+      "end": 29.23,
+      "prob": 0.993
+    },
+    {
+      "w": "de",
+      "start": 29.23,
+      "end": 29.49,
+      "prob": 0.995
+    },
+    {
+      "w": "galones",
+      "start": 29.49,
+      "end": 29.81,
+      "prob": 0.997
+    },
+    {
+      "w": "menos",
+      "start": 29.81,
+      "end": 30.15,
+      "prob": 0.995
+    },
+    {
+      "w": "y",
+      "start": 30.15,
+      "end": 30.41,
+      "prob": 0.822
+    },
+    {
+      "w": "entrega",
+      "start": 30.41,
+      "end": 30.97,
+      "prob": 0.999
+    },
+    {
+      "w": "350",
+      "start": 30.97,
+      "end": 31.59,
+      "prob": 0.994
+    },
+    {
+      "w": "mil",
+      "start": 31.59,
+      "end": 32.27,
+      "prob": 0.901
+    },
+    {
+      "w": "paquetes",
+      "start": 32.27,
+      "end": 32.69,
+      "prob": 0.999
+    },
+    {
+      "w": "más",
+      "start": 32.69,
+      "end": 32.87,
+      "prob": 0.985
+    },
+    {
+      "w": "al",
+      "start": 32.87,
+      "end": 33.13,
+      "prob": 0.999
+    },
+    {
+      "w": "año.",
+      "start": 33.13,
+      "end": 33.35,
+      "prob": 1.0
+    },
+    {
+      "w": "Y",
+      "start": 33.49,
+      "end": 33.91,
+      "prob": 0.993
+    },
+    {
+      "w": "el",
+      "start": 33.91,
+      "end": 34.03,
+      "prob": 0.998
+    },
+    {
+      "w": "chofer",
+      "start": 34.03,
+      "end": 34.31,
+      "prob": 0.996
+    },
+    {
+      "w": "no",
+      "start": 34.31,
+      "end": 34.45,
+      "prob": 0.999
+    },
+    {
+      "w": "se",
+      "start": 34.45,
+      "end": 34.55,
+      "prob": 0.998
+    },
+    {
+      "w": "tiene",
+      "start": 34.55,
+      "end": 34.73,
+      "prob": 0.999
+    },
+    {
+      "w": "que",
+      "start": 34.73,
+      "end": 34.87,
+      "prob": 1.0
+    },
+    {
+      "w": "acordar",
+      "start": 34.87,
+      "end": 35.27,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 35.27,
+      "end": 35.39,
+      "prob": 0.999
+    },
+    {
+      "w": "nada,",
+      "start": 35.39,
+      "end": 35.57,
+      "prob": 1.0
+    },
+    {
+      "w": "la",
+      "start": 35.63,
+      "end": 35.75,
+      "prob": 0.998
+    },
+    {
+      "w": "regla",
+      "start": 35.75,
+      "end": 36.03,
+      "prob": 0.999
+    },
+    {
+      "w": "no",
+      "start": 36.03,
+      "end": 36.17,
+      "prob": 0.999
+    },
+    {
+      "w": "vive",
+      "start": 36.17,
+      "end": 36.39,
+      "prob": 0.999
+    },
+    {
+      "w": "en",
+      "start": 36.39,
+      "end": 36.49,
+      "prob": 0.999
+    },
+    {
+      "w": "un",
+      "start": 36.49,
+      "end": 36.59,
+      "prob": 1.0
+    },
+    {
+      "w": "letrero",
+      "start": 36.59,
+      "end": 36.93,
+      "prob": 0.998
+    },
+    {
+      "w": "ni",
+      "start": 36.93,
+      "end": 37.05,
+      "prob": 0.996
+    },
+    {
+      "w": "en",
+      "start": 37.05,
+      "end": 37.15,
+      "prob": 0.999
+    },
+    {
+      "w": "una",
+      "start": 37.15,
+      "end": 37.29,
+      "prob": 0.999
+    },
+    {
+      "w": "junta,",
+      "start": 37.29,
+      "end": 37.61,
+      "prob": 1.0
+    },
+    {
+      "w": "vive",
+      "start": 37.67,
+      "end": 37.87,
+      "prob": 0.999
+    },
+    {
+      "w": "en",
+      "start": 37.87,
+      "end": 38.27,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 38.27,
+      "end": 38.43,
+      "prob": 1.0
+    },
+    {
+      "w": "sistema.",
+      "start": 38.43,
+      "end": 38.73,
+      "prob": 1.0
+    },
+    {
+      "w": "Por",
+      "start": 38.93,
+      "end": 39.27,
+      "prob": 0.999
+    },
+    {
+      "w": "eso",
+      "start": 39.27,
+      "end": 39.47,
+      "prob": 1.0
+    },
+    {
+      "w": "funciona",
+      "start": 39.47,
+      "end": 39.77,
+      "prob": 0.997
+    },
+    {
+      "w": "todos",
+      "start": 39.77,
+      "end": 40.17,
+      "prob": 0.999
+    },
+    {
+      "w": "los",
+      "start": 40.17,
+      "end": 40.39,
+      "prob": 1.0
+    },
+    {
+      "w": "días",
+      "start": 40.39,
+      "end": 40.59,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 40.59,
+      "end": 40.91,
+      "prob": 0.984
+    },
+    {
+      "w": "todos",
+      "start": 40.91,
+      "end": 41.29,
+      "prob": 1.0
+    },
+    {
+      "w": "los",
+      "start": 41.29,
+      "end": 41.69,
+      "prob": 1.0
+    },
+    {
+      "w": "choferes.",
+      "start": 41.69,
+      "end": 42.31,
+      "prob": 0.999
+    },
+    {
+      "w": "Y",
+      "start": 42.587,
+      "end": 43.027,
+      "prob": 0.999
+    },
+    {
+      "w": "en",
+      "start": 43.027,
+      "end": 43.107,
+      "prob": 1.0
+    },
+    {
+      "w": "tu",
+      "start": 43.107,
+      "end": 43.207,
+      "prob": 1.0
+    },
+    {
+      "w": "negocio",
+      "start": 43.207,
+      "end": 43.547,
+      "prob": 1.0
+    },
+    {
+      "w": "también",
+      "start": 43.547,
+      "end": 43.807,
+      "prob": 0.999
+    },
+    {
+      "w": "hay",
+      "start": 43.807,
+      "end": 43.967,
+      "prob": 0.999
+    },
+    {
+      "w": "reglas",
+      "start": 43.967,
+      "end": 44.207,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 44.207,
+      "end": 44.327,
+      "prob": 1.0
+    },
+    {
+      "w": "valen",
+      "start": 44.327,
+      "end": 44.527,
+      "prob": 1.0
+    },
+    {
+      "w": "dinero.",
+      "start": 44.527,
+      "end": 44.727,
+      "prob": 1.0
+    },
+    {
+      "w": "No",
+      "start": 44.867,
+      "end": 45.047,
+      "prob": 0.999
+    },
+    {
+      "w": "venderle",
+      "start": 45.047,
+      "end": 45.427,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 45.427,
+      "end": 45.447,
+      "prob": 0.921
+    },
+    {
+      "w": "crédito",
+      "start": 45.447,
+      "end": 45.747,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 45.747,
+      "end": 45.807,
+      "prob": 1.0
+    },
+    {
+      "w": "quien",
+      "start": 45.807,
+      "end": 45.887,
+      "prob": 1.0
+    },
+    {
+      "w": "ya",
+      "start": 45.887,
+      "end": 46.027,
+      "prob": 1.0
+    },
+    {
+      "w": "debe,",
+      "start": 46.027,
+      "end": 46.227,
+      "prob": 1.0
+    },
+    {
+      "w": "no",
+      "start": 46.427,
+      "end": 46.607,
+      "prob": 1.0
+    },
+    {
+      "w": "mandar",
+      "start": 46.607,
+      "end": 46.827,
+      "prob": 0.999
+    },
+    {
+      "w": "un",
+      "start": 46.827,
+      "end": 46.967,
+      "prob": 1.0
+    },
+    {
+      "w": "pedido",
+      "start": 46.967,
+      "end": 47.167,
+      "prob": 1.0
+    },
+    {
+      "w": "sin",
+      "start": 47.167,
+      "end": 47.287,
+      "prob": 1.0
+    },
+    {
+      "w": "revisar,",
+      "start": 47.287,
+      "end": 47.767,
+      "prob": 1.0
+    },
+    {
+      "w": "no",
+      "start": 47.847,
+      "end": 48.147,
+      "prob": 1.0
+    },
+    {
+      "w": "darle",
+      "start": 48.147,
+      "end": 48.347,
+      "prob": 1.0
+    },
+    {
+      "w": "descuento",
+      "start": 48.347,
+      "end": 48.747,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 48.747,
+      "end": 48.987,
+      "prob": 1.0
+    },
+    {
+      "w": "quien",
+      "start": 48.987,
+      "end": 49.247,
+      "prob": 1.0
+    },
+    {
+      "w": "no",
+      "start": 49.247,
+      "end": 49.387,
+      "prob": 1.0
+    },
+    {
+      "w": "lo",
+      "start": 49.387,
+      "end": 49.547,
+      "prob": 1.0
+    },
+    {
+      "w": "necesita.",
+      "start": 49.547,
+      "end": 49.867,
+      "prob": 0.999
+    },
+    {
+      "w": "Si",
+      "start": 50.447,
+      "end": 50.887,
+      "prob": 1.0
+    },
+    {
+      "w": "dependen",
+      "start": 50.887,
+      "end": 51.307,
+      "prob": 0.998
+    },
+    {
+      "w": "de",
+      "start": 51.307,
+      "end": 51.407,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 51.407,
+      "end": 51.487,
+      "prob": 1.0
+    },
+    {
+      "w": "alguien",
+      "start": 51.487,
+      "end": 51.727,
+      "prob": 1.0
+    },
+    {
+      "w": "se",
+      "start": 51.727,
+      "end": 51.907,
+      "prob": 1.0
+    },
+    {
+      "w": "acuerde,",
+      "start": 51.907,
+      "end": 52.327,
+      "prob": 1.0
+    },
+    {
+      "w": "un",
+      "start": 52.347,
+      "end": 52.587,
+      "prob": 1.0
+    },
+    {
+      "w": "día",
+      "start": 52.587,
+      "end": 52.847,
+      "prob": 1.0
+    },
+    {
+      "w": "se",
+      "start": 52.847,
+      "end": 53.227,
+      "prob": 1.0
+    },
+    {
+      "w": "va",
+      "start": 53.227,
+      "end": 53.367,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 53.367,
+      "end": 53.447,
+      "prob": 1.0
+    },
+    {
+      "w": "olvidar.",
+      "start": 53.447,
+      "end": 53.827,
+      "prob": 1.0
+    },
+    {
+      "w": "Y",
+      "start": 53.827,
+      "end": 54.387,
+      "prob": 0.27
+    },
+    {
+      "w": "toda",
+      "start": 54.387,
+      "end": 54.547,
+      "prob": 0.942
+    },
+    {
+      "w": "esa",
+      "start": 54.547,
+      "end": 54.727,
+      "prob": 0.999
+    },
+    {
+      "w": "información",
+      "start": 54.727,
+      "end": 55.047,
+      "prob": 0.999
+    },
+    {
+      "w": "que",
+      "start": 55.047,
+      "end": 55.347,
+      "prob": 0.978
+    },
+    {
+      "w": "probablemente",
+      "start": 55.347,
+      "end": 55.847,
+      "prob": 1.0
+    },
+    {
+      "w": "manejes",
+      "start": 55.847,
+      "end": 56.247,
+      "prob": 0.993
+    },
+    {
+      "w": "regada",
+      "start": 56.247,
+      "end": 56.607,
+      "prob": 0.992
+    },
+    {
+      "w": "en",
+      "start": 56.607,
+      "end": 56.747,
+      "prob": 0.999
+    },
+    {
+      "w": "Excel",
+      "start": 56.747,
+      "end": 57.047,
+      "prob": 0.994
+    },
+    {
+      "w": "y",
+      "start": 57.047,
+      "end": 57.647,
+      "prob": 0.54
+    },
+    {
+      "w": "que",
+      "start": 57.647,
+      "end": 57.887,
+      "prob": 1.0
+    },
+    {
+      "w": "vive",
+      "start": 57.887,
+      "end": 58.107,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 58.107,
+      "end": 58.247,
+      "prob": 0.992
+    },
+    {
+      "w": "la",
+      "start": 58.247,
+      "end": 58.267,
+      "prob": 1.0
+    },
+    {
+      "w": "memoria",
+      "start": 58.267,
+      "end": 58.707,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 58.707,
+      "end": 59.007,
+      "prob": 1.0
+    },
+    {
+      "w": "las",
+      "start": 59.007,
+      "end": 59.187,
+      "prob": 1.0
+    },
+    {
+      "w": "personas",
+      "start": 59.187,
+      "end": 59.567,
+      "prob": 1.0
+    },
+    {
+      "w": "se",
+      "start": 59.567,
+      "end": 59.947,
+      "prob": 0.681
+    },
+    {
+      "w": "puede",
+      "start": 59.947,
+      "end": 60.167,
+      "prob": 1.0
+    },
+    {
+      "w": "convertir",
+      "start": 60.167,
+      "end": 60.707,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 60.707,
+      "end": 60.847,
+      "prob": 1.0
+    },
+    {
+      "w": "un",
+      "start": 60.847,
+      "end": 60.987,
+      "prob": 1.0
+    },
+    {
+      "w": "sistema",
+      "start": 60.987,
+      "end": 61.367,
+      "prob": 0.997
+    },
+    {
+      "w": "a",
+      "start": 61.367,
+      "end": 61.447,
+      "prob": 0.703
+    },
+    {
+      "w": "la",
+      "start": 61.447,
+      "end": 61.527,
+      "prob": 1.0
+    },
+    {
+      "w": "medida",
+      "start": 61.527,
+      "end": 61.707,
+      "prob": 0.55
+    },
+    {
+      "w": "hecho",
+      "start": 61.707,
+      "end": 62.047,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 62.047,
+      "end": 62.227,
+      "prob": 1.0
+    },
+    {
+      "w": "inteligencia",
+      "start": 62.227,
+      "end": 62.787,
+      "prob": 0.977
+    },
+    {
+      "w": "artificial.",
+      "start": 62.787,
+      "end": 63.027,
+      "prob": 1.0
+    },
+    {
+      "w": "Nunca",
+      "start": 63.487,
+      "end": 63.967,
+      "prob": 0.999
+    },
+    {
+      "w": "habíamos",
+      "start": 63.967,
+      "end": 64.187,
+      "prob": 0.999
+    },
+    {
+      "w": "estado",
+      "start": 64.187,
+      "end": 64.367,
+      "prob": 0.999
+    },
+    {
+      "w": "en",
+      "start": 64.367,
+      "end": 64.527,
+      "prob": 1.0
+    },
+    {
+      "w": "una",
+      "start": 64.527,
+      "end": 64.627,
+      "prob": 1.0
+    },
+    {
+      "w": "mejor",
+      "start": 64.627,
+      "end": 64.807,
+      "prob": 1.0
+    },
+    {
+      "w": "época",
+      "start": 64.807,
+      "end": 65.027,
+      "prob": 1.0
+    },
+    {
+      "w": "para",
+      "start": 65.027,
+      "end": 65.327,
+      "prob": 1.0
+    },
+    {
+      "w": "modernizar",
+      "start": 65.327,
+      "end": 65.987,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 65.987,
+      "end": 66.187,
+      "prob": 1.0
+    },
+    {
+      "w": "automatizar",
+      "start": 66.187,
+      "end": 66.807,
+      "prob": 1.0
+    },
+    {
+      "w": "tu",
+      "start": 66.807,
+      "end": 67.027,
+      "prob": 1.0
+    },
+    {
+      "w": "negocio",
+      "start": 67.027,
+      "end": 67.507,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 67.507,
+      "end": 67.747,
+      "prob": 0.741
+    },
+    {
+      "w": "si",
+      "start": 67.747,
+      "end": 67.847,
+      "prob": 0.999
+    },
+    {
+      "w": "quieres",
+      "start": 67.847,
+      "end": 68.047,
+      "prob": 1.0
+    },
+    {
+      "w": "aprender",
+      "start": 68.047,
+      "end": 68.327,
+      "prob": 1.0
+    },
+    {
+      "w": "cómo",
+      "start": 68.327,
+      "end": 68.687,
+      "prob": 0.979
+    },
+    {
+      "w": "utilizar",
+      "start": 68.687,
+      "end": 69.087,
+      "prob": 1.0
+    },
+    {
+      "w": "inteligencia",
+      "start": 69.087,
+      "end": 69.687,
+      "prob": 0.996
+    },
+    {
+      "w": "artificial",
+      "start": 69.687,
+      "end": 69.887,
+      "prob": 1.0
+    },
+    {
+      "w": "esta",
+      "start": 69.887,
+      "end": 70.427,
+      "prob": 0.215
+    },
+    {
+      "w": "cuenta",
+      "start": 70.427,
+      "end": 70.627,
+      "prob": 1.0
+    },
+    {
+      "w": "es",
+      "start": 70.627,
+      "end": 71.067,
+      "prob": 1.0
+    },
+    {
+      "w": "para",
+      "start": 71.067,
+      "end": 71.267,
+      "prob": 1.0
+    },
+    {
+      "w": "ti.",
+      "start": 71.267,
+      "end": 71.427,
+      "prob": 1.0
+    }
+  ],
+  "subs": [
+    {
+      "start": 0.0,
+      "end": 1.38,
+      "words": [
+        {
+          "w": "Los",
+          "start": 0.0
+        },
+        {
+          "w": "camiones",
+          "start": 0.36,
+          "key": true
+        },
+        {
+          "w": "de",
+          "start": 0.72
+        },
+        {
+          "w": "UPS",
+          "start": 0.84
+        },
+        {
+          "w": "casi",
+          "start": 1.12
+        }
+      ]
+    },
+    {
+      "start": 1.38,
+      "end": 2.12,
+      "words": [
+        {
+          "w": "nunca",
+          "start": 1.38
+        },
+        {
+          "w": "dan",
+          "start": 1.66
+        },
+        {
+          "w": "vuelta",
+          "start": 1.94,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 2.12,
+      "end": 2.96,
+      "words": [
+        {
+          "w": "a",
+          "start": 2.12
+        },
+        {
+          "w": "la",
+          "start": 2.24
+        },
+        {
+          "w": "izquierda",
+          "start": 2.26,
+          "key": true
+        },
+        {
+          "w": "y",
+          "start": 2.62
+        },
+        {
+          "w": "eso",
+          "start": 2.76
+        }
+      ]
+    },
+    {
+      "start": 2.96,
+      "end": 3.98,
+      "words": [
+        {
+          "w": "les",
+          "start": 2.96
+        },
+        {
+          "w": "ahorra",
+          "start": 3.12
+        },
+        {
+          "w": "10",
+          "start": 3.4,
+          "key": true
+        },
+        {
+          "w": "millones",
+          "start": 3.76
+        }
+      ]
+    },
+    {
+      "start": 3.98,
+      "end": 5.02,
+      "words": [
+        {
+          "w": "de",
+          "start": 3.98
+        },
+        {
+          "w": "galones",
+          "start": 4.22
+        },
+        {
+          "w": "de",
+          "start": 4.56
+        },
+        {
+          "w": "gasolina",
+          "start": 4.7,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 5.02,
+      "end": 6.067,
+      "words": [
+        {
+          "w": "al",
+          "start": 5.02
+        },
+        {
+          "w": "año",
+          "start": 5.38
+        }
+      ]
+    },
+    {
+      "start": 6.067,
+      "end": 7.207,
+      "words": [
+        {
+          "w": "Piensa",
+          "start": 6.067,
+          "key": true
+        },
+        {
+          "w": "en",
+          "start": 6.547
+        },
+        {
+          "w": "dar",
+          "start": 6.667
+        },
+        {
+          "w": "vuelta",
+          "start": 6.847
+        }
+      ]
+    },
+    {
+      "start": 7.207,
+      "end": 7.967,
+      "words": [
+        {
+          "w": "a",
+          "start": 7.207
+        },
+        {
+          "w": "la",
+          "start": 7.487
+        },
+        {
+          "w": "izquierda",
+          "start": 7.607,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 7.967,
+      "end": 8.567,
+      "words": [
+        {
+          "w": "te",
+          "start": 7.967
+        },
+        {
+          "w": "quedas",
+          "start": 8.067,
+          "key": true
+        },
+        {
+          "w": "parado",
+          "start": 8.327
+        }
+      ]
+    },
+    {
+      "start": 8.567,
+      "end": 9.347,
+      "words": [
+        {
+          "w": "esperando",
+          "start": 8.567,
+          "key": true
+        },
+        {
+          "w": "a",
+          "start": 8.767
+        },
+        {
+          "w": "que",
+          "start": 8.967
+        },
+        {
+          "w": "pasen",
+          "start": 9.087
+        }
+      ]
+    },
+    {
+      "start": 9.347,
+      "end": 10.207,
+      "words": [
+        {
+          "w": "los",
+          "start": 9.347
+        },
+        {
+          "w": "coches",
+          "start": 9.447
+        },
+        {
+          "w": "de",
+          "start": 9.707
+        },
+        {
+          "w": "enfrente",
+          "start": 9.807,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 10.207,
+      "end": 11.347,
+      "words": [
+        {
+          "w": "con",
+          "start": 10.207
+        },
+        {
+          "w": "el",
+          "start": 10.447
+        },
+        {
+          "w": "motor",
+          "start": 10.627
+        },
+        {
+          "w": "prendido",
+          "start": 10.847,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 11.347,
+      "end": 12.947,
+      "words": [
+        {
+          "w": "y",
+          "start": 11.347
+        },
+        {
+          "w": "es",
+          "start": 11.867
+        },
+        {
+          "w": "donde",
+          "start": 12.067
+        },
+        {
+          "w": "más",
+          "start": 12.287
+        },
+        {
+          "w": "choques",
+          "start": 12.547,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 12.947,
+      "end": 13.505,
+      "words": [
+        {
+          "w": "hay",
+          "start": 12.947
+        }
+      ]
+    },
+    {
+      "start": 13.505,
+      "end": 14.925,
+      "words": [
+        {
+          "w": "Ahora",
+          "start": 13.505
+        },
+        {
+          "w": "multiplica",
+          "start": 13.985,
+          "key": true
+        },
+        {
+          "w": "eso",
+          "start": 14.745
+        }
+      ]
+    },
+    {
+      "start": 14.925,
+      "end": 15.885,
+      "words": [
+        {
+          "w": "por",
+          "start": 14.925
+        },
+        {
+          "w": "miles",
+          "start": 15.165
+        },
+        {
+          "w": "de",
+          "start": 15.365
+        },
+        {
+          "w": "camiones",
+          "start": 15.545,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 15.885,
+      "end": 17.343,
+      "words": [
+        {
+          "w": "todos",
+          "start": 15.885
+        },
+        {
+          "w": "los",
+          "start": 16.425
+        },
+        {
+          "w": "días",
+          "start": 16.685
+        }
+      ]
+    },
+    {
+      "start": 17.343,
+      "end": 18.943,
+      "words": [
+        {
+          "w": "Entonces",
+          "start": 17.343,
+          "key": true
+        },
+        {
+          "w": "UPS",
+          "start": 17.823
+        },
+        {
+          "w": "lo",
+          "start": 18.303
+        },
+        {
+          "w": "metió",
+          "start": 18.643
+        }
+      ]
+    },
+    {
+      "start": 18.943,
+      "end": 19.903,
+      "words": [
+        {
+          "w": "en",
+          "start": 18.943
+        },
+        {
+          "w": "su",
+          "start": 19.043
+        },
+        {
+          "w": "software",
+          "start": 19.103,
+          "key": true
+        },
+        {
+          "w": "de",
+          "start": 19.363
+        },
+        {
+          "w": "rutas",
+          "start": 19.523
+        }
+      ]
+    },
+    {
+      "start": 19.903,
+      "end": 21.123,
+      "words": [
+        {
+          "w": "el",
+          "start": 19.903
+        },
+        {
+          "w": "sistema",
+          "start": 20.043,
+          "key": true
+        },
+        {
+          "w": "arma",
+          "start": 20.343
+        },
+        {
+          "w": "la",
+          "start": 20.663
+        },
+        {
+          "w": "ruta",
+          "start": 20.843
+        }
+      ]
+    },
+    {
+      "start": 21.123,
+      "end": 22.183,
+      "words": [
+        {
+          "w": "de",
+          "start": 21.123
+        },
+        {
+          "w": "cada",
+          "start": 21.223
+        },
+        {
+          "w": "chofer",
+          "start": 21.343
+        },
+        {
+          "w": "evitando",
+          "start": 21.663,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 22.183,
+      "end": 22.663,
+      "words": [
+        {
+          "w": "las",
+          "start": 22.183
+        },
+        {
+          "w": "vueltas",
+          "start": 22.323,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 22.663,
+      "end": 23.443,
+      "words": [
+        {
+          "w": "a",
+          "start": 22.663
+        },
+        {
+          "w": "la",
+          "start": 22.743
+        },
+        {
+          "w": "izquierda",
+          "start": 22.763,
+          "key": true
+        },
+        {
+          "w": "siempre",
+          "start": 23.083
+        }
+      ]
+    },
+    {
+      "start": 23.443,
+      "end": 24.391,
+      "words": [
+        {
+          "w": "que",
+          "start": 23.443
+        },
+        {
+          "w": "se",
+          "start": 23.703
+        },
+        {
+          "w": "pueda",
+          "start": 23.803
+        }
+      ]
+    },
+    {
+      "start": 24.391,
+      "end": 25.371,
+      "words": [
+        {
+          "w": "Inclusive",
+          "start": 24.391,
+          "key": true
+        },
+        {
+          "w": "aunque",
+          "start": 24.871
+        },
+        {
+          "w": "a",
+          "start": 25.051
+        },
+        {
+          "w": "veces",
+          "start": 25.231
+        }
+      ]
+    },
+    {
+      "start": 25.371,
+      "end": 26.171,
+      "words": [
+        {
+          "w": "el",
+          "start": 25.371
+        },
+        {
+          "w": "camino",
+          "start": 25.491,
+          "key": true
+        },
+        {
+          "w": "sea",
+          "start": 25.671
+        },
+        {
+          "w": "un",
+          "start": 25.851
+        },
+        {
+          "w": "poco",
+          "start": 25.951
+        }
+      ]
+    },
+    {
+      "start": 26.171,
+      "end": 27.23,
+      "words": [
+        {
+          "w": "más",
+          "start": 26.171
+        },
+        {
+          "w": "largo",
+          "start": 26.471
+        }
+      ]
+    },
+    {
+      "start": 27.23,
+      "end": 28.97,
+      "words": [
+        {
+          "w": "Según",
+          "start": 27.23
+        },
+        {
+          "w": "UPS",
+          "start": 27.67
+        },
+        {
+          "w": "así",
+          "start": 27.95
+        },
+        {
+          "w": "gasta",
+          "start": 28.31
+        },
+        {
+          "w": "10",
+          "start": 28.69,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 28.97,
+      "end": 29.81,
+      "words": [
+        {
+          "w": "millones",
+          "start": 28.97,
+          "key": true
+        },
+        {
+          "w": "de",
+          "start": 29.23
+        },
+        {
+          "w": "galones",
+          "start": 29.49
+        }
+      ]
+    },
+    {
+      "start": 29.81,
+      "end": 32.27,
+      "words": [
+        {
+          "w": "menos",
+          "start": 29.81
+        },
+        {
+          "w": "y",
+          "start": 30.15
+        },
+        {
+          "w": "entrega",
+          "start": 30.41
+        },
+        {
+          "w": "350",
+          "start": 30.97,
+          "key": true
+        },
+        {
+          "w": "mil",
+          "start": 31.59
+        }
+      ]
+    },
+    {
+      "start": 32.27,
+      "end": 33.49,
+      "words": [
+        {
+          "w": "paquetes",
+          "start": 32.27,
+          "key": true
+        },
+        {
+          "w": "más",
+          "start": 32.69
+        },
+        {
+          "w": "al",
+          "start": 32.87
+        },
+        {
+          "w": "año",
+          "start": 33.13
+        }
+      ]
+    },
+    {
+      "start": 33.49,
+      "end": 34.45,
+      "words": [
+        {
+          "w": "Y",
+          "start": 33.49
+        },
+        {
+          "w": "el",
+          "start": 33.91
+        },
+        {
+          "w": "chofer",
+          "start": 34.03,
+          "key": true
+        },
+        {
+          "w": "no",
+          "start": 34.31
+        }
+      ]
+    },
+    {
+      "start": 34.45,
+      "end": 35.27,
+      "words": [
+        {
+          "w": "se",
+          "start": 34.45
+        },
+        {
+          "w": "tiene",
+          "start": 34.55
+        },
+        {
+          "w": "que",
+          "start": 34.73
+        },
+        {
+          "w": "acordar",
+          "start": 34.87,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 35.27,
+      "end": 36.17,
+      "words": [
+        {
+          "w": "de",
+          "start": 35.27
+        },
+        {
+          "w": "nada",
+          "start": 35.39
+        },
+        {
+          "w": "la",
+          "start": 35.63
+        },
+        {
+          "w": "regla",
+          "start": 35.75
+        },
+        {
+          "w": "no",
+          "start": 36.03
+        }
+      ]
+    },
+    {
+      "start": 36.17,
+      "end": 36.93,
+      "words": [
+        {
+          "w": "vive",
+          "start": 36.17
+        },
+        {
+          "w": "en",
+          "start": 36.39
+        },
+        {
+          "w": "un",
+          "start": 36.49
+        },
+        {
+          "w": "letrero",
+          "start": 36.59,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 36.93,
+      "end": 37.67,
+      "words": [
+        {
+          "w": "ni",
+          "start": 36.93
+        },
+        {
+          "w": "en",
+          "start": 37.05
+        },
+        {
+          "w": "una",
+          "start": 37.15
+        },
+        {
+          "w": "junta",
+          "start": 37.29
+        }
+      ]
+    },
+    {
+      "start": 37.67,
+      "end": 38.93,
+      "words": [
+        {
+          "w": "vive",
+          "start": 37.67
+        },
+        {
+          "w": "en",
+          "start": 37.87
+        },
+        {
+          "w": "el",
+          "start": 38.27
+        },
+        {
+          "w": "sistema",
+          "start": 38.43,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 38.93,
+      "end": 40.17,
+      "words": [
+        {
+          "w": "Por",
+          "start": 38.93
+        },
+        {
+          "w": "eso",
+          "start": 39.27
+        },
+        {
+          "w": "funciona",
+          "start": 39.47,
+          "key": true
+        },
+        {
+          "w": "todos",
+          "start": 39.77
+        }
+      ]
+    },
+    {
+      "start": 40.17,
+      "end": 41.29,
+      "words": [
+        {
+          "w": "los",
+          "start": 40.17
+        },
+        {
+          "w": "días",
+          "start": 40.39
+        },
+        {
+          "w": "con",
+          "start": 40.59
+        },
+        {
+          "w": "todos",
+          "start": 40.91
+        }
+      ]
+    },
+    {
+      "start": 41.29,
+      "end": 42.587,
+      "words": [
+        {
+          "w": "los",
+          "start": 41.29
+        },
+        {
+          "w": "choferes",
+          "start": 41.69,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 42.587,
+      "end": 43.807,
+      "words": [
+        {
+          "w": "Y",
+          "start": 42.587
+        },
+        {
+          "w": "en",
+          "start": 43.027
+        },
+        {
+          "w": "tu",
+          "start": 43.107
+        },
+        {
+          "w": "negocio",
+          "start": 43.207,
+          "key": true
+        },
+        {
+          "w": "también",
+          "start": 43.547
+        }
+      ]
+    },
+    {
+      "start": 43.807,
+      "end": 44.527,
+      "words": [
+        {
+          "w": "hay",
+          "start": 43.807
+        },
+        {
+          "w": "reglas",
+          "start": 43.967,
+          "key": true
+        },
+        {
+          "w": "que",
+          "start": 44.207
+        },
+        {
+          "w": "valen",
+          "start": 44.327
+        }
+      ]
+    },
+    {
+      "start": 44.527,
+      "end": 44.867,
+      "words": [
+        {
+          "w": "dinero",
+          "start": 44.527,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 44.867,
+      "end": 45.747,
+      "words": [
+        {
+          "w": "No",
+          "start": 44.867
+        },
+        {
+          "w": "venderle",
+          "start": 45.047,
+          "key": true
+        },
+        {
+          "w": "a",
+          "start": 45.427
+        },
+        {
+          "w": "crédito",
+          "start": 45.447
+        }
+      ]
+    },
+    {
+      "start": 45.747,
+      "end": 46.427,
+      "words": [
+        {
+          "w": "a",
+          "start": 45.747
+        },
+        {
+          "w": "quien",
+          "start": 45.807
+        },
+        {
+          "w": "ya",
+          "start": 45.887
+        },
+        {
+          "w": "debe",
+          "start": 46.027
+        }
+      ]
+    },
+    {
+      "start": 46.427,
+      "end": 47.167,
+      "words": [
+        {
+          "w": "no",
+          "start": 46.427
+        },
+        {
+          "w": "mandar",
+          "start": 46.607,
+          "key": true
+        },
+        {
+          "w": "un",
+          "start": 46.827
+        },
+        {
+          "w": "pedido",
+          "start": 46.967
+        }
+      ]
+    },
+    {
+      "start": 47.167,
+      "end": 48.347,
+      "words": [
+        {
+          "w": "sin",
+          "start": 47.167
+        },
+        {
+          "w": "revisar",
+          "start": 47.287,
+          "key": true
+        },
+        {
+          "w": "no",
+          "start": 47.847
+        },
+        {
+          "w": "darle",
+          "start": 48.147
+        }
+      ]
+    },
+    {
+      "start": 48.347,
+      "end": 49.387,
+      "words": [
+        {
+          "w": "descuento",
+          "start": 48.347,
+          "key": true
+        },
+        {
+          "w": "a",
+          "start": 48.747
+        },
+        {
+          "w": "quien",
+          "start": 48.987
+        },
+        {
+          "w": "no",
+          "start": 49.247
+        }
+      ]
+    },
+    {
+      "start": 49.387,
+      "end": 50.447,
+      "words": [
+        {
+          "w": "lo",
+          "start": 49.387
+        },
+        {
+          "w": "necesita",
+          "start": 49.547,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 50.447,
+      "end": 51.307,
+      "words": [
+        {
+          "w": "Si",
+          "start": 50.447
+        },
+        {
+          "w": "dependen",
+          "start": 50.887,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 51.307,
+      "end": 51.727,
+      "words": [
+        {
+          "w": "de",
+          "start": 51.307
+        },
+        {
+          "w": "que",
+          "start": 51.407
+        },
+        {
+          "w": "alguien",
+          "start": 51.487,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 51.727,
+      "end": 52.847,
+      "words": [
+        {
+          "w": "se",
+          "start": 51.727
+        },
+        {
+          "w": "acuerde",
+          "start": 51.907,
+          "key": true
+        },
+        {
+          "w": "un",
+          "start": 52.347
+        },
+        {
+          "w": "día",
+          "start": 52.587
+        }
+      ]
+    },
+    {
+      "start": 52.847,
+      "end": 53.827,
+      "words": [
+        {
+          "w": "se",
+          "start": 52.847
+        },
+        {
+          "w": "va",
+          "start": 53.227
+        },
+        {
+          "w": "a",
+          "start": 53.367
+        },
+        {
+          "w": "olvidar",
+          "start": 53.447,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 53.827,
+      "end": 55.047,
+      "words": [
+        {
+          "w": "Y",
+          "start": 53.827
+        },
+        {
+          "w": "toda",
+          "start": 54.387
+        },
+        {
+          "w": "esa",
+          "start": 54.547
+        },
+        {
+          "w": "información",
+          "start": 54.727,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 55.047,
+      "end": 55.847,
+      "words": [
+        {
+          "w": "que",
+          "start": 55.047
+        },
+        {
+          "w": "probablemente",
+          "start": 55.347,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 55.847,
+      "end": 57.047,
+      "words": [
+        {
+          "w": "manejes",
+          "start": 55.847,
+          "key": true
+        },
+        {
+          "w": "regada",
+          "start": 56.247
+        },
+        {
+          "w": "en",
+          "start": 56.607
+        },
+        {
+          "w": "Excel",
+          "start": 56.747
+        }
+      ]
+    },
+    {
+      "start": 57.047,
+      "end": 58.107,
+      "words": [
+        {
+          "w": "y",
+          "start": 57.047
+        },
+        {
+          "w": "que",
+          "start": 57.647
+        },
+        {
+          "w": "vive",
+          "start": 57.887
+        }
+      ]
+    },
+    {
+      "start": 58.107,
+      "end": 58.707,
+      "words": [
+        {
+          "w": "en",
+          "start": 58.107
+        },
+        {
+          "w": "la",
+          "start": 58.247
+        },
+        {
+          "w": "memoria",
+          "start": 58.267,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 58.707,
+      "end": 60.167,
+      "words": [
+        {
+          "w": "de",
+          "start": 58.707
+        },
+        {
+          "w": "las",
+          "start": 59.007
+        },
+        {
+          "w": "personas",
+          "start": 59.187,
+          "key": true
+        },
+        {
+          "w": "se",
+          "start": 59.567
+        },
+        {
+          "w": "puede",
+          "start": 59.947
+        }
+      ]
+    },
+    {
+      "start": 60.167,
+      "end": 61.367,
+      "words": [
+        {
+          "w": "convertir",
+          "start": 60.167,
+          "key": true
+        },
+        {
+          "w": "en",
+          "start": 60.707
+        },
+        {
+          "w": "un",
+          "start": 60.847
+        },
+        {
+          "w": "sistema",
+          "start": 60.987
+        }
+      ]
+    },
+    {
+      "start": 61.367,
+      "end": 62.047,
+      "words": [
+        {
+          "w": "a",
+          "start": 61.367
+        },
+        {
+          "w": "la",
+          "start": 61.447
+        },
+        {
+          "w": "medida",
+          "start": 61.527,
+          "key": true
+        },
+        {
+          "w": "hecho",
+          "start": 61.707
+        }
+      ]
+    },
+    {
+      "start": 62.047,
+      "end": 62.787,
+      "words": [
+        {
+          "w": "con",
+          "start": 62.047
+        },
+        {
+          "w": "inteligencia",
+          "start": 62.227,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 62.787,
+      "end": 63.487,
+      "words": [
+        {
+          "w": "artificial",
+          "start": 62.787,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 63.487,
+      "end": 64.367,
+      "words": [
+        {
+          "w": "Nunca",
+          "start": 63.487
+        },
+        {
+          "w": "habíamos",
+          "start": 63.967,
+          "key": true
+        },
+        {
+          "w": "estado",
+          "start": 64.187
+        }
+      ]
+    },
+    {
+      "start": 64.367,
+      "end": 65.027,
+      "words": [
+        {
+          "w": "en",
+          "start": 64.367
+        },
+        {
+          "w": "una",
+          "start": 64.527
+        },
+        {
+          "w": "mejor",
+          "start": 64.627
+        },
+        {
+          "w": "época",
+          "start": 64.807
+        }
+      ]
+    },
+    {
+      "start": 65.027,
+      "end": 65.987,
+      "words": [
+        {
+          "w": "para",
+          "start": 65.027
+        },
+        {
+          "w": "modernizar",
+          "start": 65.327,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 65.987,
+      "end": 67.507,
+      "words": [
+        {
+          "w": "y",
+          "start": 65.987
+        },
+        {
+          "w": "automatizar",
+          "start": 66.187,
+          "key": true
+        },
+        {
+          "w": "tu",
+          "start": 66.807
+        },
+        {
+          "w": "negocio",
+          "start": 67.027
+        }
+      ]
+    },
+    {
+      "start": 67.507,
+      "end": 68.327,
+      "words": [
+        {
+          "w": "y",
+          "start": 67.507
+        },
+        {
+          "w": "si",
+          "start": 67.747
+        },
+        {
+          "w": "quieres",
+          "start": 67.847
+        },
+        {
+          "w": "aprender",
+          "start": 68.047,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 68.327,
+      "end": 69.087,
+      "words": [
+        {
+          "w": "cómo",
+          "start": 68.327
+        },
+        {
+          "w": "utilizar",
+          "start": 68.687,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 69.087,
+      "end": 69.887,
+      "words": [
+        {
+          "w": "inteligencia",
+          "start": 69.087,
+          "key": true
+        },
+        {
+          "w": "artificial",
+          "start": 69.687
+        }
+      ]
+    },
+    {
+      "start": 69.887,
+      "end": 71.677,
+      "words": [
+        {
+          "w": "esta",
+          "start": 69.887
+        },
+        {
+          "w": "cuenta",
+          "start": 70.427,
+          "key": true
+        },
+        {
+          "w": "es",
+          "start": 70.627
+        },
+        {
+          "w": "para",
+          "start": 71.067
+        },
+        {
+          "w": "ti",
+          "start": 71.267
+        }
+      ]
+    }
+  ],
+  "panel": {
+    "alto": 600,
+    "fundido": 50,
+    "subY": 612
+  },
+  "zoomCortes": false,
+  "whooshAuto": false
+}

@@ -22,7 +22,17 @@ export type BRoll =
   | { tipo: "lista"; start: number; end: number; titulo?: string; items: string[]; cada?: number; check?: boolean; fuente?: Fuente }
   | { tipo: "tarjeta"; start: number; end: number; pildora?: string; titulo: string; texto?: string; fuente?: Fuente }
   // Composición B/C: stock de PERSONAS a pantalla completa + Manuel recortado (matte con alfa).
-  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente };
+  | { tipo: "silueta"; start: number; end: number; src: string; desde?: number; fuente?: Fuente }
+  // Animación a la medida del reel (src/components/anim/): id + marcas en segundos relativos al inicio del clip.
+  | { tipo: "anim"; start: number; end: number; id: string; marcas?: Record<string, number>; datos?: Record<string, unknown>; fuente?: Fuente; ocultaSubs?: boolean };
+
+// Panel superior a la medida (p. ej. solo 2.5 de 8 in = 600 px). Manuel queda a pantalla completa,
+// sin moverse ni escalarse, y el B-roll vive solo en la franja de arriba.
+export type PanelFijo = {
+  alto: number; // px desde arriba que ocupa el panel (incluye el fundido)
+  fundido: number; // px de fundido al final del panel
+  subY: number; // centro vertical de los subtítulos
+};
 
 export type Golpe =
   | { tipo: "jugada"; start: number; end: number }
@@ -44,6 +54,10 @@ export type Reel = {
   pasos?: { start: number; end: number; n: number }[];
   sfx?: { t: number; s: "whoosh" | "pop" | "click" | "tick" | "bass" }[];
   portada?: { frase?: string; cuadro: number };
+  panel?: PanelFijo; // si existe: Manuel fijo a pantalla completa y B-roll solo en la franja superior
+  zoomCortes?: boolean; // false = sin encuadre alterno 100/112 % en los cortes (default true)
+  soloBroll?: boolean; // true = render sin Manuel ni subtítulos (para exportar los B-rolls sueltos)
+  whooshAuto?: boolean; // false = sin whoosh automático en cada cambio de clip (se ponen a mano en sfx)
 };
 
 export const FRASE_CIERRE =

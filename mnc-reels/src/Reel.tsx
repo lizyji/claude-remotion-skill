@@ -8,6 +8,7 @@ import { BRollView } from "./components/BRolls";
 import { GolpeView } from "./components/Golpes";
 import { Paso, Subtitulos } from "./components/Subtitulos";
 import { FuentePie } from "./components/Base";
+import { AnimView } from "./components/anim";
 
 const { color, layout } = theme;
 const dB = (x: number) => Math.pow(10, x / 20);
@@ -17,7 +18,7 @@ const dB = (x: number) => Math.pow(10, x / 20);
 const sfxAuto = (reel: ReelData) => {
   const out: { t: number; s: string }[] = [];
   for (const b of reel.broll) {
-    out.push({ t: Math.max(0, b.start - 0.08), s: "whoosh" });
+    if (reel.whooshAuto !== false) out.push({ t: Math.max(0, b.start - 0.08), s: "whoosh" });
     if (b.tipo === "lista") b.items.forEach((_, i) => out.push({ t: b.start + 0.35 + i * (b.cada ?? 1.2), s: "pop" }));
     if (b.tipo === "contador") out.push({ t: b.start + 0.2 + 1.0, s: "tick" });
     if (b.tipo === "logo" || b.tipo === "cita" || b.tipo === "tarjeta") out.push({ t: b.start + 0.1, s: "pop" });
@@ -33,12 +34,19 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
   const t = frame / fps;
   const f = (s: number) => Math.round(s * fps);
 
-  const m = mezclaPanel(reel, t);
-  const zoom = zoomCorte(reel, t);
+  const panel = reel.panel;
+  const mPanel = mezclaPanel(reel, t);
+  // Con panel fijo, Manuel no se mueve: queda a pantalla completa y el panel solo tapa la franja de arriba.
+  const m = panel ? 0 : mPanel;
+  const zoom = reel.zoomCortes === false ? 1 : zoomCorte(reel, t);
   const caraY = reel.caraYFuente ?? 0.38;
   const golpe = activo(reel.golpes, t);
   const silueta = reel.broll.find((b) => b.tipo === "silueta" && t >= b.start && t < b.end);
-  const bloque = activo(reel.subs, t);
+  const ocultaSubs = reel.broll.some((b) => b.tipo === "anim" && b.ocultaSubs && t >= b.start && t < b.end);
+  const bloque = ocultaSubs ? undefined : activo(reel.subs, t);
+  const mascara = panel
+    ? `linear-gradient(to bottom, #000 ${panel.alto - panel.fundido}px, transparent ${panel.alto}px)`
+    : undefined;
   const paso = activo(reel.pasos, t);
 
   // Música: ≈ −23 dB bajo la voz, sube un poco en golpes, baja al final
@@ -54,10 +62,22 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
   return (
     <AbsoluteFill style={{ background: color.verde }}>
       {/* 1 · Manuel (con su audio, ya normalizado a −14 LUFS) */}
-      <Manuel src={reel.manuel} mezcla={m} zoom={zoom} caraYFuente={caraY} />
+      {reel.soloBroll ? null : <Manuel src={reel.manuel} mezcla={m} zoom={zoom} caraYFuente={caraY} />}
 
       {/* 2 · Panel verde claro que se funde hacia Manuel (composición A) */}
-      <AbsoluteFill
+      {panel ? (
+        <AbsoluteFill style={{ height: panel.alto, overflow: "hidden", WebkitMaskImage: mascara, maskImage: mascara }}>
+          <AbsoluteFill style={{ background: color.verde, opacity: mPanel }} />
+          {reel.broll
+            .filter((b) => b.tipo === "anim")
+            .map((b, i) => (
+              <Sequence key={i} from={f(b.start)} durationInFrames={Math.max(1, f(b.end) - f(b.start))} layout="none">
+                {b.tipo === "anim" ? <AnimView b={b} alto={panel.alto} /> : null}
+              </Sequence>
+            ))}
+        </AbsoluteFill>
+      ) : null}
+      {!panel ? <AbsoluteFill
         style={{
           height: layout.fadeTo,
           background: color.verde,
@@ -65,9 +85,9 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
           WebkitMaskImage: `linear-gradient(to bottom, #000 ${layout.fadeFrom}px, transparent ${layout.fadeTo}px)`,
           maskImage: `linear-gradient(to bottom, #000 ${layout.fadeFrom}px, transparent ${layout.fadeTo}px)`,
         }}
-      />
+      /> : null}
       {reel.broll
-        .filter((b) => b.tipo !== "silueta")
+        .filter((b) => b.tipo !== "silueta" && b.tipo !== "anim")
         .map((b, i) => (
           <Sequence key={i} from={f(b.start)} durationInFrames={Math.max(1, f(b.end) - f(b.start))} layout="none">
             <BRollView b={b} conPaso={(reel.pasos ?? []).some((s) => s.start < b.end && s.end > b.start)} />
@@ -89,7 +109,7 @@ export const Reel: React.FC<{ reel: ReelData }> = ({ reel }) => {
       {paso && !golpe ? <Paso n={paso.n} p={spring({ frame: frame - f(paso.start), fps, config: theme.spring.golpe })} /> : null}
 
       {/* 5 · Subtítulos (ocultos en golpes y cierre) */}
-      {bloque && !golpe ? <Subtitulos bloque={bloque} t={t} /> : null}
+      {bloque && !golpe && !reel.soloBroll ? <Subtitulos bloque={bloque} t={t} y={panel?.subY} /> : null}
 
       {/* 6 · Golpes a pantalla completa */}
       {reel.golpes.map((g, i) => (
