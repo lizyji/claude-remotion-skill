@@ -95,11 +95,11 @@ const Texto: React.FC<{ children: React.ReactNode; size?: number; c?: string; pe
   style,
 }) => <div style={{ fontFamily: font.texto, fontWeight: peso, fontSize: size, lineHeight: 1.2, color: c, ...style }}>{children}</div>;
 
-// Logo oficial en blanco y negro (el guion lo pide así), sin redibujar.
+// Logo oficial a color, tal como lo publica cada empresa, sin redibujar.
 const Logo: React.FC<{ src: string; size: number; style?: React.CSSProperties }> = ({ src, size, style }) => (
   <Img
     src={staticFile(`${LOGOS}/${src}`)}
-    style={{ width: size, height: size, objectFit: "contain", filter: "grayscale(1) contrast(1.15)", ...style }}
+    style={{ width: size, height: size, objectFit: "contain", ...style }}
   />
 );
 
