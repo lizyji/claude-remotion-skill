@@ -4,6 +4,8 @@ import { Reel } from "./Reel";
 import { Portada } from "./Portada";
 import type { Reel as ReelData } from "./reel/types";
 import demo from "../reels/demo/reel.json";
+import alaska from "../reels/alaska/reel.json";
+import { Alaska, COLA } from "./reels/Alaska";
 
 // Elige el reel con:  --props='{"reel": <contenido de reels/<slug>/reel.json>}'
 // o, más cómodo:      npm run render -- --props=reels/<slug>/props.json out/<slug>.mp4
@@ -21,6 +23,15 @@ export const Root: React.FC = () => (
       height={1920}
       durationInFrames={Math.round(reel.duracion * 30)}
       calculateMetadata={({ props }) => ({ durationInFrames: Math.round(props.reel.duracion * 30) })}
+    />
+    <Composition
+      id="Alaska"
+      component={Alaska}
+      defaultProps={{ reel: alaska as unknown as ReelData }}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={Math.round(((alaska as unknown as ReelData).duracion + COLA) * 30)}
     />
     <Still id="Portada" component={Portada} defaultProps={{ reel }} width={1080} height={1920} />
   </>

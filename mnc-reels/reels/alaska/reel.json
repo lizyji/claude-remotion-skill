@@ -1,0 +1,2724 @@
+{
+  "broll": [],
+  "golpes": [],
+  "pasos": [],
+  "sfx": [],
+  "slug": "alaska",
+  "duracion": 61.2,
+  "manuel": "reels/alaska/manuel.mp4",
+  "cortes": [
+    7.18,
+    15.276,
+    18.223,
+    26.921,
+    28.501,
+    32.401,
+    36.241,
+    38.321,
+    42.042,
+    45.402,
+    49.362,
+    55.022,
+    57.102,
+    59.682
+  ],
+  "palabras": [
+    {
+      "w": "Alaska",
+      "start": 0.08,
+      "end": 0.9,
+      "prob": 0.074
+    },
+    {
+      "w": "Airlines",
+      "start": 0.9,
+      "end": 1.22,
+      "prob": 0.715
+    },
+    {
+      "w": "dejó",
+      "start": 1.22,
+      "end": 1.5,
+      "prob": 0.983
+    },
+    {
+      "w": "que",
+      "start": 1.5,
+      "end": 1.64,
+      "prob": 0.979
+    },
+    {
+      "w": "una",
+      "start": 1.64,
+      "end": 1.76,
+      "prob": 0.124,
+      "corregida": true
+    },
+    {
+      "w": "IA",
+      "start": 1.76,
+      "end": 1.94,
+      "prob": 0.519,
+      "corregida": true
+    },
+    {
+      "w": "sugiriera",
+      "start": 1.94,
+      "end": 2.34,
+      "prob": 0.674
+    },
+    {
+      "w": "las",
+      "start": 2.34,
+      "end": 2.52,
+      "prob": 0.888
+    },
+    {
+      "w": "rutas",
+      "start": 2.52,
+      "end": 2.68,
+      "prob": 0.949
+    },
+    {
+      "w": "de",
+      "start": 2.68,
+      "end": 2.8,
+      "prob": 0.905
+    },
+    {
+      "w": "sus",
+      "start": 2.8,
+      "end": 2.92,
+      "prob": 0.986
+    },
+    {
+      "w": "vuelos",
+      "start": 2.92,
+      "end": 3.14,
+      "prob": 0.995
+    },
+    {
+      "w": "y",
+      "start": 3.14,
+      "end": 3.36,
+      "prob": 0.888
+    },
+    {
+      "w": "se",
+      "start": 3.36,
+      "end": 3.52,
+      "prob": 0.971
+    },
+    {
+      "w": "ahorró",
+      "start": 3.52,
+      "end": 3.82,
+      "prob": 0.945
+    },
+    {
+      "w": "1.2",
+      "start": 3.82,
+      "end": 4.62,
+      "prob": 0.961
+    },
+    {
+      "w": "millones",
+      "start": 4.62,
+      "end": 4.96,
+      "prob": 0.976
+    },
+    {
+      "w": "de",
+      "start": 4.96,
+      "end": 5.16,
+      "prob": 0.998
+    },
+    {
+      "w": "galones",
+      "start": 5.16,
+      "end": 5.58,
+      "prob": 0.992
+    },
+    {
+      "w": "de",
+      "start": 5.58,
+      "end": 5.84,
+      "prob": 0.99
+    },
+    {
+      "w": "combustible",
+      "start": 5.84,
+      "end": 6.38,
+      "prob": 0.999
+    },
+    {
+      "w": "en",
+      "start": 6.38,
+      "end": 6.64,
+      "prob": 0.988
+    },
+    {
+      "w": "un",
+      "start": 6.64,
+      "end": 6.8,
+      "prob": 0.892
+    },
+    {
+      "w": "año.",
+      "start": 6.8,
+      "end": 7.08,
+      "prob": 0.995
+    },
+    {
+      "w": "Antes",
+      "start": 7.26,
+      "end": 7.46,
+      "prob": 0.927
+    },
+    {
+      "w": "de",
+      "start": 7.46,
+      "end": 7.66,
+      "prob": 0.996
+    },
+    {
+      "w": "cada",
+      "start": 7.66,
+      "end": 7.8,
+      "prob": 0.976
+    },
+    {
+      "w": "vuelo",
+      "start": 7.8,
+      "end": 8.1,
+      "prob": 0.999
+    },
+    {
+      "w": "alguien",
+      "start": 8.1,
+      "end": 8.32,
+      "prob": 0.674
+    },
+    {
+      "w": "decide",
+      "start": 8.32,
+      "end": 8.6,
+      "prob": 0.976
+    },
+    {
+      "w": "la",
+      "start": 8.6,
+      "end": 8.86,
+      "prob": 0.984
+    },
+    {
+      "w": "ruta,",
+      "start": 8.86,
+      "end": 9.24,
+      "prob": 0.998
+    },
+    {
+      "w": "por",
+      "start": 9.46,
+      "end": 9.54,
+      "prob": 0.995
+    },
+    {
+      "w": "dónde",
+      "start": 9.54,
+      "end": 9.74,
+      "prob": 0.825
+    },
+    {
+      "w": "ir,",
+      "start": 9.74,
+      "end": 10.04,
+      "prob": 0.981
+    },
+    {
+      "w": "a",
+      "start": 10.14,
+      "end": 10.26,
+      "prob": 0.989
+    },
+    {
+      "w": "qué",
+      "start": 10.26,
+      "end": 10.34,
+      "prob": 0.976
+    },
+    {
+      "w": "altura,",
+      "start": 10.34,
+      "end": 10.72,
+      "prob": 0.993
+    },
+    {
+      "w": "cómo",
+      "start": 10.84,
+      "end": 11.02,
+      "prob": 0.92
+    },
+    {
+      "w": "esquivar",
+      "start": 11.02,
+      "end": 11.3,
+      "prob": 0.934
+    },
+    {
+      "w": "el",
+      "start": 11.3,
+      "end": 11.42,
+      "prob": 0.881
+    },
+    {
+      "w": "mal",
+      "start": 11.42,
+      "end": 11.6,
+      "prob": 0.991
+    },
+    {
+      "w": "clima,",
+      "start": 11.6,
+      "end": 11.9,
+      "prob": 0.999
+    },
+    {
+      "w": "pero",
+      "start": 12.1,
+      "end": 12.28,
+      "prob": 0.991
+    },
+    {
+      "w": "el",
+      "start": 12.28,
+      "end": 12.42,
+      "prob": 0.99
+    },
+    {
+      "w": "viento,",
+      "start": 12.42,
+      "end": 12.66,
+      "prob": 0.998
+    },
+    {
+      "w": "la",
+      "start": 12.82,
+      "end": 12.96,
+      "prob": 0.994
+    },
+    {
+      "w": "turbulencia",
+      "start": 12.96,
+      "end": 13.32,
+      "prob": 0.99
+    },
+    {
+      "w": "y",
+      "start": 13.32,
+      "end": 13.5,
+      "prob": 0.911
+    },
+    {
+      "w": "el",
+      "start": 13.5,
+      "end": 13.62,
+      "prob": 0.996
+    },
+    {
+      "w": "tráfico",
+      "start": 13.62,
+      "end": 14.06,
+      "prob": 0.995
+    },
+    {
+      "w": "cambian",
+      "start": 14.06,
+      "end": 14.48,
+      "prob": 0.986
+    },
+    {
+      "w": "todo",
+      "start": 14.48,
+      "end": 14.76,
+      "prob": 0.997
+    },
+    {
+      "w": "el",
+      "start": 14.76,
+      "end": 14.92,
+      "prob": 0.999
+    },
+    {
+      "w": "tiempo.",
+      "start": 14.92,
+      "end": 15.22,
+      "prob": 1.0
+    },
+    {
+      "w": "No",
+      "start": 15.356,
+      "end": 15.436,
+      "prob": 0.981
+    },
+    {
+      "w": "hay",
+      "start": 15.436,
+      "end": 15.636,
+      "prob": 0.997
+    },
+    {
+      "w": "ninguna",
+      "start": 15.636,
+      "end": 15.896,
+      "prob": 0.99
+    },
+    {
+      "w": "persona",
+      "start": 15.896,
+      "end": 16.196,
+      "prob": 0.998
+    },
+    {
+      "w": "que",
+      "start": 16.196,
+      "end": 16.376,
+      "prob": 0.996
+    },
+    {
+      "w": "pueda",
+      "start": 16.376,
+      "end": 16.476,
+      "prob": 0.907
+    },
+    {
+      "w": "ver",
+      "start": 16.476,
+      "end": 16.716,
+      "prob": 0.997
+    },
+    {
+      "w": "todo",
+      "start": 16.716,
+      "end": 16.956,
+      "prob": 0.996
+    },
+    {
+      "w": "eso",
+      "start": 16.956,
+      "end": 17.236,
+      "prob": 0.982
+    },
+    {
+      "w": "al",
+      "start": 17.236,
+      "end": 17.576,
+      "prob": 0.973
+    },
+    {
+      "w": "mismo",
+      "start": 17.576,
+      "end": 17.816,
+      "prob": 0.999
+    },
+    {
+      "w": "tiempo.",
+      "start": 17.816,
+      "end": 18.196,
+      "prob": 0.999
+    },
+    {
+      "w": "Entonces",
+      "start": 18.303,
+      "end": 18.703,
+      "prob": 0.974
+    },
+    {
+      "w": "usaron",
+      "start": 18.703,
+      "end": 19.063,
+      "prob": 0.81
+    },
+    {
+      "w": "un",
+      "start": 19.063,
+      "end": 19.203,
+      "prob": 0.992
+    },
+    {
+      "w": "sistema",
+      "start": 19.203,
+      "end": 19.423,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 19.423,
+      "end": 19.603,
+      "prob": 0.987
+    },
+    {
+      "w": "se",
+      "start": 19.603,
+      "end": 19.703,
+      "prob": 0.993
+    },
+    {
+      "w": "llama",
+      "start": 19.703,
+      "end": 19.843,
+      "prob": 0.897
+    },
+    {
+      "w": "Flyways.",
+      "start": 19.843,
+      "end": 20.423,
+      "prob": 0.761
+    },
+    {
+      "w": "Lee",
+      "start": 20.643,
+      "end": 20.883,
+      "prob": 0.53
+    },
+    {
+      "w": "el",
+      "start": 20.883,
+      "end": 21.043,
+      "prob": 0.982
+    },
+    {
+      "w": "clima,",
+      "start": 21.043,
+      "end": 21.483,
+      "prob": 0.999
+    },
+    {
+      "w": "los",
+      "start": 21.743,
+      "end": 21.943,
+      "prob": 0.997
+    },
+    {
+      "w": "vientos,",
+      "start": 21.943,
+      "end": 22.343,
+      "prob": 0.994
+    },
+    {
+      "w": "la",
+      "start": 22.563,
+      "end": 22.743,
+      "prob": 0.997
+    },
+    {
+      "w": "turbulencia",
+      "start": 22.743,
+      "end": 23.203,
+      "prob": 0.994
+    },
+    {
+      "w": "y",
+      "start": 23.203,
+      "end": 23.483,
+      "prob": 0.976
+    },
+    {
+      "w": "el",
+      "start": 23.483,
+      "end": 23.703,
+      "prob": 0.997
+    },
+    {
+      "w": "tráfico",
+      "start": 23.703,
+      "end": 24.263,
+      "prob": 0.998
+    },
+    {
+      "w": "y",
+      "start": 24.263,
+      "end": 24.423,
+      "prob": 0.727
+    },
+    {
+      "w": "le",
+      "start": 24.423,
+      "end": 24.623,
+      "prob": 0.771
+    },
+    {
+      "w": "sugiere",
+      "start": 24.623,
+      "end": 24.943,
+      "prob": 0.516
+    },
+    {
+      "w": "al",
+      "start": 24.943,
+      "end": 25.183,
+      "prob": 0.829
+    },
+    {
+      "w": "despachador",
+      "start": 25.183,
+      "end": 25.803,
+      "prob": 0.996
+    },
+    {
+      "w": "una",
+      "start": 25.803,
+      "end": 26.163,
+      "prob": 0.976
+    },
+    {
+      "w": "ruta",
+      "start": 26.163,
+      "end": 26.463,
+      "prob": 0.999
+    },
+    {
+      "w": "mejor.",
+      "start": 26.463,
+      "end": 26.863,
+      "prob": 0.998
+    },
+    {
+      "w": "Y",
+      "start": 27.001,
+      "end": 27.481,
+      "prob": 0.397
+    },
+    {
+      "w": "aquí",
+      "start": 27.481,
+      "end": 27.681,
+      "prob": 0.864
+    },
+    {
+      "w": "está",
+      "start": 27.681,
+      "end": 27.881,
+      "prob": 0.805
+    },
+    {
+      "w": "el",
+      "start": 27.881,
+      "end": 28.061,
+      "prob": 0.989
+    },
+    {
+      "w": "dato.",
+      "start": 28.061,
+      "end": 28.381,
+      "prob": 0.991
+    },
+    {
+      "w": "Encontró",
+      "start": 28.581,
+      "end": 28.841,
+      "prob": 0.963
+    },
+    {
+      "w": "una",
+      "start": 28.841,
+      "end": 29.041,
+      "prob": 0.992
+    },
+    {
+      "w": "ruta",
+      "start": 29.041,
+      "end": 29.301,
+      "prob": 0.997
+    },
+    {
+      "w": "mejor",
+      "start": 29.301,
+      "end": 29.621,
+      "prob": 0.976
+    },
+    {
+      "w": "en",
+      "start": 29.621,
+      "end": 29.941,
+      "prob": 0.961
+    },
+    {
+      "w": "55%",
+      "start": 29.941,
+      "end": 31.141,
+      "prob": 0.912
+    },
+    {
+      "w": "de",
+      "start": 31.141,
+      "end": 31.361,
+      "prob": 0.993
+    },
+    {
+      "w": "los",
+      "start": 31.361,
+      "end": 31.581,
+      "prob": 0.994
+    },
+    {
+      "w": "vuelos.",
+      "start": 31.581,
+      "end": 32.301,
+      "prob": 0.996
+    },
+    {
+      "w": "Y",
+      "start": 32.481,
+      "end": 32.561,
+      "prob": 0.91
+    },
+    {
+      "w": "a",
+      "start": 32.561,
+      "end": 32.621,
+      "prob": 0.982
+    },
+    {
+      "w": "mí",
+      "start": 32.621,
+      "end": 32.721,
+      "prob": 0.825
+    },
+    {
+      "w": "esto",
+      "start": 32.721,
+      "end": 32.901,
+      "prob": 0.838
+    },
+    {
+      "w": "es",
+      "start": 32.901,
+      "end": 32.901,
+      "prob": 0.952
+    },
+    {
+      "w": "lo",
+      "start": 32.901,
+      "end": 33.061,
+      "prob": 0.996
+    },
+    {
+      "w": "que",
+      "start": 33.061,
+      "end": 33.121,
+      "prob": 0.998
+    },
+    {
+      "w": "me",
+      "start": 33.121,
+      "end": 33.241,
+      "prob": 0.987
+    },
+    {
+      "w": "voló",
+      "start": 33.241,
+      "end": 33.361,
+      "prob": 0.944
+    },
+    {
+      "w": "la",
+      "start": 33.361,
+      "end": 33.561,
+      "prob": 0.956
+    },
+    {
+      "w": "cabeza.",
+      "start": 33.561,
+      "end": 33.821,
+      "prob": 0.998
+    },
+    {
+      "w": "La",
+      "start": 34.061,
+      "end": 34.141,
+      "prob": 0.933
+    },
+    {
+      "w": "IA",
+      "start": 34.141,
+      "end": 34.281,
+      "prob": 0.47
+    },
+    {
+      "w": "no",
+      "start": 34.281,
+      "end": 34.421,
+      "prob": 0.962
+    },
+    {
+      "w": "vuela",
+      "start": 34.421,
+      "end": 34.621,
+      "prob": 0.931
+    },
+    {
+      "w": "el",
+      "start": 34.621,
+      "end": 34.861,
+      "prob": 0.213
+    },
+    {
+      "w": "avión",
+      "start": 34.861,
+      "end": 35.141,
+      "prob": 0.996
+    },
+    {
+      "w": "ni",
+      "start": 35.141,
+      "end": 35.521,
+      "prob": 0.712
+    },
+    {
+      "w": "decide",
+      "start": 35.521,
+      "end": 35.761,
+      "prob": 0.973
+    },
+    {
+      "w": "sola,",
+      "start": 35.761,
+      "end": 36.121,
+      "prob": 0.982
+    },
+    {
+      "w": "sugiere.",
+      "start": 36.321,
+      "end": 36.721,
+      "prob": 0.973
+    },
+    {
+      "w": "El",
+      "start": 37.021,
+      "end": 37.201,
+      "prob": 0.955
+    },
+    {
+      "w": "despachador",
+      "start": 37.201,
+      "end": 37.781,
+      "prob": 0.989
+    },
+    {
+      "w": "decide.",
+      "start": 37.781,
+      "end": 38.201,
+      "prob": 0.996
+    },
+    {
+      "w": "En",
+      "start": 38.401,
+      "end": 38.481,
+      "prob": 0.971
+    },
+    {
+      "w": "la",
+      "start": 38.481,
+      "end": 38.621,
+      "prob": 0.998
+    },
+    {
+      "w": "mitad",
+      "start": 38.621,
+      "end": 38.761,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 38.761,
+      "end": 38.921,
+      "prob": 0.998
+    },
+    {
+      "w": "los",
+      "start": 38.921,
+      "end": 39.081,
+      "prob": 0.999
+    },
+    {
+      "w": "vuelos",
+      "start": 39.081,
+      "end": 39.481,
+      "prob": 0.997
+    },
+    {
+      "w": "había",
+      "start": 39.481,
+      "end": 39.661,
+      "prob": 0.672
+    },
+    {
+      "w": "una",
+      "start": 39.661,
+      "end": 39.861,
+      "prob": 0.993
+    },
+    {
+      "w": "opción",
+      "start": 39.861,
+      "end": 40.081,
+      "prob": 0.997
+    },
+    {
+      "w": "mejor",
+      "start": 40.081,
+      "end": 40.381,
+      "prob": 0.997
+    },
+    {
+      "w": "que",
+      "start": 40.381,
+      "end": 40.621,
+      "prob": 0.984
+    },
+    {
+      "w": "nadie",
+      "start": 40.621,
+      "end": 41.261,
+      "prob": 0.998
+    },
+    {
+      "w": "estaba",
+      "start": 41.261,
+      "end": 41.581,
+      "prob": 0.974
+    },
+    {
+      "w": "viendo.",
+      "start": 41.581,
+      "end": 41.941,
+      "prob": 0.999
+    },
+    {
+      "w": "Ahora",
+      "start": 42.122,
+      "end": 42.402,
+      "prob": 0.934
+    },
+    {
+      "w": "piensa",
+      "start": 42.402,
+      "end": 42.742,
+      "prob": 0.919
+    },
+    {
+      "w": "en",
+      "start": 42.742,
+      "end": 42.882,
+      "prob": 0.991
+    },
+    {
+      "w": "tu",
+      "start": 42.882,
+      "end": 42.982,
+      "prob": 0.987
+    },
+    {
+      "w": "negocio.",
+      "start": 42.982,
+      "end": 43.402,
+      "prob": 0.999
+    },
+    {
+      "w": "La",
+      "start": 43.542,
+      "end": 43.822,
+      "prob": 0.889
+    },
+    {
+      "w": "ruta,",
+      "start": 43.822,
+      "end": 44.262,
+      "prob": 0.998
+    },
+    {
+      "w": "los",
+      "start": 44.422,
+      "end": 44.542,
+      "prob": 0.957
+    },
+    {
+      "w": "repartidores,",
+      "start": 44.542,
+      "end": 45.282,
+      "prob": 0.997
+    },
+    {
+      "w": "el",
+      "start": 45.482,
+      "end": 45.622,
+      "prob": 0.995
+    },
+    {
+      "w": "orden",
+      "start": 45.622,
+      "end": 45.782,
+      "prob": 0.999
+    },
+    {
+      "w": "de",
+      "start": 45.782,
+      "end": 45.982,
+      "prob": 0.998
+    },
+    {
+      "w": "las",
+      "start": 45.982,
+      "end": 46.182,
+      "prob": 0.979
+    },
+    {
+      "w": "visitas",
+      "start": 46.182,
+      "end": 46.442,
+      "prob": 0.998
+    },
+    {
+      "w": "de",
+      "start": 46.442,
+      "end": 46.582,
+      "prob": 0.995
+    },
+    {
+      "w": "tus",
+      "start": 46.582,
+      "end": 46.682,
+      "prob": 0.984
+    },
+    {
+      "w": "vendedores,",
+      "start": 46.682,
+      "end": 47.322,
+      "prob": 0.999
+    },
+    {
+      "w": "a",
+      "start": 47.562,
+      "end": 47.662,
+      "prob": 0.979
+    },
+    {
+      "w": "qué",
+      "start": 47.662,
+      "end": 47.782,
+      "prob": 0.878
+    },
+    {
+      "w": "proveedor",
+      "start": 47.782,
+      "end": 48.062,
+      "prob": 0.962
+    },
+    {
+      "w": "le",
+      "start": 48.062,
+      "end": 48.322,
+      "prob": 0.982
+    },
+    {
+      "w": "compras",
+      "start": 48.322,
+      "end": 48.522,
+      "prob": 0.989
+    },
+    {
+      "w": "cada",
+      "start": 48.522,
+      "end": 48.802,
+      "prob": 0.997
+    },
+    {
+      "w": "cosa.",
+      "start": 48.802,
+      "end": 49.242,
+      "prob": 0.998
+    },
+    {
+      "w": "Lo",
+      "start": 49.442,
+      "end": 49.622,
+      "prob": 0.989
+    },
+    {
+      "w": "haces",
+      "start": 49.622,
+      "end": 50.022,
+      "prob": 0.998
+    },
+    {
+      "w": "como",
+      "start": 50.022,
+      "end": 50.362,
+      "prob": 0.986
+    },
+    {
+      "w": "siempre.",
+      "start": 50.362,
+      "end": 50.862,
+      "prob": 1.0
+    },
+    {
+      "w": "Ahora,",
+      "start": 50.862,
+      "end": 51.502,
+      "prob": 0.462
+    },
+    {
+      "w": "¿qué",
+      "start": 51.562,
+      "end": 51.702,
+      "prob": 0.872
+    },
+    {
+      "w": "pasaría",
+      "start": 51.702,
+      "end": 52.142,
+      "prob": 0.979
+    },
+    {
+      "w": "si",
+      "start": 52.142,
+      "end": 52.862,
+      "prob": 0.974
+    },
+    {
+      "w": "en",
+      "start": 52.862,
+      "end": 52.982,
+      "prob": 0.972
+    },
+    {
+      "w": "la",
+      "start": 52.982,
+      "end": 53.062,
+      "prob": 0.997
+    },
+    {
+      "w": "mitad",
+      "start": 53.062,
+      "end": 53.242,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 53.242,
+      "end": 53.402,
+      "prob": 0.997
+    },
+    {
+      "w": "los",
+      "start": 53.402,
+      "end": 53.522,
+      "prob": 0.991
+    },
+    {
+      "w": "casos",
+      "start": 53.522,
+      "end": 53.762,
+      "prob": 0.998
+    },
+    {
+      "w": "hay",
+      "start": 53.762,
+      "end": 54.162,
+      "prob": 0.972
+    },
+    {
+      "w": "una",
+      "start": 54.162,
+      "end": 54.282,
+      "prob": 0.993
+    },
+    {
+      "w": "opción",
+      "start": 54.282,
+      "end": 54.542,
+      "prob": 0.997
+    },
+    {
+      "w": "mejor?",
+      "start": 54.542,
+      "end": 54.902,
+      "prob": 0.998
+    },
+    {
+      "w": "Deja",
+      "start": 55.102,
+      "end": 55.382,
+      "prob": 0.929
+    },
+    {
+      "w": "que",
+      "start": 55.382,
+      "end": 55.522,
+      "prob": 0.966
+    },
+    {
+      "w": "la",
+      "start": 55.522,
+      "end": 55.622,
+      "prob": 0.94
+    },
+    {
+      "w": "IA",
+      "start": 55.622,
+      "end": 55.782,
+      "prob": 0.332
+    },
+    {
+      "w": "te",
+      "start": 55.782,
+      "end": 55.942,
+      "prob": 0.953
+    },
+    {
+      "w": "sugiera.",
+      "start": 55.942,
+      "end": 56.362,
+      "prob": 0.837
+    },
+    {
+      "w": "Tú",
+      "start": 56.522,
+      "end": 56.702,
+      "prob": 0.933
+    },
+    {
+      "w": "decides.",
+      "start": 56.702,
+      "end": 56.982,
+      "prob": 0.92
+    },
+    {
+      "w": "Y",
+      "start": 57.182,
+      "end": 57.302,
+      "prob": 0.979
+    },
+    {
+      "w": "si",
+      "start": 57.302,
+      "end": 57.462,
+      "prob": 0.976
+    },
+    {
+      "w": "todavía",
+      "start": 57.462,
+      "end": 57.642,
+      "prob": 0.991
+    },
+    {
+      "w": "no",
+      "start": 57.642,
+      "end": 57.802,
+      "prob": 0.999
+    },
+    {
+      "w": "sabes",
+      "start": 57.802,
+      "end": 57.962,
+      "prob": 0.994
+    },
+    {
+      "w": "cómo",
+      "start": 57.962,
+      "end": 58.182,
+      "prob": 0.974
+    },
+    {
+      "w": "implementar IA",
+      "start": 58.182,
+      "end": 58.662,
+      "prob": 0.656
+    },
+    {
+      "w": "en",
+      "start": 58.662,
+      "end": 58.802,
+      "prob": 0.994
+    },
+    {
+      "w": "tu",
+      "start": 58.802,
+      "end": 58.902,
+      "prob": 0.996
+    },
+    {
+      "w": "negocio,",
+      "start": 58.902,
+      "end": 59.562,
+      "prob": 0.999
+    },
+    {
+      "w": "esta",
+      "start": 59.762,
+      "end": 59.862,
+      "prob": 0.966
+    },
+    {
+      "w": "cuenta",
+      "start": 59.862,
+      "end": 60.182,
+      "prob": 0.997
+    },
+    {
+      "w": "es",
+      "start": 60.182,
+      "end": 60.702,
+      "prob": 0.997
+    },
+    {
+      "w": "para",
+      "start": 60.702,
+      "end": 60.862,
+      "prob": 0.999
+    },
+    {
+      "w": "ti.",
+      "start": 60.862,
+      "end": 61.022,
+      "prob": 0.95
+    }
+  ],
+  "subs": [
+    {
+      "start": 0.08,
+      "end": 1.5,
+      "words": [
+        {
+          "w": "Alaska",
+          "key": true,
+          "start": 0.08
+        },
+        {
+          "w": "Airlines",
+          "key": true,
+          "start": 0.9
+        },
+        {
+          "w": "dejó",
+          "key": false,
+          "start": 1.22
+        }
+      ]
+    },
+    {
+      "start": 1.5,
+      "end": 2.34,
+      "words": [
+        {
+          "w": "que",
+          "key": false,
+          "start": 1.5
+        },
+        {
+          "w": "una",
+          "key": false,
+          "start": 1.64
+        },
+        {
+          "w": "IA",
+          "key": true,
+          "start": 1.76
+        },
+        {
+          "w": "sugiriera",
+          "key": false,
+          "start": 1.94
+        }
+      ]
+    },
+    {
+      "start": 2.34,
+      "end": 3.14,
+      "words": [
+        {
+          "w": "las",
+          "key": false,
+          "start": 2.34
+        },
+        {
+          "w": "rutas",
+          "key": true,
+          "start": 2.52
+        },
+        {
+          "w": "de",
+          "key": false,
+          "start": 2.68
+        },
+        {
+          "w": "sus",
+          "key": false,
+          "start": 2.8
+        },
+        {
+          "w": "vuelos",
+          "key": false,
+          "start": 2.92
+        }
+      ]
+    },
+    {
+      "start": 3.14,
+      "end": 4.96,
+      "words": [
+        {
+          "w": "y",
+          "key": false,
+          "start": 3.14
+        },
+        {
+          "w": "se",
+          "key": false,
+          "start": 3.36
+        },
+        {
+          "w": "ahorró",
+          "key": false,
+          "start": 3.52
+        },
+        {
+          "w": "1.2",
+          "key": true,
+          "start": 3.82
+        },
+        {
+          "w": "millones",
+          "key": true,
+          "start": 4.62
+        }
+      ]
+    },
+    {
+      "start": 4.96,
+      "end": 5.58,
+      "words": [
+        {
+          "w": "de",
+          "key": false,
+          "start": 4.96
+        },
+        {
+          "w": "galones",
+          "key": true,
+          "start": 5.16
+        }
+      ]
+    },
+    {
+      "start": 5.58,
+      "end": 6.38,
+      "words": [
+        {
+          "w": "de",
+          "key": false,
+          "start": 5.58
+        },
+        {
+          "w": "combustible",
+          "key": false,
+          "start": 5.84
+        }
+      ]
+    },
+    {
+      "start": 6.38,
+      "end": 7.26,
+      "words": [
+        {
+          "w": "en",
+          "key": false,
+          "start": 6.38
+        },
+        {
+          "w": "un",
+          "key": false,
+          "start": 6.64
+        },
+        {
+          "w": "año",
+          "key": true,
+          "start": 6.8
+        }
+      ]
+    },
+    {
+      "start": 7.26,
+      "end": 8.1,
+      "words": [
+        {
+          "w": "Antes",
+          "key": false,
+          "start": 7.26
+        },
+        {
+          "w": "de",
+          "key": false,
+          "start": 7.46
+        },
+        {
+          "w": "cada",
+          "key": false,
+          "start": 7.66
+        },
+        {
+          "w": "vuelo",
+          "key": true,
+          "start": 7.8
+        }
+      ]
+    },
+    {
+      "start": 8.1,
+      "end": 9.46,
+      "words": [
+        {
+          "w": "alguien",
+          "key": false,
+          "start": 8.1
+        },
+        {
+          "w": "decide",
+          "key": true,
+          "start": 8.32
+        },
+        {
+          "w": "la",
+          "key": false,
+          "start": 8.6
+        },
+        {
+          "w": "ruta",
+          "key": false,
+          "start": 8.86
+        }
+      ]
+    },
+    {
+      "start": 9.46,
+      "end": 10.14,
+      "words": [
+        {
+          "w": "por",
+          "key": false,
+          "start": 9.46
+        },
+        {
+          "w": "dónde",
+          "key": true,
+          "start": 9.54
+        },
+        {
+          "w": "ir",
+          "key": false,
+          "start": 9.74
+        }
+      ]
+    },
+    {
+      "start": 10.14,
+      "end": 10.84,
+      "words": [
+        {
+          "w": "a",
+          "key": false,
+          "start": 10.14
+        },
+        {
+          "w": "qué",
+          "key": false,
+          "start": 10.26
+        },
+        {
+          "w": "altura",
+          "key": true,
+          "start": 10.34
+        }
+      ]
+    },
+    {
+      "start": 10.84,
+      "end": 11.3,
+      "words": [
+        {
+          "w": "cómo",
+          "key": false,
+          "start": 10.84
+        },
+        {
+          "w": "esquivar",
+          "key": true,
+          "start": 11.02
+        }
+      ]
+    },
+    {
+      "start": 11.3,
+      "end": 12.1,
+      "words": [
+        {
+          "w": "el",
+          "key": false,
+          "start": 11.3
+        },
+        {
+          "w": "mal",
+          "key": false,
+          "start": 11.42
+        },
+        {
+          "w": "clima",
+          "key": true,
+          "start": 11.6
+        }
+      ]
+    },
+    {
+      "start": 12.1,
+      "end": 12.82,
+      "words": [
+        {
+          "w": "pero",
+          "key": false,
+          "start": 12.1
+        },
+        {
+          "w": "el",
+          "key": false,
+          "start": 12.28
+        },
+        {
+          "w": "viento",
+          "key": true,
+          "start": 12.42
+        }
+      ]
+    },
+    {
+      "start": 12.82,
+      "end": 13.32,
+      "words": [
+        {
+          "w": "la",
+          "key": false,
+          "start": 12.82
+        },
+        {
+          "w": "turbulencia",
+          "key": true,
+          "start": 12.96
+        }
+      ]
+    },
+    {
+      "start": 13.32,
+      "end": 14.06,
+      "words": [
+        {
+          "w": "y",
+          "key": false,
+          "start": 13.32
+        },
+        {
+          "w": "el",
+          "key": false,
+          "start": 13.5
+        },
+        {
+          "w": "tráfico",
+          "key": true,
+          "start": 13.62
+        }
+      ]
+    },
+    {
+      "start": 14.06,
+      "end": 15.356,
+      "words": [
+        {
+          "w": "cambian",
+          "key": true,
+          "start": 14.06
+        },
+        {
+          "w": "todo",
+          "key": false,
+          "start": 14.48
+        },
+        {
+          "w": "el",
+          "key": false,
+          "start": 14.76
+        },
+        {
+          "w": "tiempo",
+          "key": false,
+          "start": 14.92
+        }
+      ]
+    },
+    {
+      "start": 15.356,
+      "end": 16.196,
+      "words": [
+        {
+          "w": "No",
+          "key": false,
+          "start": 15.356
+        },
+        {
+          "w": "hay",
+          "key": false,
+          "start": 15.436
+        },
+        {
+          "w": "ninguna",
+          "key": true,
+          "start": 15.636
+        },
+        {
+          "w": "persona",
+          "key": false,
+          "start": 15.896
+        }
+      ]
+    },
+    {
+      "start": 16.196,
+      "end": 17.236,
+      "words": [
+        {
+          "w": "que",
+          "key": false,
+          "start": 16.196
+        },
+        {
+          "w": "pueda",
+          "key": false,
+          "start": 16.376
+        },
+        {
+          "w": "ver",
+          "key": false,
+          "start": 16.476
+        },
+        {
+          "w": "todo",
+          "key": true,
+          "start": 16.716
+        },
+        {
+          "w": "eso",
+          "key": false,
+          "start": 16.956
+        }
+      ]
+    },
+    {
+      "start": 17.236,
+      "end": 18.303,
+      "words": [
+        {
+          "w": "al",
+          "key": false,
+          "start": 17.236
+        },
+        {
+          "w": "mismo",
+          "key": true,
+          "start": 17.576
+        },
+        {
+          "w": "tiempo",
+          "key": true,
+          "start": 17.816
+        }
+      ]
+    },
+    {
+      "start": 18.303,
+      "end": 19.063,
+      "words": [
+        {
+          "w": "Entonces",
+          "key": false,
+          "start": 18.303
+        },
+        {
+          "w": "usaron",
+          "key": false,
+          "start": 18.703
+        }
+      ]
+    },
+    {
+      "start": 19.063,
+      "end": 19.423,
+      "words": [
+        {
+          "w": "un",
+          "key": false,
+          "start": 19.063
+        },
+        {
+          "w": "sistema",
+          "key": true,
+          "start": 19.203
+        }
+      ]
+    },
+    {
+      "start": 19.423,
+      "end": 20.643,
+      "words": [
+        {
+          "w": "que",
+          "key": false,
+          "start": 19.423
+        },
+        {
+          "w": "se",
+          "key": false,
+          "start": 19.603
+        },
+        {
+          "w": "llama",
+          "key": false,
+          "start": 19.703
+        },
+        {
+          "w": "Flyways",
+          "key": true,
+          "start": 19.843
+        }
+      ]
+    },
+    {
+      "start": 20.643,
+      "end": 21.743,
+      "words": [
+        {
+          "w": "Lee",
+          "key": false,
+          "start": 20.643
+        },
+        {
+          "w": "el",
+          "key": false,
+          "start": 20.883
+        },
+        {
+          "w": "clima",
+          "key": true,
+          "start": 21.043
+        }
+      ]
+    },
+    {
+      "start": 21.743,
+      "end": 22.563,
+      "words": [
+        {
+          "w": "los",
+          "key": false,
+          "start": 21.743
+        },
+        {
+          "w": "vientos",
+          "key": true,
+          "start": 21.943
+        }
+      ]
+    },
+    {
+      "start": 22.563,
+      "end": 23.203,
+      "words": [
+        {
+          "w": "la",
+          "key": false,
+          "start": 22.563
+        },
+        {
+          "w": "turbulencia",
+          "key": true,
+          "start": 22.743
+        }
+      ]
+    },
+    {
+      "start": 23.203,
+      "end": 24.263,
+      "words": [
+        {
+          "w": "y",
+          "key": false,
+          "start": 23.203
+        },
+        {
+          "w": "el",
+          "key": false,
+          "start": 23.483
+        },
+        {
+          "w": "tráfico",
+          "key": true,
+          "start": 23.703
+        }
+      ]
+    },
+    {
+      "start": 24.263,
+      "end": 24.943,
+      "words": [
+        {
+          "w": "y",
+          "key": false,
+          "start": 24.263
+        },
+        {
+          "w": "le",
+          "key": false,
+          "start": 24.423
+        },
+        {
+          "w": "sugiere",
+          "key": true,
+          "start": 24.623
+        }
+      ]
+    },
+    {
+      "start": 24.943,
+      "end": 25.803,
+      "words": [
+        {
+          "w": "al",
+          "key": false,
+          "start": 24.943
+        },
+        {
+          "w": "despachador",
+          "key": true,
+          "start": 25.183
+        }
+      ]
+    },
+    {
+      "start": 25.803,
+      "end": 27.001,
+      "words": [
+        {
+          "w": "una",
+          "key": false,
+          "start": 25.803
+        },
+        {
+          "w": "ruta",
+          "key": false,
+          "start": 26.163
+        },
+        {
+          "w": "mejor",
+          "key": true,
+          "start": 26.463
+        }
+      ]
+    },
+    {
+      "start": 27.001,
+      "end": 28.581,
+      "words": [
+        {
+          "w": "Y",
+          "key": false,
+          "start": 27.001
+        },
+        {
+          "w": "aquí",
+          "key": false,
+          "start": 27.481
+        },
+        {
+          "w": "está",
+          "key": false,
+          "start": 27.681
+        },
+        {
+          "w": "el",
+          "key": false,
+          "start": 27.881
+        },
+        {
+          "w": "dato",
+          "key": true,
+          "start": 28.061
+        }
+      ]
+    },
+    {
+      "start": 28.581,
+      "end": 29.621,
+      "words": [
+        {
+          "w": "Encontró",
+          "key": false,
+          "start": 28.581
+        },
+        {
+          "w": "una",
+          "key": false,
+          "start": 28.841
+        },
+        {
+          "w": "ruta",
+          "key": false,
+          "start": 29.041
+        },
+        {
+          "w": "mejor",
+          "key": true,
+          "start": 29.301
+        }
+      ]
+    },
+    {
+      "start": 29.621,
+      "end": 32.481,
+      "words": [
+        {
+          "w": "en",
+          "key": false,
+          "start": 29.621
+        },
+        {
+          "w": "55%",
+          "key": true,
+          "start": 29.941
+        },
+        {
+          "w": "de",
+          "key": false,
+          "start": 31.141
+        },
+        {
+          "w": "los",
+          "key": false,
+          "start": 31.361
+        },
+        {
+          "w": "vuelos",
+          "key": false,
+          "start": 31.581
+        }
+      ]
+    },
+    {
+      "start": 32.481,
+      "end": 32.901,
+      "words": [
+        {
+          "w": "Y",
+          "key": false,
+          "start": 32.481
+        },
+        {
+          "w": "a",
+          "key": false,
+          "start": 32.561
+        },
+        {
+          "w": "mí",
+          "key": false,
+          "start": 32.621
+        },
+        {
+          "w": "esto",
+          "key": false,
+          "start": 32.721
+        },
+        {
+          "w": "es",
+          "key": false,
+          "start": 32.901
+        }
+      ]
+    },
+    {
+      "start": 32.901,
+      "end": 33.361,
+      "words": [
+        {
+          "w": "lo",
+          "key": false,
+          "start": 32.901
+        },
+        {
+          "w": "que",
+          "key": false,
+          "start": 33.061
+        },
+        {
+          "w": "me",
+          "key": false,
+          "start": 33.121
+        },
+        {
+          "w": "voló",
+          "key": true,
+          "start": 33.241
+        }
+      ]
+    },
+    {
+      "start": 33.361,
+      "end": 34.061,
+      "words": [
+        {
+          "w": "la",
+          "key": false,
+          "start": 33.361
+        },
+        {
+          "w": "cabeza",
+          "key": true,
+          "start": 33.561
+        }
+      ]
+    },
+    {
+      "start": 34.061,
+      "end": 35.141,
+      "words": [
+        {
+          "w": "La",
+          "key": false,
+          "start": 34.061
+        },
+        {
+          "w": "IA",
+          "key": true,
+          "start": 34.141
+        },
+        {
+          "w": "no",
+          "key": false,
+          "start": 34.281
+        },
+        {
+          "w": "vuela",
+          "key": false,
+          "start": 34.421
+        },
+        {
+          "w": "el",
+          "key": false,
+          "start": 34.621
+        },
+        {
+          "w": "avión",
+          "key": false,
+          "start": 34.861
+        }
+      ]
+    },
+    {
+      "start": 35.141,
+      "end": 36.321,
+      "words": [
+        {
+          "w": "ni",
+          "key": false,
+          "start": 35.141
+        },
+        {
+          "w": "decide",
+          "key": false,
+          "start": 35.521
+        },
+        {
+          "w": "sola",
+          "key": true,
+          "start": 35.761
+        }
+      ]
+    },
+    {
+      "start": 36.321,
+      "end": 37.021,
+      "words": [
+        {
+          "w": "sugiere",
+          "key": true,
+          "start": 36.321
+        }
+      ]
+    },
+    {
+      "start": 37.021,
+      "end": 38.401,
+      "words": [
+        {
+          "w": "El",
+          "key": false,
+          "start": 37.021
+        },
+        {
+          "w": "despachador",
+          "key": false,
+          "start": 37.201
+        },
+        {
+          "w": "decide",
+          "key": true,
+          "start": 37.781
+        }
+      ]
+    },
+    {
+      "start": 38.401,
+      "end": 38.761,
+      "words": [
+        {
+          "w": "En",
+          "key": false,
+          "start": 38.401
+        },
+        {
+          "w": "la",
+          "key": false,
+          "start": 38.481
+        },
+        {
+          "w": "mitad",
+          "key": true,
+          "start": 38.621
+        }
+      ]
+    },
+    {
+      "start": 38.761,
+      "end": 39.661,
+      "words": [
+        {
+          "w": "de",
+          "key": false,
+          "start": 38.761
+        },
+        {
+          "w": "los",
+          "key": false,
+          "start": 38.921
+        },
+        {
+          "w": "vuelos",
+          "key": true,
+          "start": 39.081
+        },
+        {
+          "w": "había",
+          "key": false,
+          "start": 39.481
+        }
+      ]
+    },
+    {
+      "start": 39.661,
+      "end": 40.381,
+      "words": [
+        {
+          "w": "una",
+          "key": false,
+          "start": 39.661
+        },
+        {
+          "w": "opción",
+          "key": true,
+          "start": 39.861
+        },
+        {
+          "w": "mejor",
+          "key": true,
+          "start": 40.081
+        }
+      ]
+    },
+    {
+      "start": 40.381,
+      "end": 42.122,
+      "words": [
+        {
+          "w": "que",
+          "key": false,
+          "start": 40.381
+        },
+        {
+          "w": "nadie",
+          "key": true,
+          "start": 40.621
+        },
+        {
+          "w": "estaba",
+          "key": false,
+          "start": 41.261
+        },
+        {
+          "w": "viendo",
+          "key": false,
+          "start": 41.581
+        }
+      ]
+    },
+    {
+      "start": 42.122,
+      "end": 42.742,
+      "words": [
+        {
+          "w": "Ahora",
+          "key": false,
+          "start": 42.122
+        },
+        {
+          "w": "piensa",
+          "key": true,
+          "start": 42.402
+        }
+      ]
+    },
+    {
+      "start": 42.742,
+      "end": 43.542,
+      "words": [
+        {
+          "w": "en",
+          "key": false,
+          "start": 42.742
+        },
+        {
+          "w": "tu",
+          "key": false,
+          "start": 42.882
+        },
+        {
+          "w": "negocio",
+          "key": true,
+          "start": 42.982
+        }
+      ]
+    },
+    {
+      "start": 43.542,
+      "end": 45.482,
+      "words": [
+        {
+          "w": "La",
+          "key": false,
+          "start": 43.542
+        },
+        {
+          "w": "ruta,",
+          "key": false,
+          "start": 43.822
+        },
+        {
+          "w": "los",
+          "key": false,
+          "start": 44.422
+        },
+        {
+          "w": "repartidores",
+          "key": true,
+          "start": 44.542
+        }
+      ]
+    },
+    {
+      "start": 45.482,
+      "end": 46.442,
+      "words": [
+        {
+          "w": "el",
+          "key": false,
+          "start": 45.482
+        },
+        {
+          "w": "orden",
+          "key": false,
+          "start": 45.622
+        },
+        {
+          "w": "de",
+          "key": false,
+          "start": 45.782
+        },
+        {
+          "w": "las",
+          "key": false,
+          "start": 45.982
+        },
+        {
+          "w": "visitas",
+          "key": true,
+          "start": 46.182
+        }
+      ]
+    },
+    {
+      "start": 46.442,
+      "end": 47.562,
+      "words": [
+        {
+          "w": "de",
+          "key": false,
+          "start": 46.442
+        },
+        {
+          "w": "tus",
+          "key": false,
+          "start": 46.582
+        },
+        {
+          "w": "vendedores",
+          "key": true,
+          "start": 46.682
+        }
+      ]
+    },
+    {
+      "start": 47.562,
+      "end": 48.062,
+      "words": [
+        {
+          "w": "a",
+          "key": false,
+          "start": 47.562
+        },
+        {
+          "w": "qué",
+          "key": false,
+          "start": 47.662
+        },
+        {
+          "w": "proveedor",
+          "key": true,
+          "start": 47.782
+        }
+      ]
+    },
+    {
+      "start": 48.062,
+      "end": 49.442,
+      "words": [
+        {
+          "w": "le",
+          "key": false,
+          "start": 48.062
+        },
+        {
+          "w": "compras",
+          "key": true,
+          "start": 48.322
+        },
+        {
+          "w": "cada",
+          "key": false,
+          "start": 48.522
+        },
+        {
+          "w": "cosa",
+          "key": false,
+          "start": 48.802
+        }
+      ]
+    },
+    {
+      "start": 49.442,
+      "end": 50.862,
+      "words": [
+        {
+          "w": "Lo",
+          "key": false,
+          "start": 49.442
+        },
+        {
+          "w": "haces",
+          "key": false,
+          "start": 49.622
+        },
+        {
+          "w": "como",
+          "key": false,
+          "start": 50.022
+        },
+        {
+          "w": "siempre",
+          "key": true,
+          "start": 50.362
+        }
+      ]
+    },
+    {
+      "start": 50.862,
+      "end": 52.142,
+      "words": [
+        {
+          "w": "Ahora,",
+          "key": false,
+          "start": 50.862
+        },
+        {
+          "w": "¿qué",
+          "key": false,
+          "start": 51.562
+        },
+        {
+          "w": "pasaría",
+          "key": true,
+          "start": 51.702
+        }
+      ]
+    },
+    {
+      "start": 52.142,
+      "end": 53.242,
+      "words": [
+        {
+          "w": "si",
+          "key": false,
+          "start": 52.142
+        },
+        {
+          "w": "en",
+          "key": false,
+          "start": 52.862
+        },
+        {
+          "w": "la",
+          "key": false,
+          "start": 52.982
+        },
+        {
+          "w": "mitad",
+          "key": true,
+          "start": 53.062
+        }
+      ]
+    },
+    {
+      "start": 53.242,
+      "end": 53.762,
+      "words": [
+        {
+          "w": "de",
+          "key": false,
+          "start": 53.242
+        },
+        {
+          "w": "los",
+          "key": false,
+          "start": 53.402
+        },
+        {
+          "w": "casos",
+          "key": true,
+          "start": 53.522
+        }
+      ]
+    },
+    {
+      "start": 53.762,
+      "end": 55.102,
+      "words": [
+        {
+          "w": "hay",
+          "key": false,
+          "start": 53.762
+        },
+        {
+          "w": "una",
+          "key": false,
+          "start": 54.162
+        },
+        {
+          "w": "opción",
+          "key": true,
+          "start": 54.282
+        },
+        {
+          "w": "mejor?",
+          "key": true,
+          "start": 54.542
+        }
+      ]
+    },
+    {
+      "start": 55.102,
+      "end": 55.782,
+      "words": [
+        {
+          "w": "Deja",
+          "key": false,
+          "start": 55.102
+        },
+        {
+          "w": "que",
+          "key": false,
+          "start": 55.382
+        },
+        {
+          "w": "la",
+          "key": false,
+          "start": 55.522
+        },
+        {
+          "w": "IA",
+          "key": true,
+          "start": 55.622
+        }
+      ]
+    },
+    {
+      "start": 55.782,
+      "end": 56.522,
+      "words": [
+        {
+          "w": "te",
+          "key": false,
+          "start": 55.782
+        },
+        {
+          "w": "sugiera",
+          "key": true,
+          "start": 55.942
+        }
+      ]
+    },
+    {
+      "start": 56.522,
+      "end": 57.182,
+      "words": [
+        {
+          "w": "Tú",
+          "key": false,
+          "start": 56.522
+        },
+        {
+          "w": "decides",
+          "key": true,
+          "start": 56.702
+        }
+      ]
+    },
+    {
+      "start": 57.182,
+      "end": 57.962,
+      "words": [
+        {
+          "w": "Y",
+          "key": false,
+          "start": 57.182
+        },
+        {
+          "w": "si",
+          "key": false,
+          "start": 57.302
+        },
+        {
+          "w": "todavía",
+          "key": false,
+          "start": 57.462
+        },
+        {
+          "w": "no",
+          "key": false,
+          "start": 57.642
+        },
+        {
+          "w": "sabes",
+          "key": false,
+          "start": 57.802
+        }
+      ]
+    },
+    {
+      "start": 57.962,
+      "end": 58.662,
+      "words": [
+        {
+          "w": "cómo",
+          "key": false,
+          "start": 57.962
+        },
+        {
+          "w": "implementar",
+          "key": false,
+          "start": 58.182
+        },
+        {
+          "w": "IA",
+          "key": true,
+          "start": 58.182
+        }
+      ]
+    },
+    {
+      "start": 58.662,
+      "end": 59.762,
+      "words": [
+        {
+          "w": "en",
+          "key": false,
+          "start": 58.662
+        },
+        {
+          "w": "tu",
+          "key": false,
+          "start": 58.802
+        },
+        {
+          "w": "negocio",
+          "key": true,
+          "start": 58.902
+        }
+      ]
+    },
+    {
+      "start": 59.762,
+      "end": 61.2,
+      "words": [
+        {
+          "w": "esta",
+          "key": false,
+          "start": 59.762
+        },
+        {
+          "w": "cuenta",
+          "key": true,
+          "start": 59.862
+        },
+        {
+          "w": "es",
+          "key": false,
+          "start": 60.182
+        },
+        {
+          "w": "para",
+          "key": false,
+          "start": 60.702
+        },
+        {
+          "w": "ti",
+          "key": false,
+          "start": 60.862
+        }
+      ]
+    }
+  ]
+}
