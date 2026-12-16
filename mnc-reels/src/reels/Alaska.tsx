@@ -73,21 +73,21 @@ const Caja: React.FC<{ children: React.ReactNode; style?: React.CSSProperties; f
 );
 
 const Foto: React.FC<{ src: string; z?: [number, number]; foco?: [number, number]; dur: number }> = ({ src, z = [1.02, 1.12], foco = [50, 50], dur }) => {
-  const { t } = useT();
-  const s = lin(t, 0, dur, z[0], z[1]);
+  void z;
+  void dur;
   return (
     <Img
       src={staticFile(R + src)}
-      style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", transform: `scale(${s})`, transformOrigin: `${foco[0]}% ${foco[1]}%` }}
+      style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: `${foco[0]}% ${foco[1]}%` }}
     />
   );
 };
 
 const Clip: React.FC<{ src: string; desde?: number; dur: number; foco?: [number, number] }> = ({ src, desde = 0, dur, foco = [50, 50] }) => {
-  const { t, fps } = useT();
-  const s = lin(t, 0, dur, 1.0, 1.06);
+  const { fps } = useT();
+  void dur;
   return (
-    <div style={{ position: "absolute", inset: 0, transform: `scale(${s})` }}>
+    <div style={{ position: "absolute", inset: 0 }}>
       <OffthreadVideo
         src={staticFile(R + src)}
         muted
@@ -624,12 +624,13 @@ export const Alaska: React.FC<{ reel: ReelData }> = ({ reel }) => {
       render: (d) => <Mapa dur={d} rutaRecta={-5} viento={0.3} tormenta={0.85} trafico={1.5} caos={2.0} />,
     },
     {
-      id: "T2_B4_nadie_ve_todo", start: 15.3, end: 18.25, fuente: FUENTE_FOTO,
+      id: "T2_B4_nadie_ve_todo", start: 15.3, end: 18.25,
       render: (d) => (
-        <Caja>
-          <Foto src="noc2.jpg" dur={d} z={[1.04, 1.16]} foco={[40, 40]} />
-          <Etiqueta en={0.5} tono="negro" style={{ left: 26, bottom: 26 }}>Demasiado al mismo tiempo</Etiqueta>
-        </Caja>
+        <>
+          <Mapa dur={d} rutaRecta={-5} viento={0} tormenta={0} trafico={0} caos={0} capasDesde />
+          <Etiqueta en={0.3} size={42} style={{ left: 30, top: 26 }}>Nadie puede verlo todo</Etiqueta>
+          <Etiqueta en={1.9} tono="negro" size={36} style={{ right: 30, bottom: 26 }}>al mismo tiempo</Etiqueta>
+        </>
       ),
     },
 
@@ -814,7 +815,8 @@ const RutaSobreFoto: React.FC<{ dur: number }> = ({ dur }) => {
 
 const Titular: React.FC<{ dur: number }> = ({ dur }) => {
   const { t } = useT();
-  const z = lin(t, 0, dur, 1.0, 1.06);
+  void dur;
+  const z = 1;
   const subr = lin(t, 0.6, 1.3, 0, 1, theme.ease.out);
   return (
     <Caja style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 26 }}>
