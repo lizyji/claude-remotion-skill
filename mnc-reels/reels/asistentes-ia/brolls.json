@@ -1,0 +1,18 @@
+[
+  {"id": "T1_B1_gancho-pantalla-de-Manuel", "start": 0, "end": 4.4},
+  {"id": "T2_B2_logos-grokbot-muse-claudeduet", "start": 4.4, "end": 9.32, "panel": true},
+  {"id": "T2_B3_diferente-a-un-chat", "start": 9.32, "end": 12.12, "panel": true},
+  {"id": "T2_B3b_que-es-y-valor_foto-claude-duet", "start": 12.12, "end": 15.433, "panel": true},
+  {"id": "T3_B4-B6_pantalla-de-Manuel_ayudantes", "start": 15.433, "end": 25.0},
+  {"id": "T3_B7_te-contacta_foto-muse", "start": 25.0, "end": 28.233, "panel": true},
+  {"id": "T4_B8-B9_grokbot-lista-y-grupo_difuminado", "start": 28.233, "end": 34.567},
+  {"id": "T4_B10_jefe-especialistas", "start": 34.567, "end": 41.67, "panel": true},
+  {"id": "T4_B10b_tu-solo-miras", "start": 41.67, "end": 44.633, "panel": true},
+  {"id": "T5_B11-B12_pantalla-de-Manuel_6-componentes", "start": 44.633, "end": 55.133},
+  {"id": "T5_B13_skills", "start": 55.133, "end": 59.4, "panel": true},
+  {"id": "T5_B14-B16_pantalla-de-Manuel_rutinas-integraciones-permisos", "start": 59.4, "end": 75.267},
+  {"id": "T6_B17_ideas-ponle-pausa", "start": 75.267, "end": 80.8},
+  {"id": "T6_B18_bot-templates", "start": 80.8, "end": 89.067},
+  {"id": "T7_B19a_resumen-6-ingredientes", "start": 89.067, "end": 93.4, "panel": true},
+  {"id": "T7_B19_cual-armarias-primero", "start": 93.4, "end": 96.0}
+]
