@@ -1,0 +1,1753 @@
+{
+  "broll": [],
+  "golpes": [],
+  "pasos": [],
+  "sfx": [],
+  "slug": "worldwide-express",
+  "duracion": 44.3,
+  "manuel": "reels/worldwide-express/manuel.mp4",
+  "cortes": [
+    36.398
+  ],
+  "palabras": [
+    {
+      "w": "Worldwide",
+      "start": 0.0,
+      "end": 0.68,
+      "prob": 1.0
+    },
+    {
+      "w": "Express",
+      "start": 0.68,
+      "end": 1.04,
+      "prob": 0.999
+    },
+    {
+      "w": "tenía",
+      "start": 1.04,
+      "end": 1.46,
+      "prob": 0.995
+    },
+    {
+      "w": "15",
+      "start": 1.46,
+      "end": 1.82,
+      "prob": 0.967
+    },
+    {
+      "w": "millones",
+      "start": 1.82,
+      "end": 2.18,
+      "prob": 0.998
+    },
+    {
+      "w": "de",
+      "start": 2.18,
+      "end": 2.5,
+      "prob": 0.999
+    },
+    {
+      "w": "dólares",
+      "start": 2.5,
+      "end": 2.66,
+      "prob": 0.998
+    },
+    {
+      "w": "atorados,",
+      "start": 2.66,
+      "end": 3.22,
+      "prob": 0.996
+    },
+    {
+      "w": "no",
+      "start": 3.26,
+      "end": 3.5,
+      "prob": 0.999
+    },
+    {
+      "w": "en",
+      "start": 3.5,
+      "end": 3.62,
+      "prob": 1.0
+    },
+    {
+      "w": "ventas,",
+      "start": 3.62,
+      "end": 4.04,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 4.04,
+      "end": 4.2,
+      "prob": 1.0
+    },
+    {
+      "w": "facturas",
+      "start": 4.2,
+      "end": 4.58,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 4.58,
+      "end": 4.72,
+      "prob": 1.0
+    },
+    {
+      "w": "se",
+      "start": 4.72,
+      "end": 4.84,
+      "prob": 1.0
+    },
+    {
+      "w": "trababan",
+      "start": 4.84,
+      "end": 5.3,
+      "prob": 0.996
+    },
+    {
+      "w": "y",
+      "start": 5.3,
+      "end": 5.52,
+      "prob": 0.999
+    },
+    {
+      "w": "no",
+      "start": 5.52,
+      "end": 5.74,
+      "prob": 1.0
+    },
+    {
+      "w": "se",
+      "start": 5.74,
+      "end": 5.9,
+      "prob": 1.0
+    },
+    {
+      "w": "podían",
+      "start": 5.9,
+      "end": 6.18,
+      "prob": 1.0
+    },
+    {
+      "w": "cerrar.",
+      "start": 6.18,
+      "end": 6.52,
+      "prob": 1.0
+    },
+    {
+      "w": "A",
+      "start": 6.86,
+      "end": 7.38,
+      "prob": 1.0
+    },
+    {
+      "w": "los",
+      "start": 7.38,
+      "end": 7.56,
+      "prob": 1.0
+    },
+    {
+      "w": "6",
+      "start": 7.56,
+      "end": 7.76,
+      "prob": 0.707
+    },
+    {
+      "w": "meses",
+      "start": 7.76,
+      "end": 8.02,
+      "prob": 1.0
+    },
+    {
+      "w": "lograron",
+      "start": 8.02,
+      "end": 8.48,
+      "prob": 0.996
+    },
+    {
+      "w": "bajarlo",
+      "start": 8.48,
+      "end": 8.8,
+      "prob": 0.998
+    },
+    {
+      "w": "a",
+      "start": 8.8,
+      "end": 8.88,
+      "prob": 1.0
+    },
+    {
+      "w": "4",
+      "start": 8.88,
+      "end": 9.06,
+      "prob": 0.996
+    },
+    {
+      "w": "millones,",
+      "start": 9.06,
+      "end": 9.4,
+      "prob": 0.999
+    },
+    {
+      "w": "un",
+      "start": 9.6,
+      "end": 9.78,
+      "prob": 1.0
+    },
+    {
+      "w": "75",
+      "start": 9.78,
+      "end": 10.26,
+      "prob": 1.0
+    },
+    {
+      "w": "%",
+      "start": 10.26,
+      "end": 10.94,
+      "prob": 0.999
+    },
+    {
+      "w": "menos.",
+      "start": 10.94,
+      "end": 11.4,
+      "prob": 1.0
+    },
+    {
+      "w": "Liberaron",
+      "start": 11.7,
+      "end": 12.22,
+      "prob": 1.0
+    },
+    {
+      "w": "10",
+      "start": 12.22,
+      "end": 12.4,
+      "prob": 1.0
+    },
+    {
+      "w": "millones",
+      "start": 12.4,
+      "end": 12.64,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 12.64,
+      "end": 12.9,
+      "prob": 1.0
+    },
+    {
+      "w": "caja",
+      "start": 12.9,
+      "end": 13.22,
+      "prob": 0.997
+    },
+    {
+      "w": "de",
+      "start": 13.22,
+      "end": 13.48,
+      "prob": 1.0
+    },
+    {
+      "w": "una",
+      "start": 13.48,
+      "end": 13.7,
+      "prob": 1.0
+    },
+    {
+      "w": "sola",
+      "start": 13.7,
+      "end": 13.96,
+      "prob": 1.0
+    },
+    {
+      "w": "vez.",
+      "start": 13.96,
+      "end": 14.16,
+      "prob": 1.0
+    },
+    {
+      "w": "Además,",
+      "start": 14.56,
+      "end": 15.08,
+      "prob": 1.0
+    },
+    {
+      "w": "más",
+      "start": 15.18,
+      "end": 15.44,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 15.44,
+      "end": 15.62,
+      "prob": 1.0
+    },
+    {
+      "w": "un",
+      "start": 15.62,
+      "end": 15.7,
+      "prob": 0.971
+    },
+    {
+      "w": "millón",
+      "start": 15.7,
+      "end": 16.02,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 16.02,
+      "end": 16.12,
+      "prob": 1.0
+    },
+    {
+      "w": "ahorro",
+      "start": 16.12,
+      "end": 16.58,
+      "prob": 1.0
+    },
+    {
+      "w": "al",
+      "start": 16.58,
+      "end": 16.76,
+      "prob": 1.0
+    },
+    {
+      "w": "año",
+      "start": 16.76,
+      "end": 17.04,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 17.04,
+      "end": 17.26,
+      "prob": 0.992
+    },
+    {
+      "w": "el",
+      "start": 17.26,
+      "end": 17.4,
+      "prob": 1.0
+    },
+    {
+      "w": "cobro",
+      "start": 17.4,
+      "end": 17.68,
+      "prob": 1.0
+    },
+    {
+      "w": "llegó",
+      "start": 17.68,
+      "end": 17.84,
+      "prob": 1.0
+    },
+    {
+      "w": "4",
+      "start": 17.84,
+      "end": 18.16,
+      "prob": 0.938
+    },
+    {
+      "w": "semanas",
+      "start": 18.16,
+      "end": 18.62,
+      "prob": 1.0
+    },
+    {
+      "w": "más",
+      "start": 18.62,
+      "end": 18.98,
+      "prob": 1.0
+    },
+    {
+      "w": "rápido.",
+      "start": 18.98,
+      "end": 19.34,
+      "prob": 1.0
+    },
+    {
+      "w": "¿Cómo",
+      "start": 19.66,
+      "end": 20.04,
+      "prob": 0.985
+    },
+    {
+      "w": "lo",
+      "start": 20.04,
+      "end": 20.12,
+      "prob": 1.0
+    },
+    {
+      "w": "hicieron?",
+      "start": 20.12,
+      "end": 20.38,
+      "prob": 1.0
+    },
+    {
+      "w": "Pusieron",
+      "start": 20.42,
+      "end": 20.74,
+      "prob": 0.999
+    },
+    {
+      "w": "agentes",
+      "start": 20.74,
+      "end": 21.18,
+      "prob": 0.872
+    },
+    {
+      "w": "de",
+      "start": 21.18,
+      "end": 21.32,
+      "prob": 0.999
+    },
+    {
+      "w": "IA",
+      "start": 21.32,
+      "end": 21.42,
+      "prob": 0.737
+    },
+    {
+      "w": "a",
+      "start": 21.42,
+      "end": 21.5,
+      "prob": 0.974
+    },
+    {
+      "w": "resolver",
+      "start": 21.5,
+      "end": 21.72,
+      "prob": 1.0
+    },
+    {
+      "w": "esas",
+      "start": 21.72,
+      "end": 21.98,
+      "prob": 1.0
+    },
+    {
+      "w": "excepciones,",
+      "start": 21.98,
+      "end": 22.5,
+      "prob": 1.0
+    },
+    {
+      "w": "esas",
+      "start": 22.58,
+      "end": 22.76,
+      "prob": 1.0
+    },
+    {
+      "w": "facturas",
+      "start": 22.76,
+      "end": 23.2,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 23.2,
+      "end": 23.34,
+      "prob": 1.0
+    },
+    {
+      "w": "se",
+      "start": 23.34,
+      "end": 23.42,
+      "prob": 1.0
+    },
+    {
+      "w": "atoran.",
+      "start": 23.42,
+      "end": 23.76,
+      "prob": 1.0
+    },
+    {
+      "w": "Al",
+      "start": 23.76,
+      "end": 24.6,
+      "prob": 0.859
+    },
+    {
+      "w": "inicio,",
+      "start": 24.6,
+      "end": 25.04,
+      "prob": 0.996
+    },
+    {
+      "w": "con",
+      "start": 25.06,
+      "end": 25.24,
+      "prob": 0.981
+    },
+    {
+      "w": "la",
+      "start": 25.24,
+      "end": 25.32,
+      "prob": 0.773
+    },
+    {
+      "w": "aprobación",
+      "start": 25.32,
+      "end": 25.7,
+      "prob": 0.996
+    },
+    {
+      "w": "de",
+      "start": 25.7,
+      "end": 25.84,
+      "prob": 0.997
+    },
+    {
+      "w": "una",
+      "start": 25.84,
+      "end": 25.92,
+      "prob": 0.988
+    },
+    {
+      "w": "persona,",
+      "start": 25.92,
+      "end": 26.22,
+      "prob": 0.997
+    },
+    {
+      "w": "llegaron",
+      "start": 26.42,
+      "end": 27.02,
+      "prob": 0.988
+    },
+    {
+      "w": "a",
+      "start": 27.02,
+      "end": 27.14,
+      "prob": 0.998
+    },
+    {
+      "w": "cerrar",
+      "start": 27.14,
+      "end": 27.46,
+      "prob": 0.991
+    },
+    {
+      "w": "unas",
+      "start": 27.46,
+      "end": 27.8,
+      "prob": 0.975
+    },
+    {
+      "w": "10,000",
+      "start": 27.8,
+      "end": 28.28,
+      "prob": 0.784
+    },
+    {
+      "w": "a",
+      "start": 28.28,
+      "end": 28.4,
+      "prob": 0.946
+    },
+    {
+      "w": "la",
+      "start": 28.4,
+      "end": 28.46,
+      "prob": 0.998
+    },
+    {
+      "w": "semana",
+      "start": 28.46,
+      "end": 28.76,
+      "prob": 0.999
+    },
+    {
+      "w": "con",
+      "start": 28.76,
+      "end": 28.98,
+      "prob": 0.976
+    },
+    {
+      "w": "menos",
+      "start": 28.98,
+      "end": 29.2,
+      "prob": 0.976
+    },
+    {
+      "w": "de",
+      "start": 29.2,
+      "end": 29.34,
+      "prob": 0.951
+    },
+    {
+      "w": "1",
+      "start": 29.34,
+      "end": 29.48,
+      "prob": 0.761
+    },
+    {
+      "w": "%",
+      "start": 29.48,
+      "end": 29.82,
+      "prob": 0.961
+    },
+    {
+      "w": "de",
+      "start": 29.82,
+      "end": 30.12,
+      "prob": 0.997
+    },
+    {
+      "w": "error.",
+      "start": 30.12,
+      "end": 30.28,
+      "prob": 0.998
+    },
+    {
+      "w": "Así",
+      "start": 30.6,
+      "end": 31.04,
+      "prob": 0.993
+    },
+    {
+      "w": "que",
+      "start": 31.04,
+      "end": 31.24,
+      "prob": 0.999
+    },
+    {
+      "w": "si",
+      "start": 31.24,
+      "end": 31.36,
+      "prob": 0.925
+    },
+    {
+      "w": "en",
+      "start": 31.36,
+      "end": 31.44,
+      "prob": 0.993
+    },
+    {
+      "w": "tu",
+      "start": 31.44,
+      "end": 31.52,
+      "prob": 0.999
+    },
+    {
+      "w": "negocio",
+      "start": 31.52,
+      "end": 31.9,
+      "prob": 0.999
+    },
+    {
+      "w": "el",
+      "start": 31.9,
+      "end": 31.96,
+      "prob": 0.988
+    },
+    {
+      "w": "dinero",
+      "start": 31.96,
+      "end": 32.18,
+      "prob": 1.0
+    },
+    {
+      "w": "se",
+      "start": 32.18,
+      "end": 32.32,
+      "prob": 0.998
+    },
+    {
+      "w": "queda",
+      "start": 32.32,
+      "end": 32.5,
+      "prob": 0.979
+    },
+    {
+      "w": "trabado",
+      "start": 32.5,
+      "end": 32.92,
+      "prob": 0.99
+    },
+    {
+      "w": "en",
+      "start": 32.92,
+      "end": 33.08,
+      "prob": 0.992
+    },
+    {
+      "w": "facturas,",
+      "start": 33.08,
+      "end": 33.76,
+      "prob": 0.999
+    },
+    {
+      "w": "pedidos",
+      "start": 33.76,
+      "end": 34.3,
+      "prob": 0.999
+    },
+    {
+      "w": "o",
+      "start": 34.3,
+      "end": 34.44,
+      "prob": 0.987
+    },
+    {
+      "w": "aclaraciones,",
+      "start": 34.44,
+      "end": 35.04,
+      "prob": 0.999
+    },
+    {
+      "w": "empieza",
+      "start": 35.16,
+      "end": 35.6,
+      "prob": 0.998
+    },
+    {
+      "w": "por",
+      "start": 35.6,
+      "end": 35.92,
+      "prob": 0.999
+    },
+    {
+      "w": "ahí.",
+      "start": 35.92,
+      "end": 36.14,
+      "prob": 0.997
+    },
+    {
+      "w": "Tengo",
+      "start": 36.478,
+      "end": 36.918,
+      "prob": 0.993
+    },
+    {
+      "w": "una",
+      "start": 36.918,
+      "end": 37.018,
+      "prob": 0.999
+    },
+    {
+      "w": "comunidad",
+      "start": 37.018,
+      "end": 37.458,
+      "prob": 1.0
+    },
+    {
+      "w": "donde",
+      "start": 37.458,
+      "end": 37.698,
+      "prob": 0.982
+    },
+    {
+      "w": "vemos",
+      "start": 37.698,
+      "end": 37.828,
+      "prob": 0.625,
+      "corregida": true
+    },
+    {
+      "w": "cómo",
+      "start": 37.828,
+      "end": 37.958,
+      "prob": 0.625,
+      "corregida": true
+    },
+    {
+      "w": "hacer",
+      "start": 37.958,
+      "end": 38.138,
+      "prob": 0.65
+    },
+    {
+      "w": "este",
+      "start": 38.138,
+      "end": 38.278,
+      "prob": 0.986
+    },
+    {
+      "w": "tipo",
+      "start": 38.278,
+      "end": 38.478,
+      "prob": 0.999
+    },
+    {
+      "w": "de",
+      "start": 38.478,
+      "end": 38.598,
+      "prob": 0.998
+    },
+    {
+      "w": "cosas",
+      "start": 38.598,
+      "end": 38.878,
+      "prob": 0.999
+    },
+    {
+      "w": "con",
+      "start": 38.878,
+      "end": 39.238,
+      "prob": 0.937
+    },
+    {
+      "w": "enfoque",
+      "start": 39.238,
+      "end": 39.658,
+      "prob": 0.99
+    },
+    {
+      "w": "de",
+      "start": 39.658,
+      "end": 39.698,
+      "prob": 0.995
+    },
+    {
+      "w": "negocio",
+      "start": 39.698,
+      "end": 40.078,
+      "prob": 0.831
+    },
+    {
+      "w": "sin",
+      "start": 40.078,
+      "end": 40.258,
+      "prob": 0.972
+    },
+    {
+      "w": "tecnicismo.",
+      "start": 40.258,
+      "end": 40.858,
+      "prob": 0.997
+    },
+    {
+      "w": "Comenta",
+      "start": 40.978,
+      "end": 41.418,
+      "prob": 0.998
+    },
+    {
+      "w": "brújula",
+      "start": 41.418,
+      "end": 41.878,
+      "prob": 0.98
+    },
+    {
+      "w": "para",
+      "start": 41.878,
+      "end": 42.058,
+      "prob": 0.999
+    },
+    {
+      "w": "mandarte",
+      "start": 42.058,
+      "end": 42.438,
+      "prob": 0.697
+    },
+    {
+      "w": "link",
+      "start": 42.438,
+      "end": 42.718,
+      "prob": 0.725
+    },
+    {
+      "w": "de",
+      "start": 42.718,
+      "end": 42.938,
+      "prob": 0.999
+    },
+    {
+      "w": "WhatsApp.",
+      "start": 42.938,
+      "end": 43.158,
+      "prob": 0.698
+    },
+    {
+      "w": "Es",
+      "start": 43.338,
+      "end": 43.538,
+      "prob": 0.992
+    },
+    {
+      "w": "gratis.",
+      "start": 43.538,
+      "end": 44.038,
+      "prob": 1.0
+    }
+  ],
+  "subs": [
+    {
+      "start": 0.0,
+      "end": 1.46,
+      "words": [
+        {
+          "w": "Worldwide",
+          "start": 0.0,
+          "key": true
+        },
+        {
+          "w": "Express",
+          "start": 0.68
+        },
+        {
+          "w": "tenía",
+          "start": 1.04
+        }
+      ]
+    },
+    {
+      "start": 1.46,
+      "end": 2.66,
+      "words": [
+        {
+          "w": "15",
+          "start": 1.46,
+          "key": true
+        },
+        {
+          "w": "millones",
+          "start": 1.82
+        },
+        {
+          "w": "de",
+          "start": 2.18
+        },
+        {
+          "w": "dólares",
+          "start": 2.5
+        }
+      ]
+    },
+    {
+      "start": 2.66,
+      "end": 4.04,
+      "words": [
+        {
+          "w": "atorados",
+          "start": 2.66,
+          "key": true
+        },
+        {
+          "w": "no",
+          "start": 3.26
+        },
+        {
+          "w": "en",
+          "start": 3.5
+        },
+        {
+          "w": "ventas",
+          "start": 3.62
+        }
+      ]
+    },
+    {
+      "start": 4.04,
+      "end": 4.58,
+      "words": [
+        {
+          "w": "en",
+          "start": 4.04
+        },
+        {
+          "w": "facturas",
+          "start": 4.2,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 4.58,
+      "end": 5.74,
+      "words": [
+        {
+          "w": "que",
+          "start": 4.58
+        },
+        {
+          "w": "se",
+          "start": 4.72
+        },
+        {
+          "w": "trababan",
+          "start": 4.84,
+          "key": true
+        },
+        {
+          "w": "y",
+          "start": 5.3
+        },
+        {
+          "w": "no",
+          "start": 5.52
+        }
+      ]
+    },
+    {
+      "start": 5.74,
+      "end": 6.86,
+      "words": [
+        {
+          "w": "se",
+          "start": 5.74
+        },
+        {
+          "w": "podían",
+          "start": 5.9
+        },
+        {
+          "w": "cerrar",
+          "start": 6.18,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 6.86,
+      "end": 8.48,
+      "words": [
+        {
+          "w": "A",
+          "start": 6.86
+        },
+        {
+          "w": "los",
+          "start": 7.38
+        },
+        {
+          "w": "6",
+          "start": 7.56,
+          "key": true
+        },
+        {
+          "w": "meses",
+          "start": 7.76
+        },
+        {
+          "w": "lograron",
+          "start": 8.02
+        }
+      ]
+    },
+    {
+      "start": 8.48,
+      "end": 9.6,
+      "words": [
+        {
+          "w": "bajarlo",
+          "start": 8.48
+        },
+        {
+          "w": "a",
+          "start": 8.8
+        },
+        {
+          "w": "4",
+          "start": 8.88,
+          "key": true
+        },
+        {
+          "w": "millones",
+          "start": 9.06
+        }
+      ]
+    },
+    {
+      "start": 9.6,
+      "end": 11.7,
+      "words": [
+        {
+          "w": "un",
+          "start": 9.6
+        },
+        {
+          "w": "75",
+          "start": 9.78,
+          "key": true
+        },
+        {
+          "w": "%",
+          "start": 10.26
+        },
+        {
+          "w": "menos",
+          "start": 10.94
+        }
+      ]
+    },
+    {
+      "start": 11.7,
+      "end": 12.64,
+      "words": [
+        {
+          "w": "Liberaron",
+          "start": 11.7
+        },
+        {
+          "w": "10",
+          "start": 12.22,
+          "key": true
+        },
+        {
+          "w": "millones",
+          "start": 12.4
+        }
+      ]
+    },
+    {
+      "start": 12.64,
+      "end": 13.96,
+      "words": [
+        {
+          "w": "de",
+          "start": 12.64
+        },
+        {
+          "w": "caja",
+          "start": 12.9
+        },
+        {
+          "w": "de",
+          "start": 13.22
+        },
+        {
+          "w": "una",
+          "start": 13.48
+        },
+        {
+          "w": "sola",
+          "start": 13.7
+        }
+      ]
+    },
+    {
+      "start": 13.96,
+      "end": 14.56,
+      "words": [
+        {
+          "w": "vez",
+          "start": 13.96
+        }
+      ]
+    },
+    {
+      "start": 14.56,
+      "end": 16.02,
+      "words": [
+        {
+          "w": "Además",
+          "start": 14.56,
+          "key": true
+        },
+        {
+          "w": "más",
+          "start": 15.18
+        },
+        {
+          "w": "de",
+          "start": 15.44
+        },
+        {
+          "w": "un",
+          "start": 15.62
+        },
+        {
+          "w": "millón",
+          "start": 15.7
+        }
+      ]
+    },
+    {
+      "start": 16.02,
+      "end": 17.04,
+      "words": [
+        {
+          "w": "de",
+          "start": 16.02
+        },
+        {
+          "w": "ahorro",
+          "start": 16.12,
+          "key": true
+        },
+        {
+          "w": "al",
+          "start": 16.58
+        },
+        {
+          "w": "año",
+          "start": 16.76
+        }
+      ]
+    },
+    {
+      "start": 17.04,
+      "end": 18.16,
+      "words": [
+        {
+          "w": "y",
+          "start": 17.04
+        },
+        {
+          "w": "el",
+          "start": 17.26
+        },
+        {
+          "w": "cobro",
+          "start": 17.4
+        },
+        {
+          "w": "llegó",
+          "start": 17.68
+        },
+        {
+          "w": "4",
+          "start": 17.84,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 18.16,
+      "end": 19.66,
+      "words": [
+        {
+          "w": "semanas",
+          "start": 18.16,
+          "key": true
+        },
+        {
+          "w": "más",
+          "start": 18.62
+        },
+        {
+          "w": "rápido",
+          "start": 18.98
+        }
+      ]
+    },
+    {
+      "start": 19.66,
+      "end": 20.42,
+      "words": [
+        {
+          "w": "¿Cómo",
+          "start": 19.66
+        },
+        {
+          "w": "lo",
+          "start": 20.04
+        },
+        {
+          "w": "hicieron?",
+          "start": 20.12,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 20.42,
+      "end": 21.42,
+      "words": [
+        {
+          "w": "Pusieron",
+          "start": 20.42
+        },
+        {
+          "w": "agentes",
+          "start": 20.74
+        },
+        {
+          "w": "de",
+          "start": 21.18
+        },
+        {
+          "w": "IA",
+          "start": 21.32,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 21.42,
+      "end": 21.98,
+      "words": [
+        {
+          "w": "a",
+          "start": 21.42
+        },
+        {
+          "w": "resolver",
+          "start": 21.5,
+          "key": true
+        },
+        {
+          "w": "esas",
+          "start": 21.72
+        }
+      ]
+    },
+    {
+      "start": 21.98,
+      "end": 22.76,
+      "words": [
+        {
+          "w": "excepciones",
+          "start": 21.98,
+          "key": true
+        },
+        {
+          "w": "esas",
+          "start": 22.58
+        }
+      ]
+    },
+    {
+      "start": 22.76,
+      "end": 23.76,
+      "words": [
+        {
+          "w": "facturas",
+          "start": 22.76,
+          "key": true
+        },
+        {
+          "w": "que",
+          "start": 23.2
+        },
+        {
+          "w": "se",
+          "start": 23.34
+        },
+        {
+          "w": "atoran",
+          "start": 23.42
+        }
+      ]
+    },
+    {
+      "start": 23.76,
+      "end": 25.06,
+      "words": [
+        {
+          "w": "Al",
+          "start": 23.76
+        },
+        {
+          "w": "inicio",
+          "start": 24.6,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 25.06,
+      "end": 25.7,
+      "words": [
+        {
+          "w": "con",
+          "start": 25.06
+        },
+        {
+          "w": "la",
+          "start": 25.24
+        },
+        {
+          "w": "aprobación",
+          "start": 25.32,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 25.7,
+      "end": 26.42,
+      "words": [
+        {
+          "w": "de",
+          "start": 25.7
+        },
+        {
+          "w": "una",
+          "start": 25.84
+        },
+        {
+          "w": "persona",
+          "start": 25.92,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 26.42,
+      "end": 27.46,
+      "words": [
+        {
+          "w": "llegaron",
+          "start": 26.42,
+          "key": true
+        },
+        {
+          "w": "a",
+          "start": 27.02
+        },
+        {
+          "w": "cerrar",
+          "start": 27.14
+        }
+      ]
+    },
+    {
+      "start": 27.46,
+      "end": 28.76,
+      "words": [
+        {
+          "w": "unas",
+          "start": 27.46
+        },
+        {
+          "w": "10,000",
+          "start": 27.8,
+          "key": true
+        },
+        {
+          "w": "a",
+          "start": 28.28
+        },
+        {
+          "w": "la",
+          "start": 28.4
+        },
+        {
+          "w": "semana",
+          "start": 28.46
+        }
+      ]
+    },
+    {
+      "start": 28.76,
+      "end": 29.82,
+      "words": [
+        {
+          "w": "con",
+          "start": 28.76
+        },
+        {
+          "w": "menos",
+          "start": 28.98
+        },
+        {
+          "w": "de",
+          "start": 29.2
+        },
+        {
+          "w": "1",
+          "start": 29.34,
+          "key": true
+        },
+        {
+          "w": "%",
+          "start": 29.48
+        }
+      ]
+    },
+    {
+      "start": 29.82,
+      "end": 30.6,
+      "words": [
+        {
+          "w": "de",
+          "start": 29.82
+        },
+        {
+          "w": "error",
+          "start": 30.12
+        }
+      ]
+    },
+    {
+      "start": 30.6,
+      "end": 31.04,
+      "words": [
+        {
+          "w": "Así",
+          "start": 30.6
+        }
+      ]
+    },
+    {
+      "start": 31.04,
+      "end": 31.9,
+      "words": [
+        {
+          "w": "que",
+          "start": 31.04
+        },
+        {
+          "w": "si",
+          "start": 31.24
+        },
+        {
+          "w": "en",
+          "start": 31.36
+        },
+        {
+          "w": "tu",
+          "start": 31.44
+        },
+        {
+          "w": "negocio",
+          "start": 31.52,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 31.9,
+      "end": 32.5,
+      "words": [
+        {
+          "w": "el",
+          "start": 31.9
+        },
+        {
+          "w": "dinero",
+          "start": 31.96,
+          "key": true
+        },
+        {
+          "w": "se",
+          "start": 32.18
+        },
+        {
+          "w": "queda",
+          "start": 32.32
+        }
+      ]
+    },
+    {
+      "start": 32.5,
+      "end": 33.76,
+      "words": [
+        {
+          "w": "trabado",
+          "start": 32.5
+        },
+        {
+          "w": "en",
+          "start": 32.92
+        },
+        {
+          "w": "facturas",
+          "start": 33.08,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 33.76,
+      "end": 35.16,
+      "words": [
+        {
+          "w": "pedidos",
+          "start": 33.76
+        },
+        {
+          "w": "o",
+          "start": 34.3
+        },
+        {
+          "w": "aclaraciones",
+          "start": 34.44,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 35.16,
+      "end": 36.478,
+      "words": [
+        {
+          "w": "empieza",
+          "start": 35.16,
+          "key": true
+        },
+        {
+          "w": "por",
+          "start": 35.6
+        },
+        {
+          "w": "ahí",
+          "start": 35.92
+        }
+      ]
+    },
+    {
+      "start": 36.478,
+      "end": 37.458,
+      "words": [
+        {
+          "w": "Tengo",
+          "start": 36.478
+        },
+        {
+          "w": "una",
+          "start": 36.918
+        },
+        {
+          "w": "comunidad",
+          "start": 37.018,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 37.458,
+      "end": 38.138,
+      "words": [
+        {
+          "w": "donde",
+          "start": 37.458
+        },
+        {
+          "w": "vemos",
+          "start": 37.698
+        },
+        {
+          "w": "cómo",
+          "start": 37.828
+        },
+        {
+          "w": "hacer",
+          "start": 37.958
+        }
+      ]
+    },
+    {
+      "start": 38.138,
+      "end": 38.878,
+      "words": [
+        {
+          "w": "este",
+          "start": 38.138
+        },
+        {
+          "w": "tipo",
+          "start": 38.278
+        },
+        {
+          "w": "de",
+          "start": 38.478
+        },
+        {
+          "w": "cosas",
+          "start": 38.598
+        }
+      ]
+    },
+    {
+      "start": 38.878,
+      "end": 40.078,
+      "words": [
+        {
+          "w": "con",
+          "start": 38.878
+        },
+        {
+          "w": "enfoque",
+          "start": 39.238
+        },
+        {
+          "w": "de",
+          "start": 39.658
+        },
+        {
+          "w": "negocio",
+          "start": 39.698,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 40.078,
+      "end": 40.978,
+      "words": [
+        {
+          "w": "sin",
+          "start": 40.078
+        },
+        {
+          "w": "tecnicismo",
+          "start": 40.258,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 40.978,
+      "end": 41.878,
+      "words": [
+        {
+          "w": "Comenta",
+          "start": 40.978,
+          "key": true
+        },
+        {
+          "w": "brújula",
+          "start": 41.418
+        }
+      ]
+    },
+    {
+      "start": 41.878,
+      "end": 42.718,
+      "words": [
+        {
+          "w": "para",
+          "start": 41.878
+        },
+        {
+          "w": "mandarte",
+          "start": 42.058,
+          "key": true
+        },
+        {
+          "w": "link",
+          "start": 42.438
+        }
+      ]
+    },
+    {
+      "start": 42.718,
+      "end": 43.338,
+      "words": [
+        {
+          "w": "de",
+          "start": 42.718
+        },
+        {
+          "w": "WhatsApp",
+          "start": 42.938,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 43.338,
+      "end": 44.288,
+      "words": [
+        {
+          "w": "Es",
+          "start": 43.338
+        },
+        {
+          "w": "gratis",
+          "start": 43.538,
+          "key": true
+        }
+      ]
+    }
+  ]
+}
