@@ -11,7 +11,7 @@
 ## Cómo quedó armado (respetando las notas)
 - Manuel a cuadro completo, **sin zoom, sin moverlo y sin taparle la cara**.
 - B-rolls **solo en los 600 px de arriba** (2.5 de 8 in) y **solo en tramos donde se ve a Manuel**.
-- Cuando Manuel **enseña su pantalla** (0–5 s, 25.5–31.4 s y 34.1–66.7 s) va **tal cual, a pantalla completa**, sin gráficos encima. Solo lleva los subtítulos abajo y el difuminado de privacidad.
+- Cuando Manuel **enseña su pantalla** (0–5 s, 25.5–31.4 s y 34.1–66.7 s) va **tal cual, a pantalla completa**, sin gráficos encima. Solo lleva los subtítulos abajo.
 - **Sin música.** **Whoosh solo 3 veces:** 5.1 s, 34.1 s y 66.7 s. El resto son pops o clicks muy bajos.
 - Corrección de la toma 2: "no tienes que pagar nada" **tachado** y un asterisco naranja en el subtítulo. Mientras dura la frase, arriba se lee "*Prueba gratis por tiempo limitado; después es de pago". El audio no se tocó.
 - Cierre: solo la cara de Manuel (sin la pregunta en el panel ni la tarjeta final, por corrección de Lizzy).
