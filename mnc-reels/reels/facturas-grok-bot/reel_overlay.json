@@ -1,0 +1,2307 @@
+{
+ "reel": {
+  "slug": "facturas-grok-bot",
+  "duracionManuel": 88.5,
+  "duracion": 90.5,
+  "manuel": "reels/facturas-grok-bot/manuel.mp4",
+  "segmentos": [
+   {
+    "start": 0.0,
+    "end": 5.13,
+    "tipo": "pantalla"
+   },
+   {
+    "start": 5.13,
+    "end": 25.5,
+    "tipo": "cara"
+   },
+   {
+    "start": 25.5,
+    "end": 31.44,
+    "tipo": "pantalla"
+   },
+   {
+    "start": 31.44,
+    "end": 34.14,
+    "tipo": "cara"
+   },
+   {
+    "start": 34.14,
+    "end": 66.75,
+    "tipo": "pantalla"
+   },
+   {
+    "start": 66.75,
+    "end": 88.5,
+    "tipo": "cara"
+   }
+  ],
+  "subs": [
+   {
+    "start": 0.0,
+    "end": 1.24,
+    "words": [
+     {
+      "w": "¿Cómo",
+      "start": 0.0
+     },
+     {
+      "w": "crear",
+      "start": 0.42
+     },
+     {
+      "w": "un",
+      "start": 0.66
+     },
+     {
+      "w": "agente",
+      "start": 0.84
+     }
+    ]
+   },
+   {
+    "start": 1.24,
+    "end": 1.82,
+    "words": [
+     {
+      "w": "de",
+      "start": 1.24
+     },
+     {
+      "w": "inteligencia",
+      "start": 1.3
+     }
+    ]
+   },
+   {
+    "start": 1.82,
+    "end": 2.08,
+    "words": [
+     {
+      "w": "artificial",
+      "start": 1.82
+     }
+    ]
+   },
+   {
+    "start": 2.08,
+    "end": 3.1,
+    "words": [
+     {
+      "w": "que",
+      "start": 2.08
+     },
+     {
+      "w": "le",
+      "start": 2.42
+     },
+     {
+      "w": "mandes",
+      "start": 2.54
+     },
+     {
+      "w": "tickets",
+      "start": 2.88,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 3.1,
+    "end": 3.88,
+    "words": [
+     {
+      "w": "y",
+      "start": 3.1
+     },
+     {
+      "w": "todos",
+      "start": 3.56
+     }
+    ]
+   },
+   {
+    "start": 3.88,
+    "end": 4.98,
+    "words": [
+     {
+      "w": "te",
+      "start": 3.88
+     },
+     {
+      "w": "los",
+      "start": 4.06
+     },
+     {
+      "w": "facture?",
+      "start": 4.18,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 4.98,
+    "end": 6.0,
+    "words": [
+     {
+      "w": "Es",
+      "start": 4.98
+     },
+     {
+      "w": "decir",
+      "start": 5.42
+     },
+     {
+      "w": "tal",
+      "start": 5.66
+     },
+     {
+      "w": "cual",
+      "start": 5.8
+     }
+    ]
+   },
+   {
+    "start": 6.0,
+    "end": 6.56,
+    "words": [
+     {
+      "w": "le",
+      "start": 6.0
+     },
+     {
+      "w": "mandas",
+      "start": 6.12
+     },
+     {
+      "w": "fotos",
+      "start": 6.38
+     }
+    ]
+   },
+   {
+    "start": 6.56,
+    "end": 7.34,
+    "words": [
+     {
+      "w": "de",
+      "start": 6.56
+     },
+     {
+      "w": "tus",
+      "start": 6.72
+     },
+     {
+      "w": "tickets",
+      "start": 6.86,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 7.34,
+    "end": 7.54,
+    "words": [
+     {
+      "w": "él",
+      "start": 7.34
+     }
+    ]
+   },
+   {
+    "start": 7.54,
+    "end": 8.48,
+    "words": [
+     {
+      "w": "con",
+      "start": 7.54
+     },
+     {
+      "w": "una",
+      "start": 7.76
+     },
+     {
+      "w": "computadora",
+      "start": 7.94,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 8.48,
+    "end": 9.12,
+    "words": [
+     {
+      "w": "aparte",
+      "start": 8.48
+     },
+     {
+      "w": "entra",
+      "start": 8.86
+     }
+    ]
+   },
+   {
+    "start": 9.12,
+    "end": 9.5,
+    "words": [
+     {
+      "w": "a",
+      "start": 9.12
+     },
+     {
+      "w": "cada",
+      "start": 9.22
+     },
+     {
+      "w": "uno",
+      "start": 9.34
+     }
+    ]
+   },
+   {
+    "start": 9.5,
+    "end": 10.12,
+    "words": [
+     {
+      "w": "de",
+      "start": 9.5
+     },
+     {
+      "w": "los",
+      "start": 9.56
+     },
+     {
+      "w": "portales",
+      "start": 9.64
+     }
+    ]
+   },
+   {
+    "start": 10.12,
+    "end": 10.84,
+    "words": [
+     {
+      "w": "pone",
+      "start": 10.12
+     },
+     {
+      "w": "tus",
+      "start": 10.3
+     },
+     {
+      "w": "datos",
+      "start": 10.6
+     }
+    ]
+   },
+   {
+    "start": 10.84,
+    "end": 11.86,
+    "words": [
+     {
+      "w": "fiscales",
+      "start": 10.84,
+      "key": true
+     },
+     {
+      "w": "y",
+      "start": 11.4
+     },
+     {
+      "w": "te",
+      "start": 11.58
+     },
+     {
+      "w": "llega",
+      "start": 11.66
+     }
+    ]
+   },
+   {
+    "start": 11.86,
+    "end": 12.34,
+    "words": [
+     {
+      "w": "la",
+      "start": 11.86
+     },
+     {
+      "w": "factura",
+      "start": 11.98,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 12.34,
+    "end": 12.9,
+    "words": [
+     {
+      "w": "a",
+      "start": 12.34
+     },
+     {
+      "w": "tu",
+      "start": 12.4
+     },
+     {
+      "w": "correo",
+      "start": 12.46,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 12.9,
+    "end": 13.78,
+    "words": [
+     {
+      "w": "Es",
+      "start": 12.9
+     },
+     {
+      "w": "algo",
+      "start": 13.26
+     },
+     {
+      "w": "que",
+      "start": 13.42
+     },
+     {
+      "w": "mucha",
+      "start": 13.58
+     }
+    ]
+   },
+   {
+    "start": 13.78,
+    "end": 14.64,
+    "words": [
+     {
+      "w": "gente",
+      "start": 13.78
+     },
+     {
+      "w": "tiene",
+      "start": 14.0
+     },
+     {
+      "w": "que",
+      "start": 14.2
+     },
+     {
+      "w": "hacer",
+      "start": 14.34
+     }
+    ]
+   },
+   {
+    "start": 14.64,
+    "end": 15.58,
+    "words": [
+     {
+      "w": "toma",
+      "start": 14.64
+     },
+     {
+      "w": "tiempo",
+      "start": 14.84
+     },
+     {
+      "w": "y",
+      "start": 15.16
+     },
+     {
+      "w": "es",
+      "start": 15.4
+     }
+    ]
+   },
+   {
+    "start": 15.58,
+    "end": 16.74,
+    "words": [
+     {
+      "w": "horrible",
+      "start": 15.58
+     },
+     {
+      "w": "hacerlo",
+      "start": 16.12
+     }
+    ]
+   },
+   {
+    "start": 16.74,
+    "end": 17.64,
+    "words": [
+     {
+      "w": "Con",
+      "start": 16.74
+     },
+     {
+      "w": "una",
+      "start": 17.1
+     },
+     {
+      "w": "sola",
+      "start": 17.44
+     }
+    ]
+   },
+   {
+    "start": 17.64,
+    "end": 18.6,
+    "words": [
+     {
+      "w": "herramienta",
+      "start": 17.64
+     },
+     {
+      "w": "en",
+      "start": 18.16
+     },
+     {
+      "w": "5",
+      "start": 18.36,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 18.6,
+    "end": 19.54,
+    "words": [
+     {
+      "w": "minutos",
+      "start": 18.6
+     },
+     {
+      "w": "lo",
+      "start": 18.92
+     },
+     {
+      "w": "puedes",
+      "start": 19.3
+     }
+    ]
+   },
+   {
+    "start": 19.54,
+    "end": 20.64,
+    "words": [
+     {
+      "w": "hacer",
+      "start": 19.54
+     },
+     {
+      "w": "y",
+      "start": 19.8
+     },
+     {
+      "w": "realmente",
+      "start": 20.3
+     }
+    ]
+   },
+   {
+    "start": 20.64,
+    "end": 21.72,
+    "words": [
+     {
+      "w": "no",
+      "start": 20.64,
+      "tachado": true
+     },
+     {
+      "w": "tienes",
+      "start": 20.92,
+      "tachado": true
+     },
+     {
+      "w": "que",
+      "start": 21.08,
+      "tachado": true
+     },
+     {
+      "w": "pagar",
+      "start": 21.24,
+      "tachado": true
+     },
+     {
+      "w": "nada",
+      "start": 21.42,
+      "tachado": true,
+      "asterisco": true
+     }
+    ]
+   },
+   {
+    "start": 21.72,
+    "end": 23.0,
+    "words": [
+     {
+      "w": "porque",
+      "start": 21.72
+     },
+     {
+      "w": "con",
+      "start": 22.22
+     },
+     {
+      "w": "las",
+      "start": 22.44
+     },
+     {
+      "w": "cuentas",
+      "start": 22.6
+     }
+    ]
+   },
+   {
+    "start": 23.0,
+    "end": 23.66,
+    "words": [
+     {
+      "w": "gratuitas",
+      "start": 23.0,
+      "key": true
+     },
+     {
+      "w": "tienes",
+      "start": 23.38
+     }
+    ]
+   },
+   {
+    "start": 23.66,
+    "end": 24.74,
+    "words": [
+     {
+      "w": "suficiente",
+      "start": 23.66
+     },
+     {
+      "w": "crédito",
+      "start": 24.02
+     }
+    ]
+   },
+   {
+    "start": 24.74,
+    "end": 25.4,
+    "words": [
+     {
+      "w": "para",
+      "start": 24.74
+     },
+     {
+      "w": "hacer",
+      "start": 24.86
+     },
+     {
+      "w": "esto",
+      "start": 25.02
+     }
+    ]
+   },
+   {
+    "start": 25.4,
+    "end": 26.48,
+    "words": [
+     {
+      "w": "El",
+      "start": 25.4
+     },
+     {
+      "w": "primer",
+      "start": 25.78
+     },
+     {
+      "w": "paso",
+      "start": 26.04
+     },
+     {
+      "w": "va",
+      "start": 26.3
+     }
+    ]
+   },
+   {
+    "start": 26.48,
+    "end": 26.84,
+    "words": [
+     {
+      "w": "a",
+      "start": 26.48
+     },
+     {
+      "w": "ser",
+      "start": 26.48
+     },
+     {
+      "w": "hacerte",
+      "start": 26.58
+     }
+    ]
+   },
+   {
+    "start": 26.84,
+    "end": 27.16,
+    "words": [
+     {
+      "w": "una",
+      "start": 26.84
+     },
+     {
+      "w": "cuenta",
+      "start": 26.96
+     }
+    ]
+   },
+   {
+    "start": 27.16,
+    "end": 27.84,
+    "words": [
+     {
+      "w": "en",
+      "start": 27.16
+     },
+     {
+      "w": "cualquiera",
+      "start": 27.52
+     }
+    ]
+   },
+   {
+    "start": 27.84,
+    "end": 28.58,
+    "words": [
+     {
+      "w": "de",
+      "start": 27.84
+     },
+     {
+      "w": "estos",
+      "start": 27.96
+     },
+     {
+      "w": "asistentes",
+      "start": 28.12
+     }
+    ]
+   },
+   {
+    "start": 28.58,
+    "end": 29.779,
+    "words": [
+     {
+      "w": "personales",
+      "start": 28.58
+     }
+    ]
+   },
+   {
+    "start": 29.779,
+    "end": 30.419,
+    "words": [
+     {
+      "w": "Nosotros",
+      "start": 29.779
+     },
+     {
+      "w": "utilizaremos",
+      "start": 30.099
+     }
+    ]
+   },
+   {
+    "start": 30.419,
+    "end": 31.139,
+    "words": [
+     {
+      "w": "Grok",
+      "start": 30.419,
+      "key": true
+     },
+     {
+      "w": "Bot",
+      "start": 30.759
+     }
+    ]
+   },
+   {
+    "start": 31.139,
+    "end": 31.959,
+    "words": [
+     {
+      "w": "que",
+      "start": 31.139
+     },
+     {
+      "w": "por",
+      "start": 31.639
+     },
+     {
+      "w": "cierto",
+      "start": 31.779
+     }
+    ]
+   },
+   {
+    "start": 31.959,
+    "end": 32.999,
+    "words": [
+     {
+      "w": "para",
+      "start": 31.959
+     },
+     {
+      "w": "mí",
+      "start": 32.159
+     },
+     {
+      "w": "hasta",
+      "start": 32.339
+     },
+     {
+      "w": "ahorita",
+      "start": 32.639
+     }
+    ]
+   },
+   {
+    "start": 32.999,
+    "end": 34.079,
+    "words": [
+     {
+      "w": "es",
+      "start": 32.999
+     },
+     {
+      "w": "mi",
+      "start": 33.219
+     },
+     {
+      "w": "favorita",
+      "start": 33.319
+     }
+    ]
+   },
+   {
+    "start": 34.079,
+    "end": 34.779,
+    "words": [
+     {
+      "w": "Ya",
+      "start": 34.079
+     },
+     {
+      "w": "que",
+      "start": 34.399
+     },
+     {
+      "w": "te",
+      "start": 34.539
+     },
+     {
+      "w": "hayas",
+      "start": 34.659
+     }
+    ]
+   },
+   {
+    "start": 34.779,
+    "end": 35.359,
+    "words": [
+     {
+      "w": "creado",
+      "start": 34.779
+     },
+     {
+      "w": "tu",
+      "start": 34.939
+     },
+     {
+      "w": "cuenta",
+      "start": 35.099
+     }
+    ]
+   },
+   {
+    "start": 35.359,
+    "end": 36.099,
+    "words": [
+     {
+      "w": "le",
+      "start": 35.359
+     },
+     {
+      "w": "vas",
+      "start": 35.499
+     },
+     {
+      "w": "a",
+      "start": 35.599
+     },
+     {
+      "w": "picar",
+      "start": 35.679
+     },
+     {
+      "w": "aquí",
+      "start": 35.899
+     }
+    ]
+   },
+   {
+    "start": 36.099,
+    "end": 36.739,
+    "words": [
+     {
+      "w": "en",
+      "start": 36.099
+     },
+     {
+      "w": "New",
+      "start": 36.179
+     },
+     {
+      "w": "Bot",
+      "start": 36.319
+     }
+    ]
+   },
+   {
+    "start": 36.739,
+    "end": 37.879,
+    "words": [
+     {
+      "w": "aquí",
+      "start": 36.739
+     },
+     {
+      "w": "le",
+      "start": 37.379
+     },
+     {
+      "w": "vas",
+      "start": 37.579
+     },
+     {
+      "w": "a",
+      "start": 37.639
+     },
+     {
+      "w": "poner",
+      "start": 37.739
+     }
+    ]
+   },
+   {
+    "start": 37.879,
+    "end": 38.179,
+    "words": [
+     {
+      "w": "el",
+      "start": 37.879
+     },
+     {
+      "w": "nombre",
+      "start": 38.019
+     }
+    ]
+   },
+   {
+    "start": 38.179,
+    "end": 38.719,
+    "words": [
+     {
+      "w": "que",
+      "start": 38.179
+     },
+     {
+      "w": "tú",
+      "start": 38.319
+     },
+     {
+      "w": "quieras",
+      "start": 38.419
+     }
+    ]
+   },
+   {
+    "start": 38.719,
+    "end": 39.159,
+    "words": [
+     {
+      "w": "en",
+      "start": 38.719
+     },
+     {
+      "w": "mi",
+      "start": 38.839
+     },
+     {
+      "w": "caso",
+      "start": 38.859
+     },
+     {
+      "w": "yo",
+      "start": 39.079
+     }
+    ]
+   },
+   {
+    "start": 39.159,
+    "end": 40.439,
+    "words": [
+     {
+      "w": "le",
+      "start": 39.159
+     },
+     {
+      "w": "puse",
+      "start": 39.259
+     },
+     {
+      "w": "Facturas",
+      "start": 39.459,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 40.439,
+    "end": 41.439,
+    "words": [
+     {
+      "w": "Y",
+      "start": 40.439
+     },
+     {
+      "w": "cuando",
+      "start": 40.759
+     },
+     {
+      "w": "lo",
+      "start": 40.939
+     },
+     {
+      "w": "crees",
+      "start": 41.099
+     }
+    ]
+   },
+   {
+    "start": 41.439,
+    "end": 42.019,
+    "words": [
+     {
+      "w": "él",
+      "start": 41.439
+     },
+     {
+      "w": "solito",
+      "start": 41.599
+     },
+     {
+      "w": "te",
+      "start": 41.799
+     },
+     {
+      "w": "va",
+      "start": 41.919
+     }
+    ]
+   },
+   {
+    "start": 42.019,
+    "end": 42.539,
+    "words": [
+     {
+      "w": "a",
+      "start": 42.019
+     },
+     {
+      "w": "decir",
+      "start": 42.019
+     },
+     {
+      "w": "hola",
+      "start": 42.259
+     },
+     {
+      "w": "soy",
+      "start": 42.399
+     }
+    ]
+   },
+   {
+    "start": 42.539,
+    "end": 43.219,
+    "words": [
+     {
+      "w": "Facturas",
+      "start": 42.539,
+      "key": true
+     },
+     {
+      "w": "estoy",
+      "start": 42.899
+     },
+     {
+      "w": "aquí",
+      "start": 43.039
+     }
+    ]
+   },
+   {
+    "start": 43.219,
+    "end": 44.339,
+    "words": [
+     {
+      "w": "para",
+      "start": 43.219
+     },
+     {
+      "w": "quitarte",
+      "start": 43.439
+     },
+     {
+      "w": "trabajo",
+      "start": 43.919
+     }
+    ]
+   },
+   {
+    "start": 44.339,
+    "end": 45.039,
+    "words": [
+     {
+      "w": "de",
+      "start": 44.339
+     },
+     {
+      "w": "encima",
+      "start": 44.559
+     }
+    ]
+   },
+   {
+    "start": 45.039,
+    "end": 45.639,
+    "words": [
+     {
+      "w": "Y",
+      "start": 45.039
+     },
+     {
+      "w": "yo",
+      "start": 45.279
+     },
+     {
+      "w": "ya",
+      "start": 45.419
+     },
+     {
+      "w": "luego",
+      "start": 45.519
+     }
+    ]
+   },
+   {
+    "start": 45.639,
+    "end": 46.079,
+    "words": [
+     {
+      "w": "le",
+      "start": 45.639
+     },
+     {
+      "w": "puse",
+      "start": 45.779
+     },
+     {
+      "w": "te",
+      "start": 45.959
+     },
+     {
+      "w": "voy",
+      "start": 46.039
+     }
+    ]
+   },
+   {
+    "start": 46.079,
+    "end": 46.679,
+    "words": [
+     {
+      "w": "a",
+      "start": 46.079
+     },
+     {
+      "w": "mandar",
+      "start": 46.139
+     },
+     {
+      "w": "tickets",
+      "start": 46.359,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 46.679,
+    "end": 47.179,
+    "words": [
+     {
+      "w": "y",
+      "start": 46.679
+     },
+     {
+      "w": "necesito",
+      "start": 46.939
+     }
+    ]
+   },
+   {
+    "start": 47.179,
+    "end": 47.479,
+    "words": [
+     {
+      "w": "que",
+      "start": 47.179
+     },
+     {
+      "w": "me",
+      "start": 47.259
+     },
+     {
+      "w": "ayudes",
+      "start": 47.379
+     }
+    ]
+   },
+   {
+    "start": 47.479,
+    "end": 47.839,
+    "words": [
+     {
+      "w": "a",
+      "start": 47.479
+     },
+     {
+      "w": "solicitar",
+      "start": 47.559
+     }
+    ]
+   },
+   {
+    "start": 47.839,
+    "end": 48.619,
+    "words": [
+     {
+      "w": "la",
+      "start": 47.839
+     },
+     {
+      "w": "factura",
+      "start": 47.959,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 48.619,
+    "end": 49.139,
+    "words": [
+     {
+      "w": "Me",
+      "start": 48.619
+     },
+     {
+      "w": "pidió",
+      "start": 48.939
+     }
+    ]
+   },
+   {
+    "start": 49.139,
+    "end": 49.639,
+    "words": [
+     {
+      "w": "mi",
+      "start": 49.139
+     },
+     {
+      "w": "constancia",
+      "start": 49.219,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 49.639,
+    "end": 50.519,
+    "words": [
+     {
+      "w": "de",
+      "start": 49.639
+     },
+     {
+      "w": "situación",
+      "start": 49.739
+     },
+     {
+      "w": "fiscal",
+      "start": 49.919
+     }
+    ]
+   },
+   {
+    "start": 50.519,
+    "end": 51.449,
+    "words": [
+     {
+      "w": "se",
+      "start": 50.519
+     },
+     {
+      "w": "la",
+      "start": 50.599
+     },
+     {
+      "w": "mandé",
+      "start": 50.679
+     }
+    ]
+   },
+   {
+    "start": 51.449,
+    "end": 52.609,
+    "words": [
+     {
+      "w": "Le",
+      "start": 51.449
+     },
+     {
+      "w": "conecté",
+      "start": 51.769
+     },
+     {
+      "w": "mi",
+      "start": 52.089
+     },
+     {
+      "w": "correo",
+      "start": 52.189,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 52.609,
+    "end": 53.189,
+    "words": [
+     {
+      "w": "y",
+      "start": 52.609
+     },
+     {
+      "w": "mi",
+      "start": 52.669
+     },
+     {
+      "w": "Google",
+      "start": 52.749
+     },
+     {
+      "w": "Drive",
+      "start": 52.969,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 53.189,
+    "end": 53.369,
+    "words": [
+     {
+      "w": "para",
+      "start": 53.189
+     }
+    ]
+   },
+   {
+    "start": 53.369,
+    "end": 53.869,
+    "words": [
+     {
+      "w": "que",
+      "start": 53.369
+     },
+     {
+      "w": "me",
+      "start": 53.489
+     },
+     {
+      "w": "las",
+      "start": 53.549
+     },
+     {
+      "w": "pudiera",
+      "start": 53.649
+     }
+    ]
+   },
+   {
+    "start": 53.869,
+    "end": 54.389,
+    "words": [
+     {
+      "w": "guardar",
+      "start": 53.869
+     },
+     {
+      "w": "en",
+      "start": 54.109
+     },
+     {
+      "w": "algún",
+      "start": 54.189
+     }
+    ]
+   },
+   {
+    "start": 54.389,
+    "end": 54.989,
+    "words": [
+     {
+      "w": "lugar",
+      "start": 54.389
+     }
+    ]
+   },
+   {
+    "start": 54.989,
+    "end": 55.849,
+    "words": [
+     {
+      "w": "Le",
+      "start": 54.989
+     },
+     {
+      "w": "dije",
+      "start": 55.249
+     },
+     {
+      "w": "a",
+      "start": 55.389
+     },
+     {
+      "w": "qué",
+      "start": 55.469
+     },
+     {
+      "w": "correo",
+      "start": 55.549,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 55.849,
+    "end": 56.009,
+    "words": [
+     {
+      "w": "quería",
+      "start": 55.849
+     }
+    ]
+   },
+   {
+    "start": 56.009,
+    "end": 56.689,
+    "words": [
+     {
+      "w": "que",
+      "start": 56.009
+     },
+     {
+      "w": "me",
+      "start": 56.149
+     },
+     {
+      "w": "las",
+      "start": 56.289
+     },
+     {
+      "w": "enviara",
+      "start": 56.389
+     }
+    ]
+   },
+   {
+    "start": 56.689,
+    "end": 57.309,
+    "words": [
+     {
+      "w": "cuando",
+      "start": 56.689
+     },
+     {
+      "w": "ya",
+      "start": 56.889
+     },
+     {
+      "w": "estuvieran",
+      "start": 57.029
+     }
+    ]
+   },
+   {
+    "start": 57.309,
+    "end": 58.089,
+    "words": [
+     {
+      "w": "listas",
+      "start": 57.309
+     }
+    ]
+   },
+   {
+    "start": 58.089,
+    "end": 58.909,
+    "words": [
+     {
+      "w": "Desde",
+      "start": 58.089
+     },
+     {
+      "w": "ahí",
+      "start": 58.429
+     },
+     {
+      "w": "literal",
+      "start": 58.649
+     }
+    ]
+   },
+   {
+    "start": 58.909,
+    "end": 59.529,
+    "words": [
+     {
+      "w": "lo",
+      "start": 58.909
+     },
+     {
+      "w": "único",
+      "start": 59.109
+     },
+     {
+      "w": "que",
+      "start": 59.269
+     },
+     {
+      "w": "voy",
+      "start": 59.449
+     }
+    ]
+   },
+   {
+    "start": 59.529,
+    "end": 60.169,
+    "words": [
+     {
+      "w": "haciendo",
+      "start": 59.529
+     },
+     {
+      "w": "es",
+      "start": 59.709
+     },
+     {
+      "w": "mandarle",
+      "start": 59.849
+     }
+    ]
+   },
+   {
+    "start": 60.169,
+    "end": 60.569,
+    "words": [
+     {
+      "w": "tickets",
+      "start": 60.169,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 60.569,
+    "end": 60.829,
+    "words": [
+     {
+      "w": "para",
+      "start": 60.569
+     }
+    ]
+   },
+   {
+    "start": 60.829,
+    "end": 61.869,
+    "words": [
+     {
+      "w": "que",
+      "start": 60.829
+     },
+     {
+      "w": "me",
+      "start": 60.969
+     },
+     {
+      "w": "las",
+      "start": 61.069
+     },
+     {
+      "w": "facture",
+      "start": 61.169,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 61.869,
+    "end": 62.889,
+    "words": [
+     {
+      "w": "Este",
+      "start": 61.869
+     },
+     {
+      "w": "bot",
+      "start": 62.229
+     },
+     {
+      "w": "solito",
+      "start": 62.409
+     },
+     {
+      "w": "tiene",
+      "start": 62.709
+     }
+    ]
+   },
+   {
+    "start": 62.889,
+    "end": 64.145,
+    "words": [
+     {
+      "w": "su",
+      "start": 62.889
+     },
+     {
+      "w": "computadora",
+      "start": 63.049,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 64.145,
+    "end": 64.825,
+    "words": [
+     {
+      "w": "Inclusive",
+      "start": 64.145
+     },
+     {
+      "w": "yo",
+      "start": 64.505
+     },
+     {
+      "w": "puedo",
+      "start": 64.645
+     }
+    ]
+   },
+   {
+    "start": 64.825,
+    "end": 65.485,
+    "words": [
+     {
+      "w": "acceder",
+      "start": 64.825
+     }
+    ]
+   },
+   {
+    "start": 65.485,
+    "end": 66.645,
+    "words": [
+     {
+      "w": "a",
+      "start": 65.485
+     },
+     {
+      "w": "su",
+      "start": 65.665
+     },
+     {
+      "w": "computadora",
+      "start": 65.845,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 66.645,
+    "end": 67.205,
+    "words": [
+     {
+      "w": "Tal",
+      "start": 66.645
+     },
+     {
+      "w": "cual",
+      "start": 67.005
+     }
+    ]
+   },
+   {
+    "start": 67.205,
+    "end": 67.805,
+    "words": [
+     {
+      "w": "él",
+      "start": 67.205
+     },
+     {
+      "w": "como",
+      "start": 67.325
+     },
+     {
+      "w": "si",
+      "start": 67.525
+     },
+     {
+      "w": "fuera",
+      "start": 67.665
+     }
+    ]
+   },
+   {
+    "start": 67.805,
+    "end": 69.225,
+    "words": [
+     {
+      "w": "un",
+      "start": 67.805
+     },
+     {
+      "w": "humano",
+      "start": 67.925,
+      "key": true
+     },
+     {
+      "w": "revisa",
+      "start": 68.345
+     }
+    ]
+   },
+   {
+    "start": 69.225,
+    "end": 69.905,
+    "words": [
+     {
+      "w": "la",
+      "start": 69.225
+     },
+     {
+      "w": "dirección",
+      "start": 69.325
+     },
+     {
+      "w": "que",
+      "start": 69.705
+     },
+     {
+      "w": "hay",
+      "start": 69.825
+     }
+    ]
+   },
+   {
+    "start": 69.905,
+    "end": 70.665,
+    "words": [
+     {
+      "w": "en",
+      "start": 69.905
+     },
+     {
+      "w": "el",
+      "start": 69.965
+     },
+     {
+      "w": "ticket",
+      "start": 70.085
+     }
+    ]
+   },
+   {
+    "start": 70.665,
+    "end": 72.325,
+    "words": [
+     {
+      "w": "se",
+      "start": 70.665
+     },
+     {
+      "w": "mete",
+      "start": 71.005
+     },
+     {
+      "w": "al",
+      "start": 71.405
+     },
+     {
+      "w": "portal",
+      "start": 71.785,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 72.325,
+    "end": 72.665,
+    "words": [
+     {
+      "w": "lo",
+      "start": 72.325
+     },
+     {
+      "w": "he",
+      "start": 72.465
+     },
+     {
+      "w": "hecho",
+      "start": 72.565
+     }
+    ]
+   },
+   {
+    "start": 72.665,
+    "end": 73.605,
+    "words": [
+     {
+      "w": "con",
+      "start": 72.665
+     },
+     {
+      "w": "aerolíneas",
+      "start": 72.805,
+      "key": true
+     },
+     {
+      "w": "lo",
+      "start": 73.425
+     },
+     {
+      "w": "he",
+      "start": 73.525
+     }
+    ]
+   },
+   {
+    "start": 73.605,
+    "end": 73.705,
+    "words": [
+     {
+      "w": "hecho",
+      "start": 73.605
+     }
+    ]
+   },
+   {
+    "start": 73.705,
+    "end": 74.445,
+    "words": [
+     {
+      "w": "con",
+      "start": 73.705
+     },
+     {
+      "w": "restaurantes",
+      "start": 73.865,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 74.445,
+    "end": 74.645,
+    "words": [
+     {
+      "w": "lo",
+      "start": 74.445
+     },
+     {
+      "w": "he",
+      "start": 74.545
+     },
+     {
+      "w": "hecho",
+      "start": 74.565
+     }
+    ]
+   },
+   {
+    "start": 74.645,
+    "end": 76.26,
+    "words": [
+     {
+      "w": "con",
+      "start": 74.645
+     },
+     {
+      "w": "gasolinerías",
+      "start": 74.825,
+      "key": true
+     },
+     {
+      "w": "todo",
+      "start": 75.605
+     }
+    ]
+   },
+   {
+    "start": 76.26,
+    "end": 77.18,
+    "words": [
+     {
+      "w": "Llena",
+      "start": 76.26
+     },
+     {
+      "w": "mis",
+      "start": 76.62
+     },
+     {
+      "w": "datos",
+      "start": 76.78
+     }
+    ]
+   },
+   {
+    "start": 77.18,
+    "end": 79.06,
+    "words": [
+     {
+      "w": "fiscales",
+      "start": 77.18,
+      "key": true
+     },
+     {
+      "w": "solicita",
+      "start": 78.04
+     }
+    ]
+   },
+   {
+    "start": 79.06,
+    "end": 79.54,
+    "words": [
+     {
+      "w": "la",
+      "start": 79.06
+     },
+     {
+      "w": "factura",
+      "start": 79.16,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 79.54,
+    "end": 80.5,
+    "words": [
+     {
+      "w": "me",
+      "start": 79.54
+     },
+     {
+      "w": "la",
+      "start": 79.64
+     },
+     {
+      "w": "envía",
+      "start": 79.72
+     },
+     {
+      "w": "al",
+      "start": 79.92
+     },
+     {
+      "w": "correo",
+      "start": 79.96,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 80.5,
+    "end": 81.36,
+    "words": [
+     {
+      "w": "y",
+      "start": 80.5
+     },
+     {
+      "w": "la",
+      "start": 80.88
+     },
+     {
+      "w": "guarda",
+      "start": 81.0
+     }
+    ]
+   },
+   {
+    "start": 81.36,
+    "end": 81.98,
+    "words": [
+     {
+      "w": "en",
+      "start": 81.36
+     },
+     {
+      "w": "una",
+      "start": 81.4
+     },
+     {
+      "w": "carpeta",
+      "start": 81.52
+     }
+    ]
+   },
+   {
+    "start": 81.98,
+    "end": 82.586,
+    "words": [
+     {
+      "w": "de",
+      "start": 81.98
+     },
+     {
+      "w": "Drive",
+      "start": 82.0,
+      "key": true
+     }
+    ]
+   },
+   {
+    "start": 82.586,
+    "end": 83.246,
+    "words": [
+     {
+      "w": "Pruébalo",
+      "start": 82.586,
+      "key": true
+     },
+     {
+      "w": "tú",
+      "start": 82.946
+     },
+     {
+      "w": "mismo",
+      "start": 83.046
+     }
+    ]
+   },
+   {
+    "start": 83.246,
+    "end": 83.946,
+    "words": [
+     {
+      "w": "y",
+      "start": 83.246
+     },
+     {
+      "w": "te",
+      "start": 83.386
+     },
+     {
+      "w": "vas",
+      "start": 83.406
+     },
+     {
+      "w": "a",
+      "start": 83.506
+     },
+     {
+      "w": "sorprender",
+      "start": 83.586
+     }
+    ]
+   },
+   {
+    "start": 83.946,
+    "end": 85.386,
+    "words": [
+     {
+      "w": "de",
+      "start": 83.946
+     },
+     {
+      "w": "lo",
+      "start": 84.106
+     },
+     {
+      "w": "fácil",
+      "start": 84.226
+     },
+     {
+      "w": "que",
+      "start": 84.566
+     },
+     {
+      "w": "es",
+      "start": 84.766
+     }
+    ]
+   },
+   {
+    "start": 85.386,
+    "end": 86.306,
+    "words": [
+     {
+      "w": "Espero",
+      "start": 85.386
+     },
+     {
+      "w": "te",
+      "start": 85.746
+     },
+     {
+      "w": "funcione",
+      "start": 85.886
+     }
+    ]
+   },
+   {
+    "start": 86.306,
+    "end": 87.326,
+    "words": [
+     {
+      "w": "y",
+      "start": 86.306
+     },
+     {
+      "w": "ahí",
+      "start": 86.606
+     },
+     {
+      "w": "me",
+      "start": 86.766
+     },
+     {
+      "w": "cuentas",
+      "start": 86.886
+     }
+    ]
+   },
+   {
+    "start": 87.326,
+    "end": 88.236,
+    "words": [
+     {
+      "w": "¿Qué",
+      "start": 87.326
+     },
+     {
+      "w": "tal",
+      "start": 87.586
+     },
+     {
+      "w": "te",
+      "start": 87.766
+     },
+     {
+      "w": "va?",
+      "start": 87.886
+     }
+    ]
+   }
+  ],
+  "broll": [
+   {
+    "id": "T1_B1_ticket_al_chat",
+    "start": 5.13,
+    "end": 7.34,
+    "anim": "ticketChat"
+   },
+   {
+    "id": "T1_B2_computadora_nube",
+    "start": 7.34,
+    "end": 10.12,
+    "anim": "computadoraNube"
+   },
+   {
+    "id": "T1_B3_factura_correo",
+    "start": 10.12,
+    "end": 12.9,
+    "anim": "facturaCorreo"
+   },
+   {
+    "id": "T2_B4_tickets_reloj",
+    "start": 12.9,
+    "end": 16.74,
+    "anim": "ticketsReloj"
+   },
+   {
+    "id": "T2_B5_cinco_minutos",
+    "start": 16.74,
+    "end": 20.25,
+    "anim": "cincoMinutos"
+   },
+   {
+    "id": "T2_correccion_asterisco",
+    "start": 20.25,
+    "end": 25.5,
+    "anim": "correccion"
+   },
+   {
+    "id": "T3_B6_logo_grok_bot",
+    "start": 31.44,
+    "end": 34.14,
+    "anim": "logo",
+    "props": {
+     "src": "reels/facturas-grok-bot/logos/grokbot.png",
+     "nombre": "Grok Bot",
+     "pildora": "Mi favorita"
+    }
+   },
+   {
+    "id": "T5_B13_revisa_ticket",
+    "start": 66.75,
+    "end": 70.61500000000001,
+    "anim": "ticketLupa"
+   },
+   {
+    "id": "T5_B14a_entra_portal",
+    "start": 70.61500000000001,
+    "end": 72.275,
+    "anim": "entraPortal"
+   },
+   {
+    "id": "T5_B15_iconos",
+    "start": 72.275,
+    "end": 76.21000000000001,
+    "anim": "iconos",
+    "props": {
+     "t": [
+      0.53,
+      1.59,
+      2.55
+     ]
+    }
+   },
+   {
+    "id": "T5_B14b_formulario",
+    "start": 76.21000000000001,
+    "end": 79.49000000000001,
+    "anim": "formulario",
+    "props": {
+     "boton": 2.13
+    }
+   },
+   {
+    "id": "T5_B16_correo_drive",
+    "start": 79.49000000000001,
+    "end": 82.536,
+    "anim": "correoDrive",
+    "props": {
+     "aDrive": 1.51
+    }
+   },
+   {
+    "id": "T6_pruebalo",
+    "start": 82.536,
+    "end": 85.336,
+    "anim": "pruebalo"
+   },
+   {
+    "id": "T6_B17_pregunta",
+    "start": 85.336,
+    "end": 88.5,
+    "anim": "pregunta"
+   }
+  ],
+  "sfx": [
+   {
+    "t": 5.05,
+    "s": "whoosh"
+   },
+   {
+    "t": 34.08,
+    "s": "whoosh"
+   },
+   {
+    "t": 66.68,
+    "s": "whoosh"
+   },
+   {
+    "t": 17.09,
+    "s": "tick",
+    "vol": 0.3
+   },
+   {
+    "t": 20.3,
+    "s": "pop",
+    "vol": 0.25
+   },
+   {
+    "t": 31.5,
+    "s": "pop",
+    "vol": 0.25
+   },
+   {
+    "t": 72.805,
+    "s": "pop",
+    "vol": 0.25
+   },
+   {
+    "t": 73.865,
+    "s": "pop",
+    "vol": 0.25
+   },
+   {
+    "t": 74.825,
+    "s": "pop",
+    "vol": 0.25
+   },
+   {
+    "t": 78.34,
+    "s": "click",
+    "vol": 0.3
+   },
+   {
+    "t": 85.386,
+    "s": "pop",
+    "vol": 0.25
+   }
+  ],
+  "subY": {
+   "cara": 606,
+   "pantalla": 1575
+  },
+  "cierre": {
+   "start": 88.5
+  }
+ }
+}
