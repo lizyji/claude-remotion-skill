@@ -30,10 +30,10 @@ const CARA: [number, number][] = [
   [750, 847],
   [1037, 1339],
   [1654, 1782],
-  [2672, 2805],
+  // El cierre (89.07–93.5 s) va sin panel: solo Manuel hablando.
 ];
 const FIN_VOZ = 93.5; // fin del video de Manuel
-const CIERRE: [number, number] = [93.4, 96.0]; // tarjeta final a pantalla completa
+const CIERRE: [number, number] = [93.5, 93.5]; // sin tarjeta final: termina con Manuel hablando
 // "Ponle pausa": la pantalla de ideas se queda QUIETA (cuadro más nítido) 3.4 s
 const PAUSA: [number, number] = [77.4, 80.8];
 
@@ -131,7 +131,7 @@ const B2Logos: React.FC<{ t0: number }> = ({ t0 }) => {
   const marcas = [
     { en: 5.62, logo: "real/grok-logo.svg", h: 78, nombre: "Grok Bot", fuente: "xAI · grok.com" },
     { en: 6.62, logo: "real/muse-logo.svg", h: 96, nombre: "Muse", fuente: "Meta · muse.ai" },
-    { en: 8.1, logo: "real/duet-app-icon.svg", h: 104, gris: true, nombre: "Claude Duet", fuente: "Anthropic · claude.com" },
+    { en: 8.1, logo: "real/duet-app-icon.svg", h: 104, gris: true /* en color, por pedido */, nombre: "Claude Duet", fuente: "Anthropic · claude.com" },
   ];
   return (
     <>
@@ -143,7 +143,7 @@ const B2Logos: React.FC<{ t0: number }> = ({ t0 }) => {
           <Pop key={m.nombre} en={m.en - t0} style={{ flex: 1 }} desde={50}>
             <Card style={{ height: 262, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 14 }}>
               <div style={{ height: 104, display: "flex", alignItems: "center" }}>
-                <Img src={R(m.logo)} style={{ height: m.h, filter: "gris" in m ? "grayscale(1) contrast(1.6)" : "grayscale(1) brightness(0)", borderRadius: 22, border: "gris" in m ? `2px solid ${color.negro}` : "none" }} />
+                <Img src={R(m.logo)} style={{ height: m.h, filter: "gris" in m ? "none" : "grayscale(1) brightness(0)", borderRadius: 22, border: "gris" in m ? `2px solid ${color.negro}` : "none" }} />
               </div>
               <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 40, color: color.negro }}>{m.nombre}</div>
               <Fuente>{m.fuente}</Fuente>
@@ -178,27 +178,27 @@ const B3Pregunta: React.FC<{ t0: number }> = ({ t0 }) => {
   );
 };
 
-// T2 · B3b · "te explico qué es y por qué te podría aportar valor" (foto real de Claude Duet)
+// T2 · B3b · "te explico qué es y por qué te podría aportar valor" (b-roll de stock, Pexels)
 const B3Valor: React.FC<{ t0: number }> = ({ t0 }) => {
   const t = useT();
   return (
     <>
-      <Img
-        src={R("real/duet-persona.jpg")}
-        style={{ position: "absolute", top: 0, left: 0, width: 1080, height: PANEL_FIN, objectFit: "cover", objectPosition: "72% 55%", transform: `scale(${1.04 + t * 0.012})` }}
+      <OffthreadVideo
+        src={R("real/pexels-5983649-hombre-celular.mp4")} muted startFrom={30}
+        style={{ position: "absolute", top: 0, left: 0, width: 1080, height: PANEL_FIN, objectFit: "cover", objectPosition: "50% 30%", transform: `scale(${1.02 + t * 0.01})` }}
       />
       <Abs style={{ top: 300, left: 60, display: "flex", flexDirection: "column", gap: 18 }}>
         <Pop en={13.38 - t0}><Pill tono="blanco" size={36}><b style={{ color: color.naranja }}>1</b> Qué es</Pill></Pop>
         <Pop en={14.9 - t0}><Pill tono="blanco" size={36}><b style={{ color: color.naranja }}>2</b> Por qué te aporta valor</Pill></Pop>
       </Abs>
       <Abs style={{ top: 520, right: 40 }}>
-        <Pill tono="blanco" size={20} style={{ padding: "6px 16px", border: "none" }}>Imagen: Claude Duet · claude.com</Pill>
+        <Pill tono="blanco" size={20} style={{ padding: "6px 16px", border: "none" }}>Video: Pexels</Pill>
       </Abs>
     </>
   );
 };
 
-// T3 · B7 · te contacta si tiene una duda o cuando ya acabó (foto real de Muse)
+// T3 · B7 · te contacta si tiene una duda o cuando ya acabó (b-roll de stock, Pexels)
 const Notif: React.FC<{ texto: string; check?: boolean }> = ({ texto, check }) => (
   <Card style={{ width: 470, padding: "18px 24px", display: "flex", alignItems: "center", gap: 18 }}>
     <div style={{ width: 62, height: 62, borderRadius: 18, background: check ? color.naranja : color.negro, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
@@ -218,16 +218,16 @@ const B7Contacta: React.FC<{ t0: number }> = ({ t0 }) => {
   const t = useT();
   return (
     <>
-      <Img
-        src={R("real/muse-hero.jpg")}
-        style={{ position: "absolute", top: 0, left: 0, width: 1080, height: PANEL_FIN, objectFit: "cover", objectPosition: "30% 40%", transform: `scale(${1.05 + t * 0.012})`, transformOrigin: "30% 50%" }}
+      <OffthreadVideo
+        src={R("real/pexels-7279035-mensaje-celular.mp4")} muted startFrom={120}
+        style={{ position: "absolute", top: 0, left: 0, width: 1080, height: PANEL_FIN, objectFit: "cover", objectPosition: "50% 78%", transform: `scale(${1.0 + t * 0.012})` }}
       />
-      <Abs style={{ top: 232, right: 40, display: "flex", flexDirection: "column", gap: 16 }}>
+      <Abs style={{ top: 232, right: 30, display: "flex", flexDirection: "column", gap: 16 }}>
         <Pop en={26.25 - t0} desde={-30}><Notif texto="Tengo una duda" /></Pop>
         <Pop en={27.0 - t0} desde={-30}><Notif texto="Ya terminé" check /></Pop>
       </Abs>
       <Abs style={{ top: 520, left: 40 }}>
-        <Pill tono="blanco" size={20} style={{ padding: "6px 16px", border: "none" }}>Imagen: Meta · muse.ai</Pill>
+        <Pill tono="blanco" size={20} style={{ padding: "6px 16px", border: "none" }}>Video: Pexels</Pill>
       </Abs>
     </>
   );
@@ -331,32 +331,40 @@ const B10Ojo: React.FC<{ t0: number }> = ({ t0 }) => {
 
 // T5 · B13 · Skills = prompts que se guardan para siempre → resultado similar
 const Prompt: React.FC<{ rot: number }> = ({ rot }) => (
-  <Card style={{ width: 200, height: 130, padding: "18px 20px", transform: `rotate(${rot}deg)`, position: "absolute" }}>
+  <Card style={{ width: 200, height: 130, padding: "18px 20px", transform: `rotate(${rot}deg)` }}>
     <div style={{ fontFamily: font.texto, fontWeight: 800, fontSize: 24, color: color.negro, marginBottom: 10 }}>Prompt</div>
     {[150, 120, 140].map((w, i) => (
       <div key={i} style={{ width: w, height: 10, borderRadius: 5, background: i === 1 ? color.naranja : "#C9CFC9", marginBottom: 10 }} />
     ))}
   </Card>
 );
+const Flecha: React.FC<{ p: number }> = ({ p }) => (
+  <svg width="70" height="40" viewBox="0 0 70 40" style={{ opacity: p }}>
+    <path d="M4 20 H58 M44 8 L60 20 L44 32" fill="none" stroke={color.negro} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round"
+      pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+  </svg>
+);
 const B13Skills: React.FC<{ t0: number }> = ({ t0 }) => {
-  const g = usePop(56.4 - t0, "suave"); // "se van guardando"
+  const f1 = usePop(56.3 - t0, "suave");
+  const f2 = usePop(58.1 - t0, "suave");
   return (
     <>
       <Abs style={{ top: ZONA.top + 4, left: 60, right: 60, display: "flex", alignItems: "center", justifyContent: "center", gap: 18 }}>
         <Pop en={0.05}><Pill tono="naranja" size={34}>3 · Skills</Pill></Pop>
         <Pop en={55.6 - t0}><span style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 40, color: color.negro }}>= prompts que se guardan</span></Pop>
       </Abs>
-      <Abs style={{ top: 300, left: 60, right: 60, height: 250, display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-        {/* Prompts que entran a la carpeta */}
-        <div style={{ position: "relative", width: 260, height: 200 }}>
-          {[-6, 3, -2].map((r, i) => (
-            <div key={i} style={{ position: "absolute", left: 20, top: 30, transform: `translateX(${g * (90 - i * 12)}px) scale(${1 - g * 0.35})`, opacity: 1 - g * 0.85 }}>
+      <Abs style={{ top: 300, left: 40, right: 40, height: 230, display: "flex", alignItems: "center", justifyContent: "center", gap: 14 }}>
+        {/* Pila de prompts */}
+        <div style={{ position: "relative", width: 240, height: 200 }}>
+          {[-7, 4, -1].map((r, i) => (
+            <div key={i} style={{ position: "absolute", left: 10 + i * 8, top: 22 + i * 8 }}>
               <Pop en={55.65 - t0 + i * 0.12}><Prompt rot={r} /></Pop>
             </div>
           ))}
         </div>
+        <Flecha p={f1} />
         <Pop en={56.35 - t0}>
-          <Card fondo={color.negro} style={{ width: 230, height: 200, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 6 }}>
+          <Card fondo={color.negro} style={{ width: 220, height: 200, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 6 }}>
             <svg width="90" height="70" viewBox="0 0 90 70">
               <path d="M6 14 Q6 6 14 6 H34 L42 15 H76 Q84 15 84 23 V60 Q84 66 76 66 H14 Q6 66 6 58 Z" fill="none" stroke={color.blanco} strokeWidth="5" strokeLinejoin="round" />
             </svg>
@@ -364,13 +372,14 @@ const B13Skills: React.FC<{ t0: number }> = ({ t0 }) => {
             <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 30, color: color.naranja }}>para siempre</div>
           </Card>
         </Pop>
+        <Flecha p={f2} />
         <Pop en={58.2 - t0}>
-          <Card style={{ width: 330, height: 200, padding: "20px 24px", display: "flex", flexDirection: "column", justifyContent: "center", gap: 12 }}>
+          <Card style={{ width: 290, height: 200, padding: "20px 22px", display: "flex", flexDirection: "column", justifyContent: "center", gap: 12 }}>
             <div style={{ fontFamily: font.texto, fontWeight: 800, fontSize: 30, color: color.negro, lineHeight: 1.1 }}>Resultado muy similar</div>
-            <div style={{ display: "flex", gap: 12 }}>
+            <div style={{ display: "flex", gap: 10 }}>
               {[0, 1, 2].map((i) => (
                 <Pop key={i} en={58.45 - t0 + i * 0.14}>
-                  <svg width="58" height="58" viewBox="0 0 52 52"><circle cx="26" cy="26" r="23" fill={color.naranja} stroke={color.negro} strokeWidth="2.5" /><path d="M15 27 L23 35 L38 18" fill="none" stroke="#fff" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                  <svg width="54" height="54" viewBox="0 0 52 52"><circle cx="26" cy="26" r="23" fill={color.naranja} stroke={color.negro} strokeWidth="2.5" /><path d="M15 27 L23 35 L38 18" fill="none" stroke="#fff" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" /></svg>
                 </Pop>
               ))}
             </div>
@@ -438,7 +447,6 @@ const PLAN: { id: string; start: number; end: number; C: React.FC<{ t0: number }
   { id: "T4_B10_jefe-especialistas", start: 34.567, end: 41.67, C: B10Equipo },
   { id: "T4_B10b_tu-solo-miras", start: 41.67, end: 44.633, C: B10Ojo },
   { id: "T5_B13_skills", start: 55.133, end: 59.4, C: B13Skills },
-  { id: "T7_B19a_resumen", start: 89.067, end: 93.5, C: B19Resumen },
 ];
 
 // Efectos: "whoosh" SOLO 3 veces; pops/ticks sutiles en apariciones clave. Sin música.
@@ -450,9 +458,7 @@ const SFX: { t: number; s: "whoosh" | "pop" | "click" | "tick"; v?: number }[] =
   { t: 34.5, s: "whoosh" },
   { t: 37.35, s: "pop" }, { t: 38.15, s: "click" },
   { t: 58.45, s: "tick" },
-  { t: 77.4, s: "click" },
-  { t: 89.3, s: "pop" },
-  { t: 93.35, s: "whoosh" },
+  { t: 77.35, s: "whoosh" },
 ];
 
 // ── Composición ─────────────────────────────────────────────────────────────
@@ -479,8 +485,6 @@ export const AsistentesIA: React.FC<{ reel: ReelData }> = ({ reel }) => {
       {/* "Ponle pausa": pantalla de ideas QUIETA y legible */}
       {pausa ? <Img src={R("pausa_ideas.png")} style={{ position: "absolute", top: 0, left: 0, width: 1080, height: 1920 }} /> : null}
 
-      {/* Difuminado de OMNA y datos reales en las tomas del monitor */}
-      <Difuminados t={t} />
 
       {/* Panel superior (2.5 in) solo mientras se ve la cara */}
       {cara && !enCierre ? (
@@ -508,11 +512,6 @@ export const AsistentesIA: React.FC<{ reel: ReelData }> = ({ reel }) => {
 
       {/* Subtítulos (siguen el audio); ocultos en el cierre */}
       {bloque && !enCierre ? <Subtitulos bloque={bloque} t={t} y={SUB_Y} /> : null}
-
-      {/* Cierre a pantalla completa */}
-      <Sequence from={f(CIERRE[0])} durationInFrames={f(CIERRE[1]) - f(CIERRE[0])}>
-        <Cierre />
-      </Sequence>
 
       {SFX.map((s, i) => (
         <Sequence key={i} from={f(s.t)} durationInFrames={f(1.2)} layout="none">
