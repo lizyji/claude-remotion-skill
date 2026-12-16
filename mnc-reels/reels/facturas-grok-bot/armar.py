@@ -71,7 +71,7 @@ broll = [
     {"id": "T5_B16_correo_drive", "start": t_me - 0.05, "end": t_prueba - 0.05, "anim": "correoDrive",
      "props": {"aDrive": round(t_guarda - (t_me - 0.05), 2)}},
     {"id": "T6_pruebalo", "start": t_prueba - 0.05, "end": t_espero - 0.05, "anim": "pruebalo"},
-    {"id": "T6_B17_pregunta", "start": t_espero - 0.05, "end": DUR_M, "anim": "pregunta"},
+    # Cierre: solo la cara de Manuel (sin pregunta, por pedido de Lizzy)
 ]
 
 # Subtítulos: bloques de ≤21 caracteres; la frase corregida va en su propio bloque
@@ -126,20 +126,18 @@ sfx = [
     {"t": t_rest, "s": "pop", "vol": 0.25},
     {"t": t_gas, "s": "pop", "vol": 0.25},
     {"t": t_solicita + 0.3, "s": "click", "vol": 0.3},
-    {"t": t_espero, "s": "pop", "vol": 0.25},
 ]
 
 ov = {
     "slug": r["slug"],
     "duracionManuel": DUR_M,
-    "duracion": round(DUR_M + 2.0, 3),
+    "duracion": DUR_M,
     "manuel": r["manuel"],
     "segmentos": [{"start": a, "end": b, "tipo": c} for a, b, c in SEG],
     "subs": nuevos,
     "broll": broll,
     "sfx": sfx,
     "subY": {"cara": 606, "pantalla": 1575},
-    "cierre": {"start": DUR_M},
 }
 (AQUI / "reel_overlay.json").write_text(json.dumps({"reel": ov}, ensure_ascii=False, indent=1), encoding="utf-8")
 for s in nuevos:

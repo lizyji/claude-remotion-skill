@@ -2,7 +2,7 @@
  "reel": {
   "slug": "facturas-grok-bot",
   "duracionManuel": 88.5,
-  "duracion": 90.5,
+  "duracion": 88.5,
   "manuel": "reels/facturas-grok-bot/manuel.mp4",
   "segmentos": [
    {
@@ -2234,12 +2234,6 @@
     "start": 82.536,
     "end": 85.336,
     "anim": "pruebalo"
-   },
-   {
-    "id": "T6_B17_pregunta",
-    "start": 85.336,
-    "end": 88.5,
-    "anim": "pregunta"
    }
   ],
   "sfx": [
@@ -2289,19 +2283,11 @@
     "t": 78.34,
     "s": "click",
     "vol": 0.3
-   },
-   {
-    "t": 85.386,
-    "s": "pop",
-    "vol": 0.25
    }
   ],
   "subY": {
    "cara": 606,
    "pantalla": 1575
-  },
-  "cierre": {
-   "start": 88.5
   }
  }
 }
