@@ -11,8 +11,8 @@ import { Subtitulos } from "../../components/Subtitulos";
 import type { BloqueSub } from "../../reel/types";
 import { B1, B2, B3, B4a, B4b, B5, B6, B7, B8a, B8b, B9a, B9b, Cierre, PANEL_H } from "./clips";
 
-export const FIN_VOZ = 44.0; // termina "Es gratis." (se quita la "M" del final)
-export const DURACION = 45.6;
+export const FIN_VOZ = 44.3; // termina "Es gratis." (la "s" final suena hasta ~44.2 s)
+export const DURACION = 45.9;
 
 type Clip = { id: string; nombre: string; start: number; end: number; C: React.FC<{ start: number; end: number }> };
 export const CLIPS: Clip[] = [
@@ -100,7 +100,7 @@ export const WWEXReel: React.FC = () => {
   const t = frame / fps;
   const f = (s: number) => Math.round(s * fps);
   const bloque = t < FIN_VOZ ? SUBS.find((b) => t >= b.start && t < b.end) : undefined;
-  const vozVol = (fr: number) => interpolate(fr / fps, [FIN_VOZ - 0.06, FIN_VOZ], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const vozVol = (fr: number) => interpolate(fr / fps, [FIN_VOZ - 0.1, FIN_VOZ], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
   return (
     <AbsoluteFill style={{ background: theme.color.verde }}>

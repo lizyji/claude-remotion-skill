@@ -97,20 +97,22 @@ const Card: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }>
   <div style={{ background: color.blanco, border: theme.card.border, borderRadius: theme.card.radius, boxSizing: "border-box", ...style }}>{children}</div>
 );
 
-// Foto real (wwex.com) en escala de grises, con paneo lento: sin azules en pantalla.
+// Foto real (wwex.com) a color, con paneo lento.
 const Foto: React.FC<{ src: string; T: number; t0: number; t1: number; foco?: string; style?: React.CSSProperties }> = ({ src, T, t0, t1, foco = "50% 50%", style }) => {
   const z = interpolate(T, [t0, t1], [1.04, 1.14], clamp);
   return (
     <div style={{ overflow: "hidden", borderRadius: theme.card.radius, border: theme.card.border, boxSizing: "border-box", ...style }}>
-      <Img src={A(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: foco, filter: "grayscale(1) contrast(1.08)", transform: `scale(${z})` }} />
+      <Img src={A(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: foco, transform: `scale(${z})` }} />
     </div>
   );
 };
 
 // ---------- íconos (línea negra + acento naranja) ----------
 export const Candado: React.FC<{ size?: number; cerrado?: number }> = ({ size = 120, cerrado = 1 }) => (
-  <svg width={size} height={size * 1.15} viewBox="0 0 100 115">
-    <path d={`M28 ${52 - 12 * (1 - cerrado)} V36 a22 22 0 0 1 44 0 V${52 - 12 * (1 - cerrado)}`} fill="none" stroke={color.negro} strokeWidth="9" strokeLinecap="round" />
+  <svg width={size} height={size * 1.15} viewBox="0 0 100 115" style={{ overflow: "visible" }}>
+    <g transform={`translate(0 ${-16 * (1 - cerrado)}) rotate(${-28 * (1 - cerrado)} 72 52)`}>
+      <path d="M28 52 V36 a22 22 0 0 1 44 0 V52" fill="none" stroke={color.negro} strokeWidth="9" strokeLinecap="round" />
+    </g>
     <rect x="12" y="50" width="76" height="60" rx="12" fill={color.naranja} stroke={color.negro} strokeWidth="6" />
     <circle cx="50" cy="76" r="7" fill={color.negro} />
     <rect x="47" y="78" width="6" height="16" rx="3" fill={color.negro} />
@@ -181,10 +183,10 @@ const Personas: React.FC<{ size?: number }> = ({ size = 130 }) => (
 );
 
 const LogoWWEX: React.FC<{ w: number }> = ({ w }) => (
-  // Logo real de wwex.com, en negro (blanco y negro, como pide el guion)
-  <Img src={A("wwex_logo.svg")} style={{ width: w, filter: "brightness(0)" }} />
+  // Logo real de wwex.com, a color
+  <Img src={A("wwex_logo.svg")} style={{ width: w }} />
 );
-const LogoAWS: React.FC<{ h: number }> = ({ h }) => <Img src={A("aws_logo_negro.png")} style={{ height: h }} />;
+const LogoAWS: React.FC<{ h: number }> = ({ h }) => <Img src={A("aws_logo_color.png")} style={{ height: h }} />;
 
 // =====================================================================================
 // TOMA 1
@@ -323,17 +325,47 @@ export const B3: React.FC<{ start: number; end: number }> = ({ start, end }) => 
   );
 };
 
-// B4a · "$10M liberados" con foto real del equipo de Worldwide Express
+// B4a · "$10M liberados": el candado se abre y salen los billetes (caja liberada)
+const Billete: React.FC<{ w?: number }> = ({ w = 120 }) => (
+  <svg width={w} height={w * 0.55} viewBox="0 0 120 66">
+    <rect x="3" y="3" width="114" height="60" rx="10" fill={color.blanco} stroke={color.negro} strokeWidth="5" />
+    <circle cx="60" cy="33" r="16" fill="none" stroke={color.naranja} strokeWidth="5" />
+    <text x="60" y="44" textAnchor="middle" fontFamily="Readex Pro" fontWeight="700" fontSize="30" fill={color.negro}>$</text>
+  </svg>
+);
 export const B4a: React.FC<{ start: number; end: number }> = ({ start, end }) => {
   const T = useT(start);
   const sp = useSp(T);
   const p = sp(start + 0.25, "golpe"); // "10 millones"
+  const abre = interpolate(T, [12.2, 12.6], [1, 0], { ...clamp, easing: theme.ease.out }); // el candado se abre
   const pCaja = sp(12.9); // "caja"
   const pVez = sp(13.5, "golpe"); // "de una sola vez"
+  const billetes = [
+    [-150, -40, -18],
+    [130, -70, 14],
+    [-90, -150, -8],
+    [80, -170, 22],
+    [0, -120, 4],
+    [170, 30, 30],
+    [-190, 50, -28],
+  ];
   return (
-    <Panel T={T} start={start} end={end} fuente="Fuente: AWS, caso Worldwide Express, 2026 · Foto: wwex.com">
-      <Foto src="expertise.jpg" T={T} t0={start} t1={end} foco="60% 40%" style={{ position: "absolute", left: 60, top: 150, width: 400, height: 385 }} />
-      <div style={{ position: "absolute", left: 500, top: 160, width: 530 }}>
+    <Panel T={T} start={start} end={end} fuente={FUENTE_AWS}>
+      <div style={{ position: "absolute", left: 90, top: 210, width: 360, height: 320 }}>
+        {billetes.map(([dx, dy, r], i) => {
+          const q = interpolate(T, [12.45 + i * 0.07, 13.1 + i * 0.07], [0, 1], { ...clamp, easing: theme.ease.out });
+          const flota = 6 * Math.sin(T * 3 + i);
+          return (
+            <div key={i} style={{ position: "absolute", left: 120 + dx * q, top: 150 + dy * q + flota, transform: `rotate(${r * q}deg) scale(${lerp(q, 0.3, 1)})`, opacity: q }}>
+              <Billete w={120} />
+            </div>
+          );
+        })}
+        <div style={{ position: "absolute", left: 105, top: 90, transform: `scale(${lerp(p, 0.4, 1)})`, opacity: p }}>
+          <Candado size={150} cerrado={abre} />
+        </div>
+      </div>
+      <div style={{ position: "absolute", left: 520, top: 160, width: 520 }}>
         <Titulo size={150} style={{ color: color.naranja, transform: `scale(${lerp(p, 0.5, 1)})`, transformOrigin: "left center", opacity: p }}>
           $10M
         </Titulo>
