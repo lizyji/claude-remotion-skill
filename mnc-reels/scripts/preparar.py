@@ -23,8 +23,8 @@ from bloques import bloques
 UMBRAL_DB, MIN_SIL, PAD_DESPUES, PAD_ANTES, MIN_CORTE = -38, 0.3, 0.10, 0.08, 0.12
 
 
-def silencios(video):
-    err = sh(["ffmpeg", "-v", "info", "-i", str(video), "-af", f"silencedetect=noise={UMBRAL_DB}dB:d={MIN_SIL}", "-f", "null", "-"]).stderr
+def silencios(video, umbral=UMBRAL_DB, minimo=MIN_SIL):
+    err = sh(["ffmpeg", "-v", "info", "-i", str(video), "-af", f"silencedetect=noise={umbral}dB:d={minimo}", "-f", "null", "-"]).stderr
     ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", err)]
     fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", err)]
     total = duracion(video)
@@ -56,17 +56,21 @@ def main():
     ap.add_argument("--slug", required=True)
     ap.add_argument("--palabras")
     ap.add_argument("--quitar", action="append", default=[], help="tramo a quitar, p. ej. 12.3-14.1")
+    ap.add_argument("--umbral", type=float, default=UMBRAL_DB, help="dB de silencio; súbelo (p. ej. -33) si hay ruido de cuarto")
+    ap.add_argument("--min-sil", type=float, default=MIN_SIL, help="duración mínima del silencio en s")
+    ap.add_argument("--solo-energia", action="store_true",
+                    help="no proteger los intervalos de whisper (suelen alargarse dentro de la pausa); los márgenes siguen aplicando")
     a = ap.parse_args()
 
     video = Path(a.video)
     palabras = leer(Path(a.palabras)) if a.palabras else []
-    sils, total = silencios(video)
+    sils, total = silencios(video, a.umbral, a.min_sil)
 
     cortes = []
     for s, e in sils:
         cs, ce = (0.0 if s <= 0.05 else s + PAD_DESPUES), (total if e >= total - 0.05 else e - PAD_ANTES)
         if ce - cs >= MIN_CORTE:
-            cortes += restar(cs, ce, [(p["start"], p["end"]) for p in palabras])
+            cortes += restar(cs, ce, [] if a.solo_energia else [(p["start"], p["end"]) for p in palabras])
     for q in a.quitar:
         s, e = map(float, q.split("-"))
         cortes.append((s, e))
@@ -105,7 +109,7 @@ def main():
     vf = f"select='{sel}',setpts=N/FRAME_RATE/TB,fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1"
     af = f"aselect='{sel}',asetpts=N/SR/TB,aresample=48000"
     tmp = work / "recortado.mkv"
-    sh(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-vf", vf, "-af", af, "-c:v", "libx264", "-crf", "14", "-preset", "fast", "-c:a", "pcm_s16le", str(tmp)])
+    sh(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-map", "0:v:0", "-map", "0:a:0", "-vf", vf, "-af", af, "-c:v", "libx264", "-crf", "15", "-preset", "veryfast", "-c:a", "pcm_s16le", str(tmp)])
 
     # 2) loudnorm dos pasadas → −14 LUFS
     medir = sh(["ffmpeg", "-v", "info", "-i", str(tmp), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"]).stderr
