@@ -44,7 +44,7 @@ def ass(path):
     out = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
            "[V4+ Styles]",
            "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
-           "Style: S,Poppins ExtraBold,104,&H00FFFFFF,&H00FFFFFF,&H00141414,&H00141414,0,0,0,0,100,100,0,0,1,8,0,5,20,20,0,1", "",
+           "Style: S,Poppins ExtraBold,122,&H00FFFFFF,&H00FFFFFF,&H00141414,&H00141414,0,0,0,0,100,100,0,0,1,8,0,5,20,20,0,1", "",
            "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text"]
     G = bloques()
     for k, g in enumerate(G):
@@ -74,6 +74,10 @@ def lee_wav(p):
     return a
 
 
+# Remotion entrega yuvj420p bt601; se convierte explícito a bt709 para conservar los hex de marca.
+BT709 = "scale=in_color_matrix=bt601:in_range=pc:out_color_matrix=bt709:out_range=tv,format=yuv420p,setparams=colorspace=bt709:range=tv:color_primaries=bt709:color_trc=bt709"
+
+
 def main():
     out, work = RAIZ / "out/fde", RAIZ / "reels/fde/work"
     G = ass(work / "subs.ass")
@@ -94,13 +98,13 @@ def main():
     nf = round(DUR * 30)
     # Borde inferior del panel: fundido corto dentro de los mismos 600 px.
     fc = (f"color=white:s=1080x{PANEL}:r=30,format=gray,geq=lum='if(lt(Y,568),255,255*(599-Y)/31)',trim=end_frame=1,loop=-1:1,setpts=N/30/TB[m];"
-          f"[1:v]format=yuv420p[p0];[p0][m]alphamerge[p];")
+          f"[1:v]{BT709}[p0];[p0][m]alphamerge[p];")
     fc += (f"[0:v]trim=end_frame={nf},setpts=PTS-STARTPTS,fps=30[a];[a][p]overlay=0:0:shortest=1[b];"
            f"[b]ass={work}/subs.ass:fontsdir={RAIZ}/public/fonts,format=yuv420p,setsar=1[c];"
-           f"[2:v]format=yuv420p,setsar=1,fps=30[d];[c][d]concat=n=2:v=1[v];"
+           f"[2:v]{BT709},setsar=1,fps=30[d];[c][d]concat=n=2:v=1[v];"
            f"[0:a]aresample={SR},apad[va];[va][3:a]amix=inputs=2:duration=shortest:normalize=0,alimiter=limit=0.89:level=0[x]")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(RAIZ / "public" / r["manuel"]), "-i", str(out / "panel.mp4"), "-i", str(out / "cierre.mp4"),
-                    "-i", str(work / "sfx.wav"), "-filter_complex", fc, "-map", "[v]", "-map", "[x]", "-r", "30", "-c:v", "libx264", "-crf", "18",
+                    "-i", str(work / "sfx.wav"), "-filter_complex", fc, "-map", "[v]", "-map", "[x]", "-r", "30", "-c:v", "libx264", "-crf", "21",
                     "-preset", "veryfast", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", str(out / "fde_final.mp4")], check=True)
 
 

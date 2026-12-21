@@ -404,8 +404,8 @@ const Titular: React.FC<{ img: string; t: number; w: number; bg: string; style: 
 );
 const Titulares = () => (
   <>
-    <Titular img="t_semafor.png" t={at(319)} w={620} bg="#F8F4D7" style={{ left: 40, top: 136 }} />
-    <Titular img="t_tc.png" t={at(321)} w={600} bg="#0A8935" style={{ left: 60, top: 270 }} />
+    <Titular img="t_semafor.png" t={at(319)} w={570} bg="#F8F4D7" style={{ left: 40, top: 136 }} />
+    <Titular img="t_tc.png" t={at(321)} w={550} bg="#0A8935" style={{ left: 60, top: 270 }} />
     <Titular img="t_fortune.png" t={at(323)} w={400} bg="#fff" style={{ left: 640, top: 200 }} />
     <Fuente>Fuente: Semafor, jul 2025 · TechCrunch, jul 2026 · Fortune, sep 2026</Fuente>
   </>
@@ -429,7 +429,7 @@ const Logos = () => {
 const Oportunidades = () => {
   return (
     <>
-      <div style={{ position: "absolute", left: 0, top: 0, width: 540, height: 600, overflow: "hidden" }}><Vid v="5" /></div>
+      <div style={{ position: "absolute", left: 0, top: 0, width: 540, height: 600, overflow: "hidden" }}><Vid v="15" /></div>
       <div style={{ position: "absolute", left: 540, top: 0, width: 540, height: 600, overflow: "hidden", borderLeft: `6px solid ${C.naranja}` }}><Vid v="132" /></div>
       <Pop t={at(344)} style={{ position: "absolute", left: 0, right: 0, top: 300, textAlign: "center" }}><Pill naranja s={76}>Oportunidades</Pill></Pop>
       <Pop t={at(347)} style={{ position: "absolute", left: 40, bottom: 66 }}><Pill s={42}>para negocios</Pill></Pop>
