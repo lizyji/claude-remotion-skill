@@ -23,8 +23,8 @@ from bloques import bloques
 UMBRAL_DB, MIN_SIL, PAD_DESPUES, PAD_ANTES, MIN_CORTE = -38, 0.3, 0.10, 0.08, 0.12
 
 
-def silencios(video):
-    err = sh(["ffmpeg", "-v", "info", "-i", str(video), "-af", f"silencedetect=noise={UMBRAL_DB}dB:d={MIN_SIL}", "-f", "null", "-"]).stderr
+def silencios(video, umbral=UMBRAL_DB):
+    err = sh(["ffmpeg", "-v", "info", "-i", str(video), "-af", f"silencedetect=noise={umbral}dB:d={MIN_SIL}", "-f", "null", "-"]).stderr
     ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", err)]
     fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", err)]
     total = duracion(video)
@@ -56,11 +56,12 @@ def main():
     ap.add_argument("--slug", required=True)
     ap.add_argument("--palabras")
     ap.add_argument("--quitar", action="append", default=[], help="tramo a quitar, p. ej. 12.3-14.1")
+    ap.add_argument("--umbral", type=float, default=UMBRAL_DB, help="dB para detectar silencios (tomas con ruido de cuarto: -32)")
     a = ap.parse_args()
 
     video = Path(a.video)
     palabras = leer(Path(a.palabras)) if a.palabras else []
-    sils, total = silencios(video)
+    sils, total = silencios(video, a.umbral)
 
     cortes = []
     for s, e in sils:
@@ -105,7 +106,7 @@ def main():
     vf = f"select='{sel}',setpts=N/FRAME_RATE/TB,fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1"
     af = f"aselect='{sel}',asetpts=N/SR/TB,aresample=48000"
     tmp = work / "recortado.mkv"
-    sh(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-vf", vf, "-af", af, "-c:v", "libx264", "-crf", "14", "-preset", "fast", "-c:a", "pcm_s16le", str(tmp)])
+    sh(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-vf", vf, "-af", af, "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-c:a", "pcm_s16le", str(tmp)])
 
     # 2) loudnorm dos pasadas → −14 LUFS
     medir = sh(["ffmpeg", "-v", "info", "-i", str(tmp), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"]).stderr

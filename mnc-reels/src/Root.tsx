@@ -3,6 +3,7 @@ import { Composition, Still, getInputProps } from "remotion";
 import { Reel } from "./Reel";
 import { Portada } from "./Portada";
 import type { Reel as ReelData } from "./reel/types";
+import { DUR, Fde, Panel } from "./fde/Fde";
 import demo from "../reels/demo/reel.json";
 
 // Elige el reel con:  --props='{"reel": <contenido de reels/<slug>/reel.json>}'
@@ -22,6 +23,8 @@ export const Root: React.FC = () => (
       durationInFrames={Math.round(reel.duracion * 30)}
       calculateMetadata={({ props }) => ({ durationInFrames: Math.round(props.reel.duracion * 30) })}
     />
+    <Composition id="Fde" component={Fde} fps={30} width={1080} height={1920} durationInFrames={DUR} />
+    <Composition id="FdePanel" component={Panel} fps={30} width={1080} height={600} durationInFrames={DUR} />
     <Still id="Portada" component={Portada} defaultProps={{ reel }} width={1080} height={1920} />
   </>
 );
