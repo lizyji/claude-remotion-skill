@@ -1,0 +1,570 @@
+{
+ "duracion": 140.3,
+ "cierre": 2.0,
+ "escenas": [
+  {
+   "id": "T1_B1a_dos_caminos",
+   "tipo": "caminos",
+   "start": 0,
+   "end": 3.233,
+   "m": [
+    0,
+    2.083
+   ],
+   "foco": "op"
+  },
+  {
+   "id": "T1_B1b_no_te_saltes",
+   "tipo": "stock",
+   "start": 3.233,
+   "end": 4.983,
+   "src": "33034",
+   "txt": "No te saltes *este video*"
+  },
+  {
+   "id": "T1_B1c_amenaza",
+   "tipo": "caminos",
+   "start": 4.983,
+   "end": 7.333,
+   "m": [
+    -0.1,
+    1.5
+   ],
+   "foco": "am"
+  },
+  {
+   "id": "T2_B2a_todo_lo_que_pasa",
+   "tipo": "stock",
+   "start": 7.333,
+   "end": 10.153,
+   "src": "4401",
+   "txt": "Todo está *cambiando*"
+  },
+  {
+   "id": "T2_B2b_mundo_incierto",
+   "tipo": "brujula",
+   "start": 10.153,
+   "end": 12.602,
+   "m": [
+    1.14,
+    1.6
+   ]
+  },
+  {
+   "id": "T2_B2c_decisiones",
+   "tipo": "stock",
+   "start": 12.602,
+   "end": 14.567,
+   "src": "15753",
+   "txt": "¿Por dónde *abrir camino*?"
+  },
+  {
+   "id": "T2_B2d_mas_dificil",
+   "tipo": "stock",
+   "start": 14.567,
+   "end": 16.51,
+   "src": "41576",
+   "txt": "Cada vez *más difícil*"
+  },
+  {
+   "id": "T2_B3a_barrera_baja",
+   "tipo": "barrera",
+   "start": 16.51,
+   "end": 19.737,
+   "m": [
+    0.327,
+    1.887,
+    2.767
+   ]
+  },
+  {
+   "id": "T2_B3b_cualquiera",
+   "tipo": "stock",
+   "start": 19.737,
+   "end": 23.168,
+   "src": "41643",
+   "txt": "Cualquiera hace software *con IA*"
+  },
+  {
+   "id": "T2_B4a_ya_tienes_software",
+   "tipo": "software",
+   "start": 23.168,
+   "end": 25.556,
+   "m": [
+    0.588,
+    1.688
+   ]
+  },
+  {
+   "id": "T2_B4b_amenazados",
+   "tipo": "stock",
+   "start": 25.556,
+   "end": 28.056,
+   "src": "8843",
+   "txt": "*Amenazados* por los cambios"
+  },
+  {
+   "id": "T2_B5a_negocio_tradicional",
+   "tipo": "stock",
+   "start": 28.056,
+   "end": 29.776,
+   "src": "41228",
+   "txt": "Negocio *tradicional*"
+  },
+  {
+   "id": "T2_B5b_quien_llega_primero",
+   "tipo": "carrera",
+   "start": 29.776,
+   "end": 34.706,
+   "m": [
+    0.18,
+    2.06
+   ]
+  },
+  {
+   "id": "T3_B6a_implementar_ia",
+   "tipo": "stock",
+   "start": 34.706,
+   "end": 38.076,
+   "src": "42666",
+   "txt": "Implementar *IA* en negocios"
+  },
+  {
+   "id": "T3_B6b_oceano_rojo",
+   "tipo": "oceano",
+   "start": 38.076,
+   "end": 41.656,
+   "m": [
+    0.58,
+    2.28
+   ]
+  },
+  {
+   "id": "T3_B7a_hace_unos_meses",
+   "tipo": "stock",
+   "start": 41.656,
+   "end": 44.856,
+   "src": "39854",
+   "txt": "Hace *unos meses*…"
+  },
+  {
+   "id": "T3_B7b_hacia_donde",
+   "tipo": "donde",
+   "start": 44.856,
+   "end": 48.179,
+   "m": [
+    0.5,
+    1.06
+   ]
+  },
+  {
+   "id": "T3_B7c_mejores_decisiones",
+   "tipo": "stock",
+   "start": 48.179,
+   "end": 51.428,
+   "src": "21629",
+   "txt": "¿La *mejor decisión*?"
+  },
+  {
+   "id": "T4_B8a_conociendo_empresas",
+   "tipo": "stock",
+   "start": 51.428,
+   "end": 54.728,
+   "src": "46680",
+   "txt": "Fui conociendo *empresas*…"
+  },
+  {
+   "id": "T4_B8b_palantir_logo",
+   "tipo": "palantir",
+   "start": 54.728,
+   "end": 56.178,
+   "m": [
+    0.17
+   ]
+  },
+  {
+   "id": "T4_B8c_palantir_real",
+   "tipo": "palvideo",
+   "start": 56.178,
+   "end": 57.501,
+   "src": "aip"
+  },
+  {
+   "id": "T4_B9a_FDE",
+   "tipo": "fde",
+   "start": 57.501,
+   "end": 61.116,
+   "m": [
+    1.245,
+    1.885,
+    2.305,
+    2.925
+   ]
+  },
+  {
+   "id": "T4_B9b_titular_techcrunch",
+   "tipo": "tc",
+   "start": 61.116,
+   "end": 62.534
+  },
+  {
+   "id": "T4_B10_un_cliente_a_fondo",
+   "tipo": "clientes",
+   "start": 62.534,
+   "end": 66.004,
+   "m": [
+    0.64,
+    1.44,
+    2.58
+   ]
+  },
+  {
+   "id": "T4_B10b_ayudarlos_integral",
+   "tipo": "stock",
+   "start": 66.004,
+   "end": 69.428,
+   "src": "23303",
+   "txt": "Ayudarlos de *forma integral*"
+  },
+  {
+   "id": "T4_B10c_nuevo_mundo",
+   "tipo": "stock",
+   "start": 69.428,
+   "end": 72.528,
+   "src": "47258",
+   "txt": "El mundo *después de la IA*"
+  },
+  {
+   "id": "T5_B11_lista_1",
+   "tipo": "lista",
+   "start": 72.528,
+   "end": 81.178,
+   "titulo": "¿Qué significa?",
+   "items": [
+    "Entender la operación",
+    "Sistemas a la medida con IA",
+    "Integrar lo que ya tienen"
+   ],
+   "m": [
+    1.38,
+    3.56,
+    6.96
+   ],
+   "srcs": [
+    "4705",
+    "41641",
+    "23375"
+   ]
+  },
+  {
+   "id": "T5_B12_lista_2",
+   "tipo": "lista",
+   "start": 81.178,
+   "end": 87.848,
+   "titulo": "Y además…",
+   "items": [
+    "Capacitar a toda la empresa",
+    "Estrategia",
+    "Ir de la mano"
+   ],
+   "m": [
+    0.09,
+    3.1,
+    5.1
+   ],
+   "srcs": [
+    "22961",
+    "21225",
+    "46755"
+   ]
+  },
+  {
+   "id": "T6_B13a_buen_cliente",
+   "tipo": "stock",
+   "start": 87.848,
+   "end": 90.253,
+   "src": "8909",
+   "txt": "Un muy *buen cliente*"
+  },
+  {
+   "id": "T6_B13b_escalera",
+   "tipo": "escalera",
+   "start": 90.253,
+   "end": 95.153,
+   "m": [
+    0.1,
+    1.2,
+    2.8,
+    4.2
+   ]
+  },
+  {
+   "id": "T6_B13c_mejores_negociaciones",
+   "tipo": "stock",
+   "start": 95.153,
+   "end": 97.953,
+   "src": "241",
+   "txt": "Mejores *negociaciones*"
+  },
+  {
+   "id": "T6_B13d_acuerdos",
+   "tipo": "escalera",
+   "start": 97.953,
+   "end": 100.753,
+   "m": [
+    -97.953,
+    -97.953,
+    -97.953,
+    0.8
+   ],
+   "final": true
+  },
+  {
+   "id": "T6_B14a_raices",
+   "tipo": "arbol",
+   "start": 100.753,
+   "end": 105.053,
+   "m": [
+    0.2,
+    1.47,
+    3.43
+   ]
+  },
+  {
+   "id": "T6_B14b_otro_ritmo",
+   "tipo": "stock",
+   "start": 105.053,
+   "end": 108.953,
+   "src": "22033",
+   "txt": "La industria va *a otro ritmo*"
+  },
+  {
+   "id": "T6_B15a_estrategico",
+   "tipo": "stock",
+   "start": 108.953,
+   "end": 112.753,
+   "src": "23550",
+   "txt": "Te vuelves *estratégico*"
+  },
+  {
+   "id": "T6_B15b_lo_nuevo",
+   "tipo": "nuevo",
+   "start": 112.753,
+   "end": 116.503,
+   "m": [
+    0.17,
+    1.7,
+    2.55
+   ]
+  },
+  {
+   "id": "T6_B15c_no_acostumbrada",
+   "tipo": "stock",
+   "start": 116.503,
+   "end": 119.55,
+   "src": "20770",
+   "txt": "Lo hacían *de otra forma*"
+  },
+  {
+   "id": "T7_B16a_ha_funcionado",
+   "tipo": "stock",
+   "start": 119.55,
+   "end": 122.716,
+   "src": "33031",
+   "txt": "A mí me ha *funcionado*"
+  },
+  {
+   "id": "T7_B16b_tres_palomitas",
+   "tipo": "lista",
+   "start": 122.716,
+   "end": 133.369,
+   "titulo": "Mi resultado",
+   "items": [
+    "Aprendo como nunca",
+    "Más tranquilo",
+    "Una industria a fondo"
+   ],
+   "m": [
+    0.54,
+    3.69,
+    7.153
+   ],
+   "srcs": [
+    "1741",
+    "21249",
+    "23237"
+   ]
+  },
+  {
+   "id": "T7_B16c_abrir_puertas",
+   "tipo": "stock",
+   "start": 133.369,
+   "end": 135.538,
+   "src": "34002",
+   "txt": "Me va a *abrir puertas*"
+  },
+  {
+   "id": "T7_B17a_investiga_el_rol",
+   "tipo": "rol",
+   "start": 135.538,
+   "end": 138.072,
+   "m": [
+    0.19,
+    1.1,
+    1.79
+   ]
+  },
+  {
+   "id": "T7_B17b_que_opinas",
+   "tipo": "opinas",
+   "start": 138.072,
+   "end": 140.3,
+   "m": [
+    0.106,
+    1.006
+   ]
+  }
+ ],
+ "sfx": [
+  [
+   2.083,
+   "pop"
+  ],
+  [
+   6.483,
+   "pop"
+  ],
+  [
+   7.213,
+   "whoosh"
+  ],
+  [
+   11.753,
+   "pop"
+  ],
+  [
+   19.277,
+   "pop"
+  ],
+  [
+   24.856,
+   "pop"
+  ],
+  [
+   31.836,
+   "pop"
+  ],
+  [
+   40.356,
+   "pop"
+  ],
+  [
+   45.916,
+   "pop"
+  ],
+  [
+   54.898,
+   "pop"
+  ],
+  [
+   57.381,
+   "whoosh"
+  ],
+  [
+   58.746,
+   "pop"
+  ],
+  [
+   60.426,
+   "pop"
+  ],
+  [
+   63.974,
+   "pop"
+  ],
+  [
+   65.114,
+   "pop"
+  ],
+  [
+   73.908,
+   "tick"
+  ],
+  [
+   76.088,
+   "tick"
+  ],
+  [
+   79.488,
+   "tick"
+  ],
+  [
+   81.268,
+   "tick"
+  ],
+  [
+   84.278,
+   "tick"
+  ],
+  [
+   86.278,
+   "tick"
+  ],
+  [
+   90.353,
+   "pop"
+  ],
+  [
+   91.453,
+   "pop"
+  ],
+  [
+   93.053,
+   "pop"
+  ],
+  [
+   94.453,
+   "pop"
+  ],
+  [
+   98.753,
+   "pop"
+  ],
+  [
+   102.223,
+   "pop"
+  ],
+  [
+   114.453,
+   "pop"
+  ],
+  [
+   119.43,
+   "whoosh"
+  ],
+  [
+   123.256,
+   "tick"
+  ],
+  [
+   126.406,
+   "tick"
+  ],
+  [
+   129.869,
+   "tick"
+  ],
+  [
+   136.638,
+   "pop"
+  ],
+  [
+   139.078,
+   "pop"
+  ],
+  [
+   140.3,
+   "pop"
+  ]
+ ]
+}

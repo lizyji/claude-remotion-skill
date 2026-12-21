@@ -1,0 +1,178 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Poppins ExtraBold,124,&H00FFFFFF,&H00FFFFFF,&H00141414,&H00141414,0,0,0,0,100,100,0,0,1,9,0,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.08,0:00:00.58,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Haciendo\h {\c&H2366FD&}esto{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.58,0:00:01.02,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}creo\h que\h puedes
+Dialogue: 0,0:00:01.02,0:00:02.16,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}encontrar\h muchísimas
+Dialogue: 0,0:00:02.16,0:00:03.08,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}oportunidades{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.08,0:00:04.36,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}así\h que\h no\h te\h saltes
+Dialogue: 0,0:00:04.36,0:00:04.72,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}este{\c&HFFFFFF&}\h {\c&H2366FD&}video{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.72,0:00:05.34,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}porque\h si\h no
+Dialogue: 0,0:00:05.34,0:00:06.36,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}se\h pueden\h convertir
+Dialogue: 0,0:00:06.36,0:00:07.41,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}en\h una\h {\c&H2366FD&}amenaza{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.41,0:00:07.79,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Creo\h que\h muchos
+Dialogue: 0,0:00:07.79,0:00:08.53,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}coincidirán\h que
+Dialogue: 0,0:00:08.53,0:00:09.09,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}con\h todo\h lo\h que
+Dialogue: 0,0:00:09.09,0:00:09.53,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}está\h pasando\h en
+Dialogue: 0,0:00:09.53,0:00:10.15,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}inteligencia{\c&HFFFFFF&}\h {\c&H2366FD&}artificial{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.15,0:00:10.89,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}estamos\h en\h un\h momento
+Dialogue: 0,0:00:10.89,0:00:11.41,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}en\h donde\h el\h mundo
+Dialogue: 0,0:00:11.41,0:00:12.68,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}es\h muy\h {\c&H2366FD&}incierto{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.68,0:00:13.47,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Y\h tomar\h {\c&H2366FD&}decisiones{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.47,0:00:14.25,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}de\h por\h dónde\h abrirte
+Dialogue: 0,0:00:14.25,0:00:14.57,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}caminos{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.57,0:00:15.29,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}cada\h vez\h se\h está
+Dialogue: 0,0:00:15.29,0:00:16.59,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}haciendo\h {\c&H2366FD&}más{\c&HFFFFFF&}\h {\c&H2366FD&}difícil{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.59,0:00:17.32,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Si\h quieres\h {\c&H2366FD&}emprender{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.32,0:00:18.16,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}haciendo\h un\h {\c&H2366FD&}software{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.16,0:00:18.72,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}pues\h las\h {\c&H2366FD&}barreras{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.72,0:00:19.28,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}de\h entrada\h ya\h son
+Dialogue: 0,0:00:19.28,0:00:19.72,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}muy\h {\c&H2366FD&}bajas{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.72,0:00:20.32,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}porque\h {\c&H2366FD&}cualquiera{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.32,0:00:21.16,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}puede\h hacer\h tu\h software
+Dialogue: 0,0:00:21.16,0:00:22.87,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}con\h inteligencia\h {\c&H2366FD&}artificial{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.25,0:00:23.86,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Las\h personas\h que\h ya
+Dialogue: 0,0:00:23.86,0:00:24.30,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}tienen\h {\c&H2366FD&}software{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.30,0:00:25.06,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}seguramente\h también
+Dialogue: 0,0:00:25.06,0:00:25.70,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}están\h bastante
+Dialogue: 0,0:00:25.70,0:00:26.24,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}amenazadas{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.24,0:00:27.14,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}por\h todos\h los\h {\c&H2366FD&}cambios{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.14,0:00:27.64,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h están\h viendo
+Dialogue: 0,0:00:27.64,0:00:28.96,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Igual\h con\h {\c&H2366FD&}negocios{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.96,0:00:29.78,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}tradicionales{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.78,0:00:30.74,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}quien\h tome\h la\h {\c&H2366FD&}delantera{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.74,0:00:31.72,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}ahorita\h va\h a\h tener
+Dialogue: 0,0:00:31.72,0:00:32.74,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}una\h {\c&H2366FD&}ventaja{\c&HFFFFFF&}\h competitiva
+Dialogue: 0,0:00:32.74,0:00:33.52,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}respecto\h a\h los\h que
+Dialogue: 0,0:00:33.52,0:00:34.52,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}empiecen\h {\c&H2366FD&}más{\c&HFFFFFF&}\h {\c&H2366FD&}tarde{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.52,0:00:35.52,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Y\h bueno\h en\h mi\h caso
+Dialogue: 0,0:00:35.52,0:00:36.04,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h yo\h me\h dedicaba
+Dialogue: 0,0:00:36.04,0:00:36.54,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}a\h implementar
+Dialogue: 0,0:00:36.54,0:00:37.20,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}inteligencia{\c&HFFFFFF&}\h {\c&H2366FD&}artificial{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.20,0:00:38.08,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}en\h negocios
+Dialogue: 0,0:00:38.08,0:00:38.66,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}ahorita\h es\h un
+Dialogue: 0,0:00:38.66,0:00:39.34,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}océano{\c&HFFFFFF&}\h {\c&H2366FD&}rojo{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.34,0:00:40.18,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}en\h donde\h todo\h el\h mundo
+Dialogue: 0,0:00:40.18,0:00:40.94,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}se\h dedica\h a\h {\c&H2366FD&}lo{\c&HFFFFFF&}\h {\c&H2366FD&}mismo{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.94,0:00:41.50,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h yo
+Dialogue: 0,0:00:41.50,0:00:42.58,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Y\h te\h cuento\h esto\h porque
+Dialogue: 0,0:00:42.58,0:00:43.50,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}yo\h hace\h {\c&H2366FD&}unos{\c&HFFFFFF&}\h {\c&H2366FD&}meses{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.50,0:00:44.54,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}estaba\h justamente
+Dialogue: 0,0:00:44.54,0:00:45.14,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}en\h ese\h momento
+Dialogue: 0,0:00:45.14,0:00:45.92,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}en\h donde\h {\c&H2366FD&}no{\c&HFFFFFF&}\h {\c&H2366FD&}sabía{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.92,0:00:46.76,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}hacia\h dónde\h irme
+Dialogue: 0,0:00:46.76,0:00:47.12,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}cuál\h era\h el
+Dialogue: 0,0:00:47.12,0:00:47.74,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}mejor{\c&HFFFFFF&}\h {\c&H2366FD&}camino{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.74,0:00:48.72,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}y\h las\h {\c&H2366FD&}mejores{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.72,0:00:49.14,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}decisiones{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.14,0:00:51.28,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h quería\h tomar
+Dialogue: 0,0:00:51.28,0:00:52.04,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Y\h poco\h a\h poco
+Dialogue: 0,0:00:52.04,0:00:52.68,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}fui\h {\c&H2366FD&}conociendo{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.68,0:00:53.32,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}lo\h que\h hacían
+Dialogue: 0,0:00:53.32,0:00:53.72,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}empresas\h como
+Dialogue: 0,0:00:54.90,0:00:55.86,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}Palantir{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.86,0:00:57.26,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}y\h ese\h tipo\h de\h empresas
+Dialogue: 0,0:00:57.26,0:00:58.43,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Y\h encontré\h un\h término
+Dialogue: 0,0:00:58.43,0:00:59.39,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h se\h llama\h {\c&H2366FD&}FDE{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.39,0:01:00.43,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}Forward{\c&HFFFFFF&}\h {\c&H2366FD&}Deployed{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.43,0:01:01.09,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}Engineer{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.09,0:01:02.34,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h prácticamente\h es
+Dialogue: 0,0:01:02.34,0:01:03.17,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}en\h lugar\h de\h tener
+Dialogue: 0,0:01:03.17,0:01:03.98,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}muchos{\c&HFFFFFF&}\h clientes
+Dialogue: 0,0:01:03.98,0:01:04.94,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}métete\h a\h {\c&H2366FD&}profundidad{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.94,0:01:06.09,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}con\h {\c&H2366FD&}un{\c&HFFFFFF&}\h {\c&H2366FD&}cliente{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.09,0:01:06.67,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Y\h ayúdalos\h de
+Dialogue: 0,0:01:06.67,0:01:07.31,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}forma{\c&HFFFFFF&}\h {\c&H2366FD&}integral{\c&HFFFFFF&}
+Dialogue: 0,0:01:07.31,0:01:08.83,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}a\h poder\h evolucionar
+Dialogue: 0,0:01:08.83,0:01:10.29,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}a\h este\h {\c&H2366FD&}nuevo{\c&HFFFFFF&}\h {\c&H2366FD&}mundo{\c&HFFFFFF&}
+Dialogue: 0,0:01:10.29,0:01:11.15,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h viene\h después\h de\h la
+Dialogue: 0,0:01:11.15,0:01:12.21,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}inteligencia{\c&HFFFFFF&}\h {\c&H2366FD&}artificial{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.21,0:01:13.55,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}¿Qué\h {\c&H2366FD&}significa{\c&HFFFFFF&}\h esto?
+Dialogue: 0,0:01:13.55,0:01:14.81,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Desde\h {\c&H2366FD&}entender{\c&HFFFFFF&}\h bien
+Dialogue: 0,0:01:14.81,0:01:15.69,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}su\h {\c&H2366FD&}operación{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.69,0:01:16.61,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}hacerle\h los\h {\c&H2366FD&}sistemas{\c&HFFFFFF&}
+Dialogue: 0,0:01:16.61,0:01:17.09,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}a{\c&HFFFFFF&}\h {\c&H2366FD&}la{\c&HFFFFFF&}\h {\c&H2366FD&}medida{\c&HFFFFFF&}
+Dialogue: 0,0:01:17.09,0:01:17.77,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h ellos\h necesitan
+Dialogue: 0,0:01:17.77,0:01:19.02,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}con\h inteligencia\h {\c&H2366FD&}artificial{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.49,0:01:20.39,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}integrar{\c&HFFFFFF&}\h los\h sistemas
+Dialogue: 0,0:01:20.39,0:01:21.27,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h ellos\h ya\h tienen
+Dialogue: 0,0:01:21.27,0:01:21.89,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}capacitar{\c&HFFFFFF&}
+Dialogue: 0,0:01:21.89,0:01:23.13,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}a\h toda\h su\h empresa
+Dialogue: 0,0:01:23.13,0:01:24.09,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}ayudarlos
+Dialogue: 0,0:01:24.09,0:01:25.57,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}en\h la\h parte\h {\c&H2366FD&}estratégica{\c&HFFFFFF&}
+Dialogue: 0,0:01:25.57,0:01:27.07,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}e\h ir\h muy\h {\c&H2366FD&}de{\c&HFFFFFF&}\h {\c&H2366FD&}la{\c&HFFFFFF&}\h {\c&H2366FD&}mano{\c&HFFFFFF&}
+Dialogue: 0,0:01:27.07,0:01:27.93,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}con\h ellos
+Dialogue: 0,0:01:27.93,0:01:28.58,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}La\h {\c&H2366FD&}clave{\c&HFFFFFF&}\h aquí\h es
+Dialogue: 0,0:01:28.58,0:01:29.53,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}buscar\h un\h muy
+Dialogue: 0,0:01:29.53,0:01:30.39,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}buen{\c&HFFFFFF&}\h {\c&H2366FD&}cliente{\c&HFFFFFF&}
+Dialogue: 0,0:01:30.39,0:01:31.44,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}e\h ir\h generando
+Dialogue: 0,0:01:31.44,0:01:32.36,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}muy\h buenos\h {\c&H2366FD&}resultados{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.36,0:01:33.12,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Por\h lo\h tanto
+Dialogue: 0,0:01:33.12,0:01:33.92,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}tienes\h {\c&H2366FD&}confianza{\c&HFFFFFF&}
+Dialogue: 0,0:01:33.92,0:01:34.39,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}por\h lo\h tanto
+Dialogue: 0,0:01:34.39,0:01:35.11,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}puedes\h acceder
+Dialogue: 0,0:01:35.11,0:01:35.94,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}a\h mucho\h mejores
+Dialogue: 0,0:01:35.94,0:01:38.08,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}negociaciones{\c&HFFFFFF&}\h con\h ellos
+Dialogue: 0,0:01:38.08,0:01:39.28,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}inclusive\h {\c&H2366FD&}acuerdos{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.28,0:01:39.86,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}por{\c&HFFFFFF&}\h {\c&H2366FD&}resultados{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.86,0:01:40.58,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}y\h así
+Dialogue: 0,0:01:40.58,0:01:41.61,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}De\h cierta\h forma
+Dialogue: 0,0:01:41.61,0:01:42.22,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}lo\h que\h haces\h es\h que
+Dialogue: 0,0:01:42.22,0:01:43.17,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}haces\h {\c&H2366FD&}raíz{\c&HFFFFFF&}
+Dialogue: 0,0:01:43.17,0:01:44.89,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}dentro\h de\h una\h {\c&H2366FD&}industria{\c&HFFFFFF&}
+Dialogue: 0,0:01:44.89,0:01:45.83,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h no\h necesariamente
+Dialogue: 0,0:01:45.83,0:01:46.64,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}va\h a\h {\c&H2366FD&}evolucionar{\c&HFFFFFF&}
+Dialogue: 0,0:01:46.64,0:01:47.25,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}al\h ritmo\h que
+Dialogue: 0,0:01:47.25,0:01:47.81,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}las\h {\c&H2366FD&}tecnologías{\c&HFFFFFF&}
+Dialogue: 0,0:01:47.81,0:01:48.86,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}están\h evolucionando
+Dialogue: 0,0:01:48.86,0:01:49.56,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Sí\h se\h tienen
+Dialogue: 0,0:01:49.56,0:01:50.11,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h {\c&H2366FD&}adaptar{\c&HFFFFFF&}
+Dialogue: 0,0:01:50.11,0:01:50.62,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}pero\h te\h vuelves
+Dialogue: 0,0:01:50.62,0:01:50.94,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}un\h asset
+Dialogue: 0,0:01:50.94,0:01:51.89,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}súper\h {\c&H2366FD&}estratégico{\c&HFFFFFF&}
+Dialogue: 0,0:01:51.89,0:01:52.34,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}para\h este\h tipo
+Dialogue: 0,0:01:52.34,0:01:52.75,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}de\h empresas
+Dialogue: 0,0:01:52.75,0:01:53.34,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}porque\h tú\h traes
+Dialogue: 0,0:01:53.34,0:01:54.20,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}todo\h {\c&H2366FD&}lo{\c&HFFFFFF&}\h {\c&H2366FD&}nuevo{\c&HFFFFFF&}
+Dialogue: 0,0:01:54.20,0:01:54.94,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h está\h generando
+Dialogue: 0,0:01:54.94,0:01:55.70,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}con\h una\h industria
+Dialogue: 0,0:01:55.70,0:01:56.70,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}mucho\h más\h {\c&H2366FD&}tradicional{\c&HFFFFFF&}
+Dialogue: 0,0:01:56.70,0:01:57.25,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h no\h están
+Dialogue: 0,0:01:57.25,0:01:57.77,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}acostumbrados{\c&HFFFFFF&}
+Dialogue: 0,0:01:57.77,0:01:58.77,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}a\h hacer\h las\h cosas
+Dialogue: 0,0:01:58.77,0:01:59.44,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}de\h esa\h forma
+Dialogue: 0,0:01:59.44,0:01:59.96,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Y\h a\h mí\h me\h ha
+Dialogue: 0,0:01:59.96,0:02:00.68,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}funcionado{\c&HFFFFFF&}\h increíble
+Dialogue: 0,0:02:00.68,0:02:01.44,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}y\h se\h los\h comparto
+Dialogue: 0,0:02:01.44,0:02:02.80,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}con\h mucho\h gusto
+Dialogue: 0,0:02:02.80,0:02:03.26,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Ahorita\h estoy
+Dialogue: 0,0:02:03.26,0:02:03.90,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}aprendiendo{\c&HFFFFFF&}
+Dialogue: 0,0:02:03.90,0:02:05.06,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}como\h {\c&H2366FD&}nunca{\c&HFFFFFF&}\h antes
+Dialogue: 0,0:02:05.06,0:02:06.44,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}viviendo\h mucho
+Dialogue: 0,0:02:06.44,0:02:07.38,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}más{\c&HFFFFFF&}\h {\c&H2366FD&}tranquilo{\c&HFFFFFF&}
+Dialogue: 0,0:02:07.38,0:02:07.88,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}y\h sin\h toda\h esa
+Dialogue: 0,0:02:07.88,0:02:08.90,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}incertidumbre{\c&HFFFFFF&}
+Dialogue: 0,0:02:08.90,0:02:09.86,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}y\h conociendo
+Dialogue: 0,0:02:09.86,0:02:10.40,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}a{\c&HFFFFFF&}\h {\c&H2366FD&}profundidad{\c&HFFFFFF&}
+Dialogue: 0,0:02:10.40,0:02:11.52,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}un\h solo\h tipo\h de
+Dialogue: 0,0:02:11.52,0:02:12.38,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}modelo\h de\h negocio
+Dialogue: 0,0:02:12.38,0:02:12.88,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}o\h {\c&H2366FD&}industria{\c&HFFFFFF&}
+Dialogue: 0,0:02:12.88,0:02:14.12,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}que\h sé\h que\h me\h va
+Dialogue: 0,0:02:14.12,0:02:14.66,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}a\h {\c&H2366FD&}abrir{\c&HFFFFFF&}\h {\c&H2366FD&}puertas{\c&HFFFFFF&}
+Dialogue: 0,0:02:14.66,0:02:15.62,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}en\h el\h futuro
+Dialogue: 0,0:02:15.62,0:02:15.76,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}Entonces
+Dialogue: 0,0:02:15.76,0:02:16.64,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}los\h dejo\h por\h ahí
+Dialogue: 0,0:02:16.64,0:02:17.66,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}investiguen{\c&HFFFFFF&}\h {\c&H2366FD&}el{\c&HFFFFFF&}\h {\c&H2366FD&}rol{\c&HFFFFFF&}
+Dialogue: 0,0:02:17.66,0:02:18.59,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}y\h pónganme\h aquí
+Dialogue: 0,0:02:18.59,0:02:19.09,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}en\h los\h {\c&H2366FD&}comentarios{\c&HFFFFFF&}
+Dialogue: 0,0:02:19.09,0:02:20.12,S,,0,0,0,,{\pos(540,1560)\fscx70\fscy70\t(0,140,\fscx100\fscy100)}{\c&H2366FD&}qué{\c&HFFFFFF&}\h {\c&H2366FD&}opinan{\c&HFFFFFF&}

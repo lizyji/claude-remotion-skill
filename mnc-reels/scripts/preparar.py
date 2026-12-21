@@ -23,8 +23,8 @@ from bloques import bloques
 UMBRAL_DB, MIN_SIL, PAD_DESPUES, PAD_ANTES, MIN_CORTE = -38, 0.3, 0.10, 0.08, 0.12
 
 
-def silencios(video):
-    err = sh(["ffmpeg", "-v", "info", "-i", str(video), "-af", f"silencedetect=noise={UMBRAL_DB}dB:d={MIN_SIL}", "-f", "null", "-"]).stderr
+def silencios(video, umbral=UMBRAL_DB, min_sil=MIN_SIL):
+    err = sh(["ffmpeg", "-v", "info", "-i", str(video), "-vn", "-af", f"silencedetect=noise={umbral}dB:d={min_sil}", "-f", "null", "-"]).stderr
     ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", err)]
     fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", err)]
     total = duracion(video)
@@ -56,11 +56,20 @@ def main():
     ap.add_argument("--slug", required=True)
     ap.add_argument("--palabras")
     ap.add_argument("--quitar", action="append", default=[], help="tramo a quitar, p. ej. 12.3-14.1")
+    ap.add_argument("--umbral", type=float, default=UMBRAL_DB, help="dB del detector de silencios (súbelo si hay ruido de cuarto)")
+    ap.add_argument("--min-sil", type=float, default=MIN_SIL)
     a = ap.parse_args()
 
     video = Path(a.video)
     palabras = leer(Path(a.palabras)) if a.palabras else []
-    sils, total = silencios(video)
+    sils, total = silencios(video, a.umbral, a.min_sil)
+    # Whisper estira las palabras dentro de los silencios: se ajustan a la energía real
+    for p in palabras:
+        for s, e in sils:
+            if s <= p["start"] < e < p["end"]:
+                p["start"] = round(e, 3)
+            elif p["start"] < s < p["end"] <= e:
+                p["end"] = round(s, 3)
 
     cortes = []
     for s, e in sils:
@@ -127,6 +136,7 @@ def main():
         "palabras": pal_new,
         "subs": bloques(pal_new),
     })
+    reel["quedan"] = [[round(s, 3), round(e, 3)] for s, e in quedan]  # tramos del bruto que quedaron
     escribir(reel_p, reel)
     print(f"Duración final: {dur:.1f} s  (bruto {total:.1f} s, {len(unidos)} cortes)")
     if dur > 60:
