@@ -1,12 +1,16 @@
 {
   "slug": "fde",
   "formato": "partida",
-  "duracion": 106.9,
-  "finVoz": 105.6,
+  "duracion": 107.367,
+  "finVoz": 106.067,
   "manuel": "reels/fde/manuel.mp4",
   "pantalla": [
     71.4,
     76.067
+  ],
+  "solo": [
+    100.2,
+    104.15
   ],
   "subs": [
     {
@@ -2196,7 +2200,7 @@
     },
     {
       "start": 104.9,
-      "end": 105.85,
+      "end": 105.91,
       "words": [
         {
           "w": "bienvenido",
@@ -2375,8 +2379,8 @@
     {
       "b": "T3_B7b_mas_dificil",
       "tipo": "video",
-      "src": "reels/fde/stock/39854.mp4",
-      "desde": 3,
+      "src": "reels/fde/stock/25575.mp4",
+      "desde": 0,
       "titulo": "Más difícil de lo que suena",
       "start": 34.267,
       "end": 35.867
@@ -2586,17 +2590,6 @@
       "desde": 3,
       "titulo": "Ya es tendencia allá",
       "start": 84.833,
-      "end": 87.0
-    },
-    {
-      "b": "T6_B14_alla_aqui",
-      "tipo": "llegada",
-      "t": [
-        0,
-        0.4,
-        0.8
-      ],
-      "start": 87.0,
       "end": 88.733
     },
     {
@@ -2644,31 +2637,13 @@
       "end": 100.2
     },
     {
-      "b": "T6_B15d_todos",
-      "tipo": "video",
-      "src": "reels/fde/stock/33407.mp4",
-      "desde": 4,
-      "titulo": "Para que todos podamos",
-      "start": 100.2,
-      "end": 102.1
-    },
-    {
-      "b": "T6_B15e_oportunidades",
-      "tipo": "video",
-      "src": "reels/fde/stock/32833.mp4",
-      "desde": 3,
-      "titulo": "aprovechar las oportunidades",
-      "start": 102.1,
-      "end": 104.15
-    },
-    {
       "b": "T6_B15_bienvenido",
       "tipo": "bienvenido",
       "t": [
         0.45
       ],
       "start": 104.15,
-      "end": 105.6
+      "end": 106.067
     }
   ],
   "sfx": [
@@ -2823,7 +2798,7 @@
       "v": 0.35
     },
     {
-      "t": 105.6,
+      "t": 106.067,
       "s": "bass",
       "v": 0.4
     }

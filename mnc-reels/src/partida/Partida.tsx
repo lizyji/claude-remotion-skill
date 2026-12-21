@@ -11,7 +11,7 @@ const DY = 120; // baja a Manuel para que el panel no le toque el pelo (traslaci
 type Sub = { start: number; end: number; size: number; correccion?: boolean; words: { w: string; key?: boolean; start: number }[] };
 export type PartidaData = {
   slug: string; formato: "partida"; duracion: number; finVoz: number; manuel: string;
-  pantalla: [number, number]; subs: Sub[]; clips: Clip[]; sfx: { t: number; s: string; v: number }[];
+  pantalla: [number, number]; solo?: [number, number]; subs: Sub[]; clips: Clip[]; sfx: { t: number; s: string; v: number }[];
 };
 
 const Trazo: React.FC<{ size: number; grosor?: number; children: React.ReactNode }> = ({ size, grosor = 0.24, children }) => (
@@ -20,11 +20,11 @@ const Trazo: React.FC<{ size: number; grosor?: number; children: React.ReactNode
   </div>
 );
 
-const Subtitulo: React.FC<{ s: Sub; t: number }> = ({ s, t }) => {
+const Subtitulo: React.FC<{ s: Sub; t: number; base: number }> = ({ s, t, base }) => {
   const p = interpolate(t, [s.start, s.start + 0.14], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: theme.ease.out });
   const dicho = s.words.filter((w) => t >= w.start - 0.05);
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, bottom: 1920 - 668, display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${0.8 + 0.2 * p})`, transformOrigin: "50% 100%", opacity: p }}>
+    <div style={{ position: "absolute", left: 0, right: 0, bottom: 1920 - base, display: "flex", flexDirection: "column", alignItems: "center", transform: `scale(${0.8 + 0.2 * p})`, transformOrigin: "50% 100%", opacity: p }}>
       {s.correccion ? (
         <>
           <Trazo size={76} grosor={0.17}>
@@ -79,15 +79,16 @@ export const Partida: React.FC<{ reel: PartidaData; soloPanel?: boolean }> = ({ 
   const t = frame / fps;
   const f = (x: number) => Math.round(x * fps);
   const enPantalla = frame >= f(d.pantalla[0]) && frame < f(d.pantalla[1]);
+  const solo = !!d.solo && frame >= f(d.solo[0]) && frame < f(d.solo[1]); // Manuel a cuadro completo, sin panel
   const sub = d.subs.find((s) => t >= s.start && t < s.end);
   if (soloPanel) return <Panel d={d} />;
   return (
     <AbsoluteFill style={{ background: color.verde }}>
       <Sequence durationInFrames={f(d.finVoz)} layout="none">
-        <OffthreadVideo src={staticFile(d.manuel)} style={{ position: "absolute", left: 0, top: enPantalla ? 0 : DY, width: 1080, height: 1920 }} />
+        <OffthreadVideo src={staticFile(d.manuel)} style={{ position: "absolute", left: 0, top: enPantalla || solo ? 0 : DY, width: 1080, height: 1920 }} />
       </Sequence>
-      {enPantalla ? null : <Panel d={d} />}
-      {sub && !enPantalla && t < d.finVoz ? <Subtitulo s={sub} t={t} /> : null}
+      {enPantalla || solo ? null : <Panel d={d} />}
+      {sub && !enPantalla && t < d.finVoz ? <Subtitulo s={sub} t={t} base={solo ? 470 : 668} /> : null}
       <Sequence from={f(d.finVoz)}><Cierre /></Sequence>
       {d.sfx.map((s, i) => (
         <Sequence key={i} from={Math.max(0, f(s.t))} durationInFrames={fps} layout="none">

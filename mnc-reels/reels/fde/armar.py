@@ -14,7 +14,7 @@ COLA = 1.3  # tarjeta final "Bienvenido", ya sin Manuel hablando
 
 # ---------- 1) cortes de silencio, cuantizados a cuadros ----------
 sils, total = silencios(RAW)
-FIN = 110.0
+FIN = 3314 / FPS  # deja completa la cola de "bienvenido"
 quitar = []
 for s, e in sils:
     a = 0 if s <= .05 else round((s + PAD_DESPUES) * FPS); b = round((e - PAD_ANTES) * FPS)
@@ -74,6 +74,7 @@ for linea in TEXTO.replace("\n", " ").split("/"):
     subs.append({"start": ws[0]["start"], "end": pal[k - 1]["end"] + .25, "words": ws})
 assert k == len(pal)
 fnt = {s: ImageFont.truetype(str(RAIZ / "public/fonts/Poppins-ExtraBold.ttf"), s) for s in range(40, 71)}
+s0, s1 = nt(104.6), nt(108.55)   # Manuel solo, sin B-roll
 p0, p1 = nt(74.667), nt(79.7)   # Manuel muestra su pantalla: sin gráficos ni subtítulos
 out = []
 for i, b in enumerate(subs):
@@ -109,7 +110,7 @@ clips = [
   V(23.7, "T2_B5_mismo_modelo", 49845, 2, pildora="Mismo modelo", titulo="que las empresas más grandes"),
   C(25.8, "T2_B6_dos_negocios", "negocios", t=[27.04, 28.36, 29.9, 30.9]),
   C(32.2, "T3_B7_el_reto", "escalera", t=[32.4, 32.7, 33.0, 33.3, 35.18]),
-  V(36.0, "T3_B7b_mas_dificil", 39854, 3, titulo="Más difícil de lo que suena"),
+  V(36.0, "T3_B7b_mas_dificil", 25575, 0, titulo="Más difícil de lo que suena"),
   V(37.7, "T3_B7c_alguien", 41642, 1, pildora="Ahí entra el FDE", titulo="Alguien tiene que…"),
   V(40.64, "T3_B8_entender_la_operacion", 46680, 2, paso=1, titulo="Entender la operación"),
   V(42.98, "T3_B8b_operacion_almacen", 4705, 4, paso=1, titulo="Cómo funciona de verdad"),
@@ -130,19 +131,16 @@ clips = [
   V(84.1, "T6_B14a_compartir", 46750, 2, titulo="Compartir lo que hacen…"),
   V(86.6, "T6_B14b_paises_avanzados", 4442, 1, titulo="los países más avanzados"),
   V(88.8, "T6_B14c_de_moda_alla", 4231, 3, titulo="Ya es tendencia allá"),
-  C(91.02, "T6_B14_alla_aqui", "llegada", t=[91.1, 91.5, 91.9]),
   C(92.95, "T6_B13_acortar_la_curva", "mapa", modo="curva", t=[93.0, 93.74], titulo="Acortar la curva"),
   C(96.45, "T6_B15a_en_esta_cuenta", "encuenta", t=[96.6, 98.2, 99.2]),
   V(99.6, "T6_B15b_otros_paises", 23158, 40, titulo="Lo que pasa en otros países"),
   C(102.0, "T6_B15c_carrera_ia", "persona", src="reels/fde/ghodsi.jpg", pos="48% 60%", nombre="Ali Ghodsi", cargo="CEO de Databricks", titulo="Los que van adelante en la IA", fuente="Foto: Wikimedia Commons, CC BY-SA 4.0"),
-  V(104.6, "T6_B15d_todos", 33407, 4, titulo="Para que todos podamos"),
-  V(106.5, "T6_B15e_oportunidades", 32833, 3, titulo="aprovechar las oportunidades"),
   C(108.55, "T6_B15_bienvenido", "bienvenido", t=[109.0]),
 ]
-CONT = {"T6_B13a_la_region"}
 for i, c in enumerate(clips):
     ini = c.pop("ini"); c["start"] = nt(ini)
     c["end"] = dur if i + 1 == len(clips) else nt(clips[i + 1]["ini"])
+    if c["b"] == "T6_B15c_carrera_ia": c["end"] = s0
     if c["b"] == "T4_B11e_cita_fortune": c["end"] = p0
     if "t" in c: c["t"] = [max(0, round(nt(x) - c["start"], 3)) for x in c["t"]]
 
@@ -154,7 +152,7 @@ for c in clips:
 sfx += [{"t": nt(21.6), "s": "click", "v": .4}, {"t": nt(10.66), "s": "tick", "v": .3}, {"t": nt(69.42), "s": "tick", "v": .35}, {"t": dur, "s": "bass", "v": .4}]
 
 escribir(AQUI / "reel.json", dict(slug="fde", formato="partida", duracion=round(dur + COLA, 3), finVoz=dur, manuel="reels/fde/manuel.mp4",
-         pantalla=[p0, p1], subs=subs, clips=clips, sfx=sfx))
+         pantalla=[p0, p1], solo=[s0, s1], subs=subs, clips=clips, sfx=sfx))
 print(f"bruto {total:.1f}s → {dur:.1f}s + cierre {COLA}s · {len(clips)} clips · {len(quedan)-1} cortes · pantalla {p0}–{p1}")
 if "-v" in sys.argv:
     for b in subs: print(f'{b["start"]:6.2f}-{b["end"]:6.2f} {b["size"]} ' + " ".join(("*" + x["w"] + "*") if x.get("key") else x["w"] for x in b["words"]))
