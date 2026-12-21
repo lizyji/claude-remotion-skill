@@ -1,0 +1,2831 @@
+{
+  "slug": "fde",
+  "formato": "partida",
+  "duracion": 106.9,
+  "finVoz": 105.6,
+  "manuel": "reels/fde/manuel.mp4",
+  "pantalla": [
+    71.4,
+    76.067
+  ],
+  "subs": [
+    {
+      "start": 0.0,
+      "end": 1.387,
+      "words": [
+        {
+          "w": "Esto",
+          "start": 0.0
+        },
+        {
+          "w": "es",
+          "start": 0.327
+        },
+        {
+          "w": "la",
+          "start": 0.767
+        },
+        {
+          "w": "profesión",
+          "start": 0.927
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 1.387,
+      "end": 1.927,
+      "words": [
+        {
+          "w": "del",
+          "start": 1.387
+        },
+        {
+          "w": "futuro",
+          "start": 1.487,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 1.927,
+      "end": 3.013,
+      "words": [
+        {
+          "w": "y",
+          "start": 1.927
+        },
+        {
+          "w": "es",
+          "start": 2.273
+        },
+        {
+          "w": "algo",
+          "start": 2.413
+        },
+        {
+          "w": "que",
+          "start": 2.633
+        },
+        {
+          "w": "llevan",
+          "start": 2.813
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 3.013,
+      "end": 3.593,
+      "words": [
+        {
+          "w": "buscando",
+          "start": 3.013,
+          "key": true
+        },
+        {
+          "w": "tanto",
+          "start": 3.313
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 3.593,
+      "end": 4.033,
+      "words": [
+        {
+          "w": "personas",
+          "start": 3.593,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 4.033,
+      "end": 4.633,
+      "words": [
+        {
+          "w": "como",
+          "start": 4.033
+        },
+        {
+          "w": "empresas",
+          "start": 4.293,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 4.633,
+      "end": 5.833,
+      "words": [
+        {
+          "w": "mucho",
+          "start": 4.633
+        },
+        {
+          "w": "tiempo",
+          "start": 5.273
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 5.833,
+      "end": 6.6,
+      "words": [
+        {
+          "w": "Y",
+          "start": 5.833
+        },
+        {
+          "w": "les",
+          "start": 6.1
+        },
+        {
+          "w": "voy",
+          "start": 6.22
+        },
+        {
+          "w": "a",
+          "start": 6.38
+        },
+        {
+          "w": "hablar",
+          "start": 6.46
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 6.6,
+      "end": 7.0,
+      "words": [
+        {
+          "w": "sobre",
+          "start": 6.6
+        },
+        {
+          "w": "los",
+          "start": 6.84
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 7.0,
+      "end": 8.04,
+      "words": [
+        {
+          "w": "Forward",
+          "start": 7.0,
+          "key": true
+        },
+        {
+          "w": "Deployed",
+          "start": 7.38,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 8.04,
+      "end": 8.76,
+      "words": [
+        {
+          "w": "Engineer",
+          "start": 8.04,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 8.76,
+      "end": 9.893,
+      "words": [
+        {
+          "w": "un",
+          "start": 8.76
+        },
+        {
+          "w": "rol",
+          "start": 9.093
+        },
+        {
+          "w": "que",
+          "start": 9.393
+        },
+        {
+          "w": "creció",
+          "start": 9.573
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 9.893,
+      "end": 12.833,
+      "size": 60,
+      "correccion": true,
+      "words": [
+        {
+          "w": "en",
+          "start": 10.933,
+          "end": 11.493
+        },
+        {
+          "w": "solo",
+          "start": 11.493,
+          "end": 11.853
+        },
+        {
+          "w": "un",
+          "start": 11.853,
+          "end": 12.313
+        },
+        {
+          "w": "año.",
+          "start": 12.313,
+          "end": 12.633
+        }
+      ]
+    },
+    {
+      "start": 12.853,
+      "end": 14.433,
+      "words": [
+        {
+          "w": "Así",
+          "start": 12.853
+        },
+        {
+          "w": "que",
+          "start": 13.173
+        },
+        {
+          "w": "empecemos",
+          "start": 13.613,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 14.433,
+      "end": 15.007,
+      "words": [
+        {
+          "w": "Los",
+          "start": 14.433
+        },
+        {
+          "w": "modelos",
+          "start": 14.627,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 15.007,
+      "end": 15.727,
+      "words": [
+        {
+          "w": "de",
+          "start": 15.007
+        },
+        {
+          "w": "inteligencia",
+          "start": 15.027
+        },
+        {
+          "w": "artificial",
+          "start": 15.527
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 15.727,
+      "end": 16.647,
+      "words": [
+        {
+          "w": "están",
+          "start": 15.727
+        },
+        {
+          "w": "cada",
+          "start": 16.207
+        },
+        {
+          "w": "vez",
+          "start": 16.487
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 16.647,
+      "end": 17.327,
+      "words": [
+        {
+          "w": "más",
+          "start": 16.647
+        },
+        {
+          "w": "disponibles",
+          "start": 16.827,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 17.327,
+      "end": 18.727,
+      "words": [
+        {
+          "w": "para",
+          "start": 17.327
+        },
+        {
+          "w": "cualquier",
+          "start": 17.627
+        },
+        {
+          "w": "negocio",
+          "start": 18.067,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 18.727,
+      "end": 19.24,
+      "words": [
+        {
+          "w": "Es",
+          "start": 18.727
+        },
+        {
+          "w": "decir",
+          "start": 18.94
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 19.24,
+      "end": 19.7,
+      "words": [
+        {
+          "w": "cualquiera",
+          "start": 19.24,
+          "key": true
+        },
+        {
+          "w": "puede",
+          "start": 19.52
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 19.7,
+      "end": 20.78,
+      "words": [
+        {
+          "w": "abrir",
+          "start": 19.7
+        },
+        {
+          "w": "una",
+          "start": 19.88
+        },
+        {
+          "w": "cuenta",
+          "start": 20.26,
+          "key": true
+        },
+        {
+          "w": "hoy",
+          "start": 20.52
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 20.78,
+      "end": 22.02,
+      "words": [
+        {
+          "w": "y",
+          "start": 20.78
+        },
+        {
+          "w": "utilizar",
+          "start": 20.98
+        },
+        {
+          "w": "los",
+          "start": 21.32
+        },
+        {
+          "w": "modelos",
+          "start": 21.54,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 22.02,
+      "end": 22.72,
+      "words": [
+        {
+          "w": "que",
+          "start": 22.02
+        },
+        {
+          "w": "están",
+          "start": 22.12
+        },
+        {
+          "w": "utilizando",
+          "start": 22.28
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 22.72,
+      "end": 23.16,
+      "words": [
+        {
+          "w": "las",
+          "start": 22.72
+        },
+        {
+          "w": "empresas",
+          "start": 22.84,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 23.16,
+      "end": 24.5,
+      "words": [
+        {
+          "w": "más",
+          "start": 23.16
+        },
+        {
+          "w": "grandes",
+          "start": 23.44,
+          "key": true
+        },
+        {
+          "w": "del",
+          "start": 23.78
+        },
+        {
+          "w": "mundo",
+          "start": 23.96
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 24.5,
+      "end": 25.393,
+      "words": [
+        {
+          "w": "Entonces",
+          "start": 24.5
+        },
+        {
+          "w": "la",
+          "start": 24.893
+        },
+        {
+          "w": "diferencia",
+          "start": 25.113,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 25.393,
+      "end": 26.313,
+      "words": [
+        {
+          "w": "entre",
+          "start": 25.393
+        },
+        {
+          "w": "dos",
+          "start": 25.673
+        },
+        {
+          "w": "negocios",
+          "start": 25.853
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 26.313,
+      "end": 27.213,
+      "words": [
+        {
+          "w": "ya",
+          "start": 26.313
+        },
+        {
+          "w": "no",
+          "start": 26.533
+        },
+        {
+          "w": "es",
+          "start": 26.713
+        },
+        {
+          "w": "quién",
+          "start": 26.853
+        },
+        {
+          "w": "tiene",
+          "start": 26.993
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 27.213,
+      "end": 27.873,
+      "words": [
+        {
+          "w": "el",
+          "start": 27.213
+        },
+        {
+          "w": "mejor",
+          "start": 27.353
+        },
+        {
+          "w": "modelo",
+          "start": 27.533,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 27.873,
+      "end": 29.547,
+      "words": [
+        {
+          "w": "Es",
+          "start": 27.873
+        },
+        {
+          "w": "quién",
+          "start": 28.407
+        },
+        {
+          "w": "lo",
+          "start": 28.867
+        },
+        {
+          "w": "pone",
+          "start": 29.367
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 29.547,
+      "end": 30.447,
+      "words": [
+        {
+          "w": "a",
+          "start": 29.547
+        },
+        {
+          "w": "trabajar",
+          "start": 29.667,
+          "key": true
+        },
+        {
+          "w": "mejor",
+          "start": 29.887
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 30.447,
+      "end": 31.42,
+      "words": [
+        {
+          "w": "Y",
+          "start": 30.447
+        },
+        {
+          "w": "ese",
+          "start": 30.7
+        },
+        {
+          "w": "último",
+          "start": 30.88,
+          "key": true
+        },
+        {
+          "w": "paso",
+          "start": 31.08,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 31.42,
+      "end": 31.98,
+      "words": [
+        {
+          "w": "que",
+          "start": 31.42
+        },
+        {
+          "w": "mencioné",
+          "start": 31.58
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 31.98,
+      "end": 32.8,
+      "words": [
+        {
+          "w": "es",
+          "start": 31.98
+        },
+        {
+          "w": "donde",
+          "start": 32.2
+        },
+        {
+          "w": "realmente",
+          "start": 32.36
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 32.8,
+      "end": 34.04,
+      "words": [
+        {
+          "w": "está",
+          "start": 32.8
+        },
+        {
+          "w": "el",
+          "start": 33.48
+        },
+        {
+          "w": "reto",
+          "start": 33.66,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 34.04,
+      "end": 34.907,
+      "words": [
+        {
+          "w": "Es",
+          "start": 34.04
+        },
+        {
+          "w": "más",
+          "start": 34.387
+        },
+        {
+          "w": "difícil",
+          "start": 34.567,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 34.907,
+      "end": 35.647,
+      "words": [
+        {
+          "w": "de",
+          "start": 34.907
+        },
+        {
+          "w": "lo",
+          "start": 35.087
+        },
+        {
+          "w": "que",
+          "start": 35.147
+        },
+        {
+          "w": "suena",
+          "start": 35.267
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 35.647,
+      "end": 36.827,
+      "words": [
+        {
+          "w": "Porque",
+          "start": 35.647
+        },
+        {
+          "w": "para",
+          "start": 36.007
+        },
+        {
+          "w": "hacerlo",
+          "start": 36.207
+        },
+        {
+          "w": "bien",
+          "start": 36.487
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 36.827,
+      "end": 37.367,
+      "words": [
+        {
+          "w": "alguien",
+          "start": 36.827,
+          "key": true
+        },
+        {
+          "w": "tiene",
+          "start": 37.167
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 37.367,
+      "end": 37.827,
+      "words": [
+        {
+          "w": "que",
+          "start": 37.367
+        },
+        {
+          "w": "entender",
+          "start": 37.547,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 37.827,
+      "end": 38.667,
+      "words": [
+        {
+          "w": "lo",
+          "start": 37.827
+        },
+        {
+          "w": "siguiente",
+          "start": 38.007
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 38.667,
+      "end": 39.78,
+      "words": [
+        {
+          "w": "Entender",
+          "start": 38.667
+        },
+        {
+          "w": "cómo",
+          "start": 39.04
+        },
+        {
+          "w": "trabaja",
+          "start": 39.28,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 39.78,
+      "end": 40.86,
+      "words": [
+        {
+          "w": "de",
+          "start": 39.78
+        },
+        {
+          "w": "verdad",
+          "start": 39.84
+        },
+        {
+          "w": "un",
+          "start": 40.08
+        },
+        {
+          "w": "equipo",
+          "start": 40.22,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 40.86,
+      "end": 42.367,
+      "words": [
+        {
+          "w": "Cómo",
+          "start": 40.86
+        },
+        {
+          "w": "realmente",
+          "start": 41.247
+        },
+        {
+          "w": "funciona",
+          "start": 41.727
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 42.367,
+      "end": 42.867,
+      "words": [
+        {
+          "w": "la",
+          "start": 42.367
+        },
+        {
+          "w": "operación",
+          "start": 42.547,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 42.867,
+      "end": 43.507,
+      "words": [
+        {
+          "w": "de",
+          "start": 42.867
+        },
+        {
+          "w": "un",
+          "start": 43.007
+        },
+        {
+          "w": "negocio",
+          "start": 43.107
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 43.507,
+      "end": 44.737,
+      "words": [
+        {
+          "w": "en",
+          "start": 43.507
+        },
+        {
+          "w": "el",
+          "start": 43.767
+        },
+        {
+          "w": "día",
+          "start": 43.887,
+          "key": true
+        },
+        {
+          "w": "a",
+          "start": 44.107,
+          "key": true
+        },
+        {
+          "w": "día",
+          "start": 44.247,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 45.113,
+      "end": 46.153,
+      "words": [
+        {
+          "w": "Después",
+          "start": 45.113
+        },
+        {
+          "w": "conectar",
+          "start": 45.633,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 46.153,
+      "end": 46.793,
+      "words": [
+        {
+          "w": "los",
+          "start": 46.153
+        },
+        {
+          "w": "agentes",
+          "start": 46.373,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 46.793,
+      "end": 47.613,
+      "words": [
+        {
+          "w": "de",
+          "start": 46.793
+        },
+        {
+          "w": "inteligencia",
+          "start": 46.873
+        },
+        {
+          "w": "artificial",
+          "start": 47.353
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 47.613,
+      "end": 48.173,
+      "words": [
+        {
+          "w": "a",
+          "start": 47.613
+        },
+        {
+          "w": "los",
+          "start": 47.793
+        },
+        {
+          "w": "sistemas",
+          "start": 47.873,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 48.173,
+      "end": 48.973,
+      "words": [
+        {
+          "w": "que",
+          "start": 48.173
+        },
+        {
+          "w": "las",
+          "start": 48.513
+        },
+        {
+          "w": "empresas",
+          "start": 48.633
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 48.973,
+      "end": 50.153,
+      "words": [
+        {
+          "w": "ya",
+          "start": 48.973
+        },
+        {
+          "w": "utilizan",
+          "start": 49.333
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 50.153,
+      "end": 51.113,
+      "words": [
+        {
+          "w": "El",
+          "start": 50.153
+        },
+        {
+          "w": "ERP",
+          "start": 50.673,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 51.113,
+      "end": 51.793,
+      "words": [
+        {
+          "w": "los",
+          "start": 51.113
+        },
+        {
+          "w": "correos",
+          "start": 51.253,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 51.793,
+      "end": 52.493,
+      "words": [
+        {
+          "w": "el",
+          "start": 51.793
+        },
+        {
+          "w": "WhatsApp",
+          "start": 51.913,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 52.493,
+      "end": 53.493,
+      "words": [
+        {
+          "w": "cualquier",
+          "start": 52.493
+        },
+        {
+          "w": "sistema",
+          "start": 52.873
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 53.493,
+      "end": 54.347,
+      "words": [
+        {
+          "w": "Y",
+          "start": 53.493
+        },
+        {
+          "w": "asegurarse",
+          "start": 53.707
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 54.347,
+      "end": 55.487,
+      "words": [
+        {
+          "w": "de",
+          "start": 54.347
+        },
+        {
+          "w": "que",
+          "start": 54.707
+        },
+        {
+          "w": "funcione",
+          "start": 54.787,
+          "key": true
+        },
+        {
+          "w": "bien",
+          "start": 55.287
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 55.487,
+      "end": 56.347,
+      "words": [
+        {
+          "w": "y",
+          "start": 55.487
+        },
+        {
+          "w": "que",
+          "start": 55.847
+        },
+        {
+          "w": "se",
+          "start": 55.967
+        },
+        {
+          "w": "pueda",
+          "start": 56.107
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 56.347,
+      "end": 57.307,
+      "words": [
+        {
+          "w": "confiar",
+          "start": 56.347,
+          "key": true
+        },
+        {
+          "w": "en",
+          "start": 56.867
+        },
+        {
+          "w": "ellos",
+          "start": 56.947
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 57.307,
+      "end": 58.28,
+      "words": [
+        {
+          "w": "Y",
+          "start": 57.307
+        },
+        {
+          "w": "vean",
+          "start": 57.56
+        },
+        {
+          "w": "esta",
+          "start": 57.78
+        },
+        {
+          "w": "locura",
+          "start": 57.92,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 58.28,
+      "end": 58.8,
+      "words": [
+        {
+          "w": "En",
+          "start": 58.28
+        },
+        {
+          "w": "2025",
+          "start": 58.42,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 58.8,
+      "end": 59.84,
+      "words": [
+        {
+          "w": "se",
+          "start": 58.8
+        },
+        {
+          "w": "publicaron",
+          "start": 59.26
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 59.84,
+      "end": 60.94,
+      "words": [
+        {
+          "w": "alrededor",
+          "start": 59.84
+        },
+        {
+          "w": "de",
+          "start": 60.1
+        },
+        {
+          "w": "5,800",
+          "start": 60.38,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 60.94,
+      "end": 61.76,
+      "words": [
+        {
+          "w": "vacantes",
+          "start": 60.94
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 61.76,
+      "end": 62.473,
+      "words": [
+        {
+          "w": "En",
+          "start": 61.76
+        },
+        {
+          "w": "los",
+          "start": 61.973
+        },
+        {
+          "w": "primeros",
+          "start": 62.033
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 62.473,
+      "end": 63.573,
+      "words": [
+        {
+          "w": "11",
+          "start": 62.473,
+          "key": true
+        },
+        {
+          "w": "meses",
+          "start": 62.573,
+          "key": true
+        },
+        {
+          "w": "de",
+          "start": 62.853
+        },
+        {
+          "w": "2026",
+          "start": 62.993
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 63.573,
+      "end": 65.533,
+      "words": [
+        {
+          "w": "ya",
+          "start": 63.573
+        },
+        {
+          "w": "van",
+          "start": 64.133
+        },
+        {
+          "w": "35,000",
+          "start": 64.313,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 65.533,
+      "end": 66.187,
+      "words": [
+        {
+          "w": "O",
+          "start": 65.533
+        },
+        {
+          "w": "sea",
+          "start": 65.847
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 66.187,
+      "end": 67.367,
+      "words": [
+        {
+          "w": "6",
+          "start": 66.187,
+          "key": true
+        },
+        {
+          "w": "veces",
+          "start": 66.387,
+          "key": true
+        },
+        {
+          "w": "más",
+          "start": 66.667,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 67.367,
+      "end": 68.387,
+      "words": [
+        {
+          "w": "Y",
+          "start": 67.367
+        },
+        {
+          "w": "si",
+          "start": 67.727
+        },
+        {
+          "w": "no",
+          "start": 67.767
+        },
+        {
+          "w": "me",
+          "start": 67.947
+        },
+        {
+          "w": "creen",
+          "start": 68.067
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 68.387,
+      "end": 68.727,
+      "words": [
+        {
+          "w": "búsquenlo",
+          "start": 68.387,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 68.727,
+      "end": 69.347,
+      "words": [
+        {
+          "w": "ustedes",
+          "start": 68.727
+        },
+        {
+          "w": "mismos",
+          "start": 68.967
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 69.347,
+      "end": 70.087,
+      "words": [
+        {
+          "w": "para",
+          "start": 69.347
+        },
+        {
+          "w": "que",
+          "start": 69.607
+        },
+        {
+          "w": "lo",
+          "start": 69.767
+        },
+        {
+          "w": "vean",
+          "start": 69.867
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 70.087,
+      "end": 71.4,
+      "words": [
+        {
+          "w": "con",
+          "start": 70.087
+        },
+        {
+          "w": "sus",
+          "start": 70.207
+        },
+        {
+          "w": "propios",
+          "start": 70.367,
+          "key": true
+        },
+        {
+          "w": "ojos",
+          "start": 70.747,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 76.067,
+      "end": 76.787,
+      "words": [
+        {
+          "w": "Lo",
+          "start": 76.04
+        },
+        {
+          "w": "que",
+          "start": 76.187
+        },
+        {
+          "w": "yo",
+          "start": 76.307
+        },
+        {
+          "w": "quiero",
+          "start": 76.387
+        },
+        {
+          "w": "hacer",
+          "start": 76.607
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 76.787,
+      "end": 78.047,
+      "words": [
+        {
+          "w": "es",
+          "start": 76.787
+        },
+        {
+          "w": "apoyar",
+          "start": 77.287
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 78.047,
+      "end": 78.727,
+      "words": [
+        {
+          "w": "a",
+          "start": 78.047
+        },
+        {
+          "w": "que",
+          "start": 78.167
+        },
+        {
+          "w": "la",
+          "start": 78.287
+        },
+        {
+          "w": "región",
+          "start": 78.467,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 78.727,
+      "end": 79.467,
+      "words": [
+        {
+          "w": "se",
+          "start": 78.727
+        },
+        {
+          "w": "digitalice",
+          "start": 78.907,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 79.467,
+      "end": 80.187,
+      "words": [
+        {
+          "w": "más",
+          "start": 79.467
+        },
+        {
+          "w": "rápido",
+          "start": 79.587
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 80.187,
+      "end": 81.033,
+      "words": [
+        {
+          "w": "Y",
+          "start": 80.187
+        },
+        {
+          "w": "para",
+          "start": 80.373
+        },
+        {
+          "w": "mí",
+          "start": 80.573
+        },
+        {
+          "w": "la",
+          "start": 80.753
+        },
+        {
+          "w": "forma",
+          "start": 80.853
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 81.033,
+      "end": 81.453,
+      "words": [
+        {
+          "w": "de",
+          "start": 81.033
+        },
+        {
+          "w": "hacerlo",
+          "start": 81.153
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 81.453,
+      "end": 82.293,
+      "words": [
+        {
+          "w": "es",
+          "start": 81.453
+        },
+        {
+          "w": "compartir",
+          "start": 81.873,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 82.293,
+      "end": 83.413,
+      "words": [
+        {
+          "w": "lo",
+          "start": 82.293
+        },
+        {
+          "w": "que",
+          "start": 82.633
+        },
+        {
+          "w": "están",
+          "start": 82.993
+        },
+        {
+          "w": "haciendo",
+          "start": 83.173
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 83.413,
+      "end": 83.933,
+      "words": [
+        {
+          "w": "los",
+          "start": 83.413
+        },
+        {
+          "w": "países",
+          "start": 83.593
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 83.933,
+      "end": 84.933,
+      "words": [
+        {
+          "w": "más",
+          "start": 83.933
+        },
+        {
+          "w": "avanzados",
+          "start": 84.393,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 84.933,
+      "end": 85.663,
+      "words": [
+        {
+          "w": "y",
+          "start": 84.933
+        },
+        {
+          "w": "creo",
+          "start": 85.053
+        },
+        {
+          "w": "que",
+          "start": 85.353
+        },
+        {
+          "w": "se",
+          "start": 85.493
+        },
+        {
+          "w": "está",
+          "start": 85.583
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 85.663,
+      "end": 87.0,
+      "words": [
+        {
+          "w": "poniendo",
+          "start": 85.663
+        },
+        {
+          "w": "de",
+          "start": 86.013
+        },
+        {
+          "w": "moda",
+          "start": 86.133,
+          "key": true
+        },
+        {
+          "w": "allá",
+          "start": 86.413
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 87.0,
+      "end": 87.8,
+      "words": [
+        {
+          "w": "Porque",
+          "start": 87.0
+        },
+        {
+          "w": "eventualmente",
+          "start": 87.4,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 87.8,
+      "end": 88.66,
+      "words": [
+        {
+          "w": "vendrá",
+          "start": 87.8,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 88.66,
+      "end": 89.473,
+      "words": [
+        {
+          "w": "Pero",
+          "start": 88.66
+        },
+        {
+          "w": "si",
+          "start": 88.893
+        },
+        {
+          "w": "yo",
+          "start": 89.013
+        },
+        {
+          "w": "les",
+          "start": 89.133
+        },
+        {
+          "w": "puedo",
+          "start": 89.273
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 89.473,
+      "end": 90.473,
+      "words": [
+        {
+          "w": "acortar",
+          "start": 89.473,
+          "key": true
+        },
+        {
+          "w": "esa",
+          "start": 89.873
+        },
+        {
+          "w": "curva",
+          "start": 90.013,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 90.473,
+      "end": 91.373,
+      "words": [
+        {
+          "w": "con",
+          "start": 90.473
+        },
+        {
+          "w": "mucho",
+          "start": 90.793
+        },
+        {
+          "w": "gusto",
+          "start": 91.113
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 91.373,
+      "end": 91.993,
+      "words": [
+        {
+          "w": "lo",
+          "start": 91.373
+        },
+        {
+          "w": "haré",
+          "start": 91.513
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 91.993,
+      "end": 92.74,
+      "words": [
+        {
+          "w": "Así",
+          "start": 91.993
+        },
+        {
+          "w": "que",
+          "start": 92.26
+        },
+        {
+          "w": "en",
+          "start": 92.4
+        },
+        {
+          "w": "esta",
+          "start": 92.52
+        },
+        {
+          "w": "cuenta",
+          "start": 92.62
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 92.74,
+      "end": 93.44,
+      "words": [
+        {
+          "w": "te",
+          "start": 92.74
+        },
+        {
+          "w": "voy",
+          "start": 92.82
+        },
+        {
+          "w": "a",
+          "start": 92.96
+        },
+        {
+          "w": "compartir",
+          "start": 93.08,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 93.44,
+      "end": 93.88,
+      "words": [
+        {
+          "w": "más",
+          "start": 93.44
+        },
+        {
+          "w": "sobre",
+          "start": 93.66
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 93.88,
+      "end": 94.64,
+      "words": [
+        {
+          "w": "cómo",
+          "start": 93.88
+        },
+        {
+          "w": "convertirte",
+          "start": 94.08,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 94.64,
+      "end": 95.18,
+      "words": [
+        {
+          "w": "en",
+          "start": 94.64
+        },
+        {
+          "w": "un",
+          "start": 94.7
+        },
+        {
+          "w": "FDE",
+          "start": 94.82,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 95.18,
+      "end": 95.76,
+      "words": [
+        {
+          "w": "y",
+          "start": 95.18
+        },
+        {
+          "w": "qué",
+          "start": 95.26
+        },
+        {
+          "w": "cosas",
+          "start": 95.42
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 95.76,
+      "end": 96.64,
+      "words": [
+        {
+          "w": "están",
+          "start": 95.76
+        },
+        {
+          "w": "sucediendo",
+          "start": 95.98
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 96.64,
+      "end": 97.42,
+      "words": [
+        {
+          "w": "en",
+          "start": 96.64
+        },
+        {
+          "w": "otros",
+          "start": 96.88,
+          "key": true
+        },
+        {
+          "w": "países",
+          "start": 97.1,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 97.42,
+      "end": 98.28,
+      "words": [
+        {
+          "w": "que",
+          "start": 97.42
+        },
+        {
+          "w": "van",
+          "start": 97.62
+        },
+        {
+          "w": "más",
+          "start": 97.76
+        },
+        {
+          "w": "adelante",
+          "start": 97.92,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 98.28,
+      "end": 98.86,
+      "words": [
+        {
+          "w": "en",
+          "start": 98.28
+        },
+        {
+          "w": "la",
+          "start": 98.5
+        },
+        {
+          "w": "carrera",
+          "start": 98.56,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 98.86,
+      "end": 99.5,
+      "words": [
+        {
+          "w": "de",
+          "start": 98.86
+        },
+        {
+          "w": "la",
+          "start": 98.94
+        },
+        {
+          "w": "inteligencia",
+          "start": 98.98
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 99.5,
+      "end": 100.1,
+      "words": [
+        {
+          "w": "artificial",
+          "start": 99.5
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 100.1,
+      "end": 100.94,
+      "words": [
+        {
+          "w": "Para",
+          "start": 100.1
+        },
+        {
+          "w": "que",
+          "start": 100.5
+        },
+        {
+          "w": "todos",
+          "start": 100.66,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 100.94,
+      "end": 102.14,
+      "words": [
+        {
+          "w": "podamos",
+          "start": 100.94
+        },
+        {
+          "w": "aprovechar",
+          "start": 101.46
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 102.14,
+      "end": 102.54,
+      "words": [
+        {
+          "w": "las",
+          "start": 102.14
+        },
+        {
+          "w": "grandes",
+          "start": 102.26
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 102.54,
+      "end": 103.2,
+      "words": [
+        {
+          "w": "oportunidades",
+          "start": 102.54,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 103.2,
+      "end": 104.2,
+      "words": [
+        {
+          "w": "que",
+          "start": 103.2
+        },
+        {
+          "w": "se",
+          "start": 103.34
+        },
+        {
+          "w": "están",
+          "start": 103.4
+        },
+        {
+          "w": "abriendo",
+          "start": 103.56,
+          "key": true
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 104.2,
+      "end": 104.9,
+      "words": [
+        {
+          "w": "Así",
+          "start": 104.2
+        },
+        {
+          "w": "que",
+          "start": 104.6
+        }
+      ],
+      "size": 68
+    },
+    {
+      "start": 104.9,
+      "end": 105.85,
+      "words": [
+        {
+          "w": "bienvenido",
+          "start": 104.9,
+          "key": true
+        }
+      ],
+      "size": 68
+    }
+  ],
+  "clips": [
+    {
+      "b": "T1_B1_profesion_del_futuro",
+      "tipo": "gancho",
+      "src": "reels/fde/stock/23158.mp4",
+      "desde": 20,
+      "t": [
+        0.067,
+        0.927,
+        1.487
+      ],
+      "start": 0.0,
+      "end": 2.273
+    },
+    {
+      "b": "T1_B1b_personas",
+      "tipo": "video",
+      "src": "reels/fde/stock/4844.mp4",
+      "desde": 2,
+      "titulo": "La buscan personas…",
+      "start": 2.273,
+      "end": 4.033
+    },
+    {
+      "b": "T1_B1c_empresas",
+      "tipo": "video",
+      "src": "reels/fde/stock/914.mp4",
+      "desde": 3,
+      "titulo": "…y empresas",
+      "start": 4.033,
+      "end": 5.983
+    },
+    {
+      "b": "T1_B2_forward_deployed_engineer",
+      "tipo": "fde",
+      "t": [
+        1.017,
+        1.397,
+        2.057
+      ],
+      "start": 5.983,
+      "end": 8.76
+    },
+    {
+      "b": "T1_B3_x6_en_un_ano",
+      "tipo": "flecha",
+      "t": [
+        0.14,
+        1.133
+      ],
+      "fuente": "Fuente: FourWeekMBA, 9 dic 2026",
+      "start": 8.76,
+      "end": 12.933
+    },
+    {
+      "b": "T1_B3b_palantir_karp",
+      "tipo": "persona",
+      "src": "reels/fde/karp2.jpg",
+      "pos": "50% 18%",
+      "nombre": "Alex Karp",
+      "cargo": "CEO de Palantir",
+      "logo": "reels/fde/palantir.svg",
+      "titulo": "Palantir creó este modelo de trabajo",
+      "fuente": "Fuente: Fortune, 3 sep 2026 · Foto: CC BY 2.0",
+      "start": 12.933,
+      "end": 14.533
+    },
+    {
+      "b": "T2_B4a_modelos_de_ia",
+      "tipo": "logos",
+      "titulo": "Modelos de IA",
+      "logos": [
+        "openai",
+        "anthropic",
+        "gemini"
+      ],
+      "t": [
+        0.134,
+        0.534,
+        1.034
+      ],
+      "start": 14.533,
+      "end": 16.207
+    },
+    {
+      "b": "T2_B4b_cualquier_negocio",
+      "tipo": "video",
+      "src": "reels/fde/stock/5903.mp4",
+      "desde": 1,
+      "pildora": "Disponibles",
+      "titulo": "para cualquier negocio",
+      "start": 16.207,
+      "end": 18.817
+    },
+    {
+      "b": "T2_B4_abre_una_cuenta",
+      "tipo": "cuenta",
+      "t": [
+        0.423,
+        0.883,
+        1.583
+      ],
+      "start": 18.817,
+      "end": 20.78
+    },
+    {
+      "b": "T2_B5a_openai_anthropic",
+      "tipo": "dupla",
+      "t": [
+        0.02,
+        0.52
+      ],
+      "gente": [
+        [
+          "reels/fde/altman.jpg",
+          "50% 8%",
+          "Sam Altman",
+          "CEO de OpenAI"
+        ],
+        [
+          "reels/fde/amodei.jpg",
+          "50% 20%",
+          "Dario Amodei",
+          "CEO de Anthropic"
+        ]
+      ],
+      "fuente": "Fotos: Wikimedia Commons, CC BY 2.0",
+      "start": 20.78,
+      "end": 22.5
+    },
+    {
+      "b": "T2_B5_mismo_modelo",
+      "tipo": "video",
+      "src": "reels/fde/stock/49845.mp4",
+      "desde": 2,
+      "pildora": "Mismo modelo",
+      "titulo": "que las empresas más grandes",
+      "start": 22.5,
+      "end": 24.533
+    },
+    {
+      "b": "T2_B6_dos_negocios",
+      "tipo": "negocios",
+      "t": [
+        1.14,
+        2.46,
+        3.834,
+        4.834
+      ],
+      "start": 24.533,
+      "end": 30.633
+    },
+    {
+      "b": "T3_B7_el_reto",
+      "tipo": "escalera",
+      "t": [
+        0.067,
+        0.367,
+        0.667,
+        0.967,
+        2.847
+      ],
+      "start": 30.633,
+      "end": 34.267
+    },
+    {
+      "b": "T3_B7b_mas_dificil",
+      "tipo": "video",
+      "src": "reels/fde/stock/39854.mp4",
+      "desde": 3,
+      "titulo": "Más difícil de lo que suena",
+      "start": 34.267,
+      "end": 35.867
+    },
+    {
+      "b": "T3_B7c_alguien",
+      "tipo": "video",
+      "src": "reels/fde/stock/41642.mp4",
+      "desde": 1,
+      "pildora": "Ahí entra el FDE",
+      "titulo": "Alguien tiene que…",
+      "start": 35.867,
+      "end": 38.667
+    },
+    {
+      "b": "T3_B8_entender_la_operacion",
+      "tipo": "video",
+      "src": "reels/fde/stock/46680.mp4",
+      "desde": 2,
+      "paso": 1,
+      "titulo": "Entender la operación",
+      "start": 38.667,
+      "end": 40.88
+    },
+    {
+      "b": "T3_B8b_operacion_almacen",
+      "tipo": "video",
+      "src": "reels/fde/stock/4705.mp4",
+      "desde": 4,
+      "paso": 1,
+      "titulo": "Cómo funciona de verdad",
+      "start": 40.88,
+      "end": 42.867
+    },
+    {
+      "b": "T3_B8c_operacion_cocina",
+      "tipo": "video",
+      "src": "reels/fde/stock/15875.mp4",
+      "desde": 0.5,
+      "paso": 1,
+      "titulo": "En el día a día",
+      "start": 42.867,
+      "end": 44.967
+    },
+    {
+      "b": "T3_B9a_agentes",
+      "tipo": "video",
+      "src": "reels/fde/stock/1728.mp4",
+      "desde": 3,
+      "paso": 2,
+      "titulo": "Conectar agentes de IA",
+      "start": 44.967,
+      "end": 47.633
+    },
+    {
+      "b": "T3_B9_conectar_sistemas",
+      "tipo": "hub",
+      "paso": 2,
+      "t": [
+        0.1,
+        3.04,
+        3.62,
+        4.28,
+        4.86
+      ],
+      "start": 47.633,
+      "end": 53.633
+    },
+    {
+      "b": "T3_B10_que_funcione",
+      "tipo": "checks",
+      "paso": 3,
+      "t": [
+        0.074,
+        1.154
+      ],
+      "start": 53.633,
+      "end": 55.667
+    },
+    {
+      "b": "T3_B10b_confiar",
+      "tipo": "video",
+      "src": "reels/fde/stock/46755.mp4",
+      "desde": 1.5,
+      "paso": 3,
+      "titulo": "Y se pueda confiar",
+      "start": 55.667,
+      "end": 57.467
+    },
+    {
+      "b": "T4_B11a_vean_esta_locura",
+      "tipo": "video",
+      "src": "reels/fde/stock/918.mp4",
+      "desde": 1,
+      "pildora": "El dato",
+      "titulo": "Vacantes de FDE",
+      "start": 57.467,
+      "end": 58.35
+    },
+    {
+      "b": "T4_B11_vacantes_2025",
+      "tipo": "grafica",
+      "fase": 0,
+      "t": [
+        0.15,
+        2.03
+      ],
+      "fuente": "Fuente: FourWeekMBA, 9 dic 2026",
+      "start": 58.35,
+      "end": 61.85
+    },
+    {
+      "b": "T4_B11b_quien_contrata",
+      "tipo": "logos",
+      "titulo": "Empresas con vacantes de FDE",
+      "logos": [
+        "openai",
+        "anthropic",
+        "google",
+        "microsoft",
+        "meta"
+      ],
+      "t": [
+        0.05,
+        0.133,
+        0.333,
+        0.533,
+        0.733
+      ],
+      "fuente": "Fuente: Fortune, 3 sep 2026",
+      "start": 61.85,
+      "end": 63.573
+    },
+    {
+      "b": "T4_B11c_vacantes_2026",
+      "tipo": "grafica",
+      "fase": 1,
+      "t": [
+        0.06,
+        0.74,
+        2.614
+      ],
+      "fuente": "Fuente: FourWeekMBA, 9 dic 2026",
+      "start": 63.573,
+      "end": 67.467
+    },
+    {
+      "b": "T4_B11d_buscalo",
+      "tipo": "buscador",
+      "t": [
+        0.2
+      ],
+      "start": 67.467,
+      "end": 69.367
+    },
+    {
+      "b": "T4_B11e_cita_fortune",
+      "tipo": "cita",
+      "texto": "Uno de los empleos que más rápido crecen en Silicon Valley",
+      "medio": "Fortune",
+      "fuente": "Fuente: Fortune, 3 sep 2026 · Titular traducido",
+      "start": 69.367,
+      "end": 71.4
+    },
+    {
+      "b": "T6_B13a_la_region",
+      "tipo": "video",
+      "src": "reels/fde/stock/2074.mp4",
+      "desde": 4,
+      "titulo": "Que la región…",
+      "start": 76.067,
+      "end": 78.267
+    },
+    {
+      "b": "T6_B13b_digitalizar",
+      "tipo": "mapa",
+      "modo": "puntos",
+      "t": [
+        0.2
+      ],
+      "titulo": "se digitalice más rápido",
+      "start": 78.267,
+      "end": 80.3
+    },
+    {
+      "b": "T6_B14a_compartir",
+      "tipo": "video",
+      "src": "reels/fde/stock/46750.mp4",
+      "desde": 2,
+      "titulo": "Compartir lo que hacen…",
+      "start": 80.3,
+      "end": 82.633
+    },
+    {
+      "b": "T6_B14b_paises_avanzados",
+      "tipo": "video",
+      "src": "reels/fde/stock/4442.mp4",
+      "desde": 1,
+      "titulo": "los países más avanzados",
+      "start": 82.633,
+      "end": 84.833
+    },
+    {
+      "b": "T6_B14c_de_moda_alla",
+      "tipo": "video",
+      "src": "reels/fde/stock/4231.mp4",
+      "desde": 3,
+      "titulo": "Ya es tendencia allá",
+      "start": 84.833,
+      "end": 87.0
+    },
+    {
+      "b": "T6_B14_alla_aqui",
+      "tipo": "llegada",
+      "t": [
+        0,
+        0.4,
+        0.8
+      ],
+      "start": 87.0,
+      "end": 88.733
+    },
+    {
+      "b": "T6_B13_acortar_la_curva",
+      "tipo": "mapa",
+      "modo": "curva",
+      "t": [
+        0,
+        0.74
+      ],
+      "titulo": "Acortar la curva",
+      "start": 88.733,
+      "end": 92.1
+    },
+    {
+      "b": "T6_B15a_en_esta_cuenta",
+      "tipo": "encuenta",
+      "t": [
+        0.1,
+        1.7,
+        2.7
+      ],
+      "start": 92.1,
+      "end": 95.2
+    },
+    {
+      "b": "T6_B15b_otros_paises",
+      "tipo": "video",
+      "src": "reels/fde/stock/23158.mp4",
+      "desde": 40,
+      "titulo": "Lo que pasa en otros países",
+      "start": 95.2,
+      "end": 97.6
+    },
+    {
+      "b": "T6_B15c_carrera_ia",
+      "tipo": "persona",
+      "src": "reels/fde/ghodsi.jpg",
+      "pos": "48% 60%",
+      "nombre": "Ali Ghodsi",
+      "cargo": "CEO de Databricks",
+      "titulo": "Los que van adelante en la IA",
+      "fuente": "Foto: Wikimedia Commons, CC BY-SA 4.0",
+      "start": 97.6,
+      "end": 100.2
+    },
+    {
+      "b": "T6_B15d_todos",
+      "tipo": "video",
+      "src": "reels/fde/stock/33407.mp4",
+      "desde": 4,
+      "titulo": "Para que todos podamos",
+      "start": 100.2,
+      "end": 102.1
+    },
+    {
+      "b": "T6_B15e_oportunidades",
+      "tipo": "video",
+      "src": "reels/fde/stock/32833.mp4",
+      "desde": 3,
+      "titulo": "aprovechar las oportunidades",
+      "start": 102.1,
+      "end": 104.15
+    },
+    {
+      "b": "T6_B15_bienvenido",
+      "tipo": "bienvenido",
+      "t": [
+        0.45
+      ],
+      "start": 104.15,
+      "end": 105.6
+    }
+  ],
+  "sfx": [
+    {
+      "t": 14.433,
+      "s": "whoosh",
+      "v": 0.4
+    },
+    {
+      "t": 44.867,
+      "s": "whoosh",
+      "v": 0.4
+    },
+    {
+      "t": 75.967,
+      "s": "whoosh",
+      "v": 0.4
+    },
+    {
+      "t": 14.667,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 15.067,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 15.567,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 25.673,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 26.993,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 28.367,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 29.367,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 30.7,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 31.0,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 31.3,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 31.6,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 33.48,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 47.733,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 50.673,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 51.253,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 51.913,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 52.493,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 53.707,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 54.787,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 61.9,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 61.983,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 62.183,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 62.383,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 62.583,
+      "s": "pop",
+      "v": 0.22
+    },
+    {
+      "t": 20.4,
+      "s": "click",
+      "v": 0.4
+    },
+    {
+      "t": 9.893,
+      "s": "tick",
+      "v": 0.3
+    },
+    {
+      "t": 66.187,
+      "s": "tick",
+      "v": 0.35
+    },
+    {
+      "t": 105.6,
+      "s": "bass",
+      "v": 0.4
+    }
+  ]
+}

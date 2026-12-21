@@ -9,6 +9,7 @@ según [`INSTRUCCIONES.md`](INSTRUCCIONES.md), que es la fuente de verdad del pr
 |---|---|
 | `reels/<slug>/reel.json` | La decisión de edición de un reel: video de Manuel, cortes, palabras, subtítulos, B-rolls, golpes, pasos, portada. Todo en segundos del video ya recortado. |
 | `src/Reel.tsx` | Compone el reel a partir del `reel.json`: Manuel abajo, panel verde claro arriba con fundido, B-rolls, número de paso, subtítulos, golpes a pantalla completa, música y SFX. |
+| `src/partida/` | Formato "pantalla partida" (composiciones `Partida` y `PartidaPanel`): panel de 600 px arriba, Manuel sin zoom, su pantalla intacta. Ejemplo en `reels/fde/`. |
 | `src/Portada.tsx` | Portada (still): cuadro de Manuel con la cara grande y la frase EXACTA de `portada.frase`. |
 | `src/theme.ts` | MNC Carousel Design System: colores planos, Readex Pro + Poppins (locales, OFL), zonas seguras, resortes. |
 | `src/components/` | `Manuel` (encuadre 100/112 % en cada corte), `BRolls` (tarjeta, cita plan B, pendiente, imagen, video, logo, contador, lista, silueta), `Golpes` ("Aquí está la jugada", número grande, frase de cierre con palabras que se iluminan), `Subtitulos` + `Paso`. |
