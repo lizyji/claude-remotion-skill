@@ -56,6 +56,16 @@ Sin `--props` se usa el reel `demo`. Para ver cualquier reel en el Studio: `npm 
 
 En entornos sin internet, Remotion no puede descargar su Chrome: pasa `--browser-executable=<ruta a chrome-headless-shell>`.
 
+## Formato "franja superior" (`ReelSuperior`)
+
+Para pedidos con estas reglas: Manuel a cuadro completo sin zoom, gráficos solo en la franja de arriba
+(600 px = 2.5 de 8 in), nada encima cuando muestra su pantalla, sin música y whoosh contado.
+- `src/ReelSuperior.tsx` + `src/components/PanelSuperior.tsx` (clips) y `reels/<slug>/edicion.py`, que pasa tiempos
+  del bruto al recortado y escribe `superior.json`. Ejemplo completo: `reels/dashboard-compras/`.
+- Los subtítulos van en una línea a y=1570, debajo de la barbilla.
+- Revisión rápida, un cuadro por clip: `node scripts/cuadros_superior.mjs <props.json> <salida/>`.
+- B-rolls sueltos: composición `PanelSuelto` (1080×600).
+
 ## Demo
 
 `npm run demo` genera una toma falsa (figura de reemplazo + audio sintético con silencios), la pasa por

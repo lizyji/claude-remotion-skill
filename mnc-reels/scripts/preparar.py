@@ -21,6 +21,7 @@ from comun import RAIZ, duracion, escribir, leer, sh
 from bloques import bloques
 
 UMBRAL_DB, MIN_SIL, PAD_DESPUES, PAD_ANTES, MIN_CORTE = -38, 0.3, 0.10, 0.08, 0.12
+FPS = 30
 
 
 def silencios(video):
@@ -87,6 +88,10 @@ def main():
     if cur < total:
         quedan.append((cur, total))
 
+    # Cortes alineados a cuadros de 1/30 s: si no, video y audio se desfasan un poco en cada corte
+    unidos = [(round(s * FPS) / FPS, round(e * FPS) / FPS) for s, e in unidos]
+    quedan = [(round(s * FPS) / FPS, round(e * FPS) / FPS) for s, e in quedan]
+
     def nuevo_t(t):
         return t - sum(min(e, t) - s for s, e in unidos if s < t)
 
@@ -98,14 +103,18 @@ def main():
     ]
     marcas = [round(nuevo_t(s), 3) for s, _ in unidos if 0 < nuevo_t(s) < nuevo_t(total) - 0.05]
 
+    # tramos que se quedan, en tiempo del bruto: sirve para pasar tiempos bruto → recortado
+    escribir(RAIZ / "reels" / a.slug / "work" / "quedan.json", quedan)
+
     # 1) recorte + encuadre vertical, audio PCM intermedio
     work = RAIZ / "reels" / a.slug / "work"
     work.mkdir(parents=True, exist_ok=True)
-    sel = "+".join(f"between(t,{s:.3f},{e:.3f})" for s, e in quedan)
-    vf = f"select='{sel}',setpts=N/FRAME_RATE/TB,fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1"
-    af = f"aselect='{sel}',asetpts=N/SR/TB,aresample=48000"
+    sel = "+".join(f"between(n,{round(s * FPS)},{round(e * FPS) - 1})" for s, e in quedan)
+    asel = "+".join(f"gte(t,{s:.5f})*lt(t,{e:.5f})" for s, e in quedan)
+    vf = f"fps={FPS},select='{sel}',setpts=N/{FPS}/TB,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1"
+    af = f"asetnsamples=n=64,aselect='{asel}',asetpts=N/SR/TB,aresample=48000"
     tmp = work / "recortado.mkv"
-    sh(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-vf", vf, "-af", af, "-c:v", "libx264", "-crf", "14", "-preset", "fast", "-c:a", "pcm_s16le", str(tmp)])
+    sh(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-vf", vf, "-af", af, "-c:v", "libx264", "-crf", "14", "-preset", "veryfast", "-g", "30", "-c:a", "pcm_s16le", str(tmp)])
 
     # 2) loudnorm dos pasadas → −14 LUFS
     medir = sh(["ffmpeg", "-v", "info", "-i", str(tmp), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"]).stderr

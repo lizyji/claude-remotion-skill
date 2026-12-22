@@ -1,0 +1,4115 @@
+{
+  "broll": [],
+  "golpes": [],
+  "pasos": [],
+  "sfx": [],
+  "slug": "dashboard-compras",
+  "duracion": 87.9,
+  "manuel": "reels/dashboard-compras/manuel.mp4",
+  "cortes": [
+    4.233,
+    8.467,
+    11.2,
+    21.133,
+    23.933,
+    25.767,
+    31.267,
+    33.833,
+    37.267,
+    40.5,
+    49.1,
+    51.767,
+    54.767,
+    57.4,
+    59.3,
+    62.767,
+    69.0,
+    79.767,
+    82.367,
+    86.867
+  ],
+  "palabras": [
+    {
+      "w": "¿Cómo",
+      "start": 0.092,
+      "end": 0.26,
+      "prob": 0.805
+    },
+    {
+      "w": "crear",
+      "start": 0.26,
+      "end": 0.58,
+      "prob": 0.999
+    },
+    {
+      "w": "un",
+      "start": 0.58,
+      "end": 0.7,
+      "prob": 1.0
+    },
+    {
+      "w": "dashboard",
+      "start": 0.7,
+      "end": 1.02,
+      "prob": 0.958
+    },
+    {
+      "w": "para",
+      "start": 1.02,
+      "end": 1.3,
+      "prob": 0.999
+    },
+    {
+      "w": "el",
+      "start": 1.3,
+      "end": 1.44,
+      "prob": 1.0
+    },
+    {
+      "w": "área",
+      "start": 1.44,
+      "end": 1.6,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 1.6,
+      "end": 1.74,
+      "prob": 1.0
+    },
+    {
+      "w": "compras",
+      "start": 1.74,
+      "end": 2.06,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 2.06,
+      "end": 2.18,
+      "prob": 0.999
+    },
+    {
+      "w": "tu",
+      "start": 2.18,
+      "end": 2.28,
+      "prob": 1.0
+    },
+    {
+      "w": "empresa",
+      "start": 2.28,
+      "end": 2.62,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 2.62,
+      "end": 2.92,
+      "prob": 0.996
+    },
+    {
+      "w": "Claude",
+      "start": 2.92,
+      "end": 3.2,
+      "prob": 0.512
+    },
+    {
+      "w": "sin",
+      "start": 3.2,
+      "end": 3.46,
+      "prob": 0.977
+    },
+    {
+      "w": "programar?",
+      "start": 3.46,
+      "end": 4.04,
+      "prob": 0.998
+    },
+    {
+      "w": "Esto",
+      "start": 4.344,
+      "end": 4.54,
+      "prob": 0.997
+    },
+    {
+      "w": "te",
+      "start": 4.54,
+      "end": 4.68,
+      "prob": 1.0
+    },
+    {
+      "w": "puede",
+      "start": 4.68,
+      "end": 4.82,
+      "prob": 1.0
+    },
+    {
+      "w": "ahorrar",
+      "start": 4.82,
+      "end": 5.04,
+      "prob": 1.0
+    },
+    {
+      "w": "muchísimo",
+      "start": 5.04,
+      "end": 5.38,
+      "prob": 0.999
+    },
+    {
+      "w": "dinero",
+      "start": 5.38,
+      "end": 5.74,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 5.74,
+      "end": 5.98,
+      "prob": 1.0
+    },
+    {
+      "w": "tiempo",
+      "start": 5.98,
+      "end": 6.28,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 6.28,
+      "end": 6.5,
+      "prob": 0.974
+    },
+    {
+      "w": "funciona",
+      "start": 6.5,
+      "end": 6.86,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 6.86,
+      "end": 7.04,
+      "prob": 1.0
+    },
+    {
+      "w": "los",
+      "start": 7.04,
+      "end": 7.22,
+      "prob": 1.0
+    },
+    {
+      "w": "Excel",
+      "start": 7.22,
+      "end": 7.44,
+      "prob": 0.839
+    },
+    {
+      "w": "que",
+      "start": 7.44,
+      "end": 7.68,
+      "prob": 0.732
+    },
+    {
+      "w": "ya",
+      "start": 7.68,
+      "end": 7.84,
+      "prob": 1.0
+    },
+    {
+      "w": "tienes.",
+      "start": 7.84,
+      "end": 8.24,
+      "prob": 1.0
+    },
+    {
+      "w": "Necesitas",
+      "start": 8.538,
+      "end": 8.96,
+      "prob": 0.818
+    },
+    {
+      "w": "tu",
+      "start": 8.96,
+      "end": 9.18,
+      "prob": 0.999
+    },
+    {
+      "w": "Excel",
+      "start": 9.18,
+      "end": 9.5,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 9.5,
+      "end": 9.72,
+      "prob": 1.0
+    },
+    {
+      "w": "las",
+      "start": 9.72,
+      "end": 9.88,
+      "prob": 1.0
+    },
+    {
+      "w": "salidas",
+      "start": 9.88,
+      "end": 10.24,
+      "prob": 1.0
+    },
+    {
+      "w": "del",
+      "start": 10.24,
+      "end": 10.44,
+      "prob": 1.0
+    },
+    {
+      "w": "almacén.",
+      "start": 10.44,
+      "end": 10.92,
+      "prob": 0.998
+    },
+    {
+      "w": "Tu",
+      "start": 11.284,
+      "end": 11.367,
+      "prob": 0.902
+    },
+    {
+      "w": "inventario",
+      "start": 11.367,
+      "end": 12.047,
+      "prob": 1.0
+    },
+    {
+      "w": "actual.",
+      "start": 12.047,
+      "end": 12.647,
+      "prob": 1.0
+    },
+    {
+      "w": "Muy",
+      "start": 13.225,
+      "end": 13.407,
+      "prob": 0.988
+    },
+    {
+      "w": "importante",
+      "start": 13.407,
+      "end": 13.887,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 13.887,
+      "end": 14.087,
+      "prob": 0.999
+    },
+    {
+      "w": "puedas",
+      "start": 14.087,
+      "end": 14.327,
+      "prob": 0.998
+    },
+    {
+      "w": "saber",
+      "start": 14.327,
+      "end": 14.507,
+      "prob": 0.999
+    },
+    {
+      "w": "qué",
+      "start": 14.507,
+      "end": 14.707,
+      "prob": 0.994
+    },
+    {
+      "w": "producto",
+      "start": 14.707,
+      "end": 15.067,
+      "prob": 0.967
+    },
+    {
+      "w": "te",
+      "start": 15.067,
+      "end": 15.207,
+      "prob": 1.0
+    },
+    {
+      "w": "surte",
+      "start": 15.207,
+      "end": 15.427,
+      "prob": 0.977
+    },
+    {
+      "w": "cada",
+      "start": 15.427,
+      "end": 15.627,
+      "prob": 0.999
+    },
+    {
+      "w": "proveedor",
+      "start": 15.627,
+      "end": 16.087,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 16.087,
+      "end": 16.307,
+      "prob": 0.874
+    },
+    {
+      "w": "cuáles",
+      "start": 16.307,
+      "end": 16.547,
+      "prob": 0.999
+    },
+    {
+      "w": "son",
+      "start": 16.547,
+      "end": 16.667,
+      "prob": 1.0
+    },
+    {
+      "w": "los",
+      "start": 16.667,
+      "end": 16.847,
+      "prob": 1.0
+    },
+    {
+      "w": "días",
+      "start": 16.847,
+      "end": 17.107,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 17.107,
+      "end": 17.367,
+      "prob": 1.0
+    },
+    {
+      "w": "entrega",
+      "start": 17.367,
+      "end": 17.947,
+      "prob": 1.0
+    },
+    {
+      "w": "promedio",
+      "start": 17.947,
+      "end": 18.267,
+      "prob": 0.999
+    },
+    {
+      "w": "y",
+      "start": 18.267,
+      "end": 18.407,
+      "prob": 0.978
+    },
+    {
+      "w": "cuál",
+      "start": 18.407,
+      "end": 18.527,
+      "prob": 0.999
+    },
+    {
+      "w": "es",
+      "start": 18.527,
+      "end": 18.647,
+      "prob": 1.0
+    },
+    {
+      "w": "el",
+      "start": 18.647,
+      "end": 18.747,
+      "prob": 1.0
+    },
+    {
+      "w": "empaque",
+      "start": 18.747,
+      "end": 19.047,
+      "prob": 1.0
+    },
+    {
+      "w": "mínimo,",
+      "start": 19.047,
+      "end": 19.367,
+      "prob": 1.0
+    },
+    {
+      "w": "o",
+      "start": 19.367,
+      "end": 19.607,
+      "prob": 0.999
+    },
+    {
+      "w": "cuánto",
+      "start": 19.607,
+      "end": 19.927,
+      "prob": 1.0
+    },
+    {
+      "w": "te",
+      "start": 19.927,
+      "end": 20.047,
+      "prob": 1.0
+    },
+    {
+      "w": "surte",
+      "start": 20.047,
+      "end": 20.327,
+      "prob": 0.999
+    },
+    {
+      "w": "como",
+      "start": 20.327,
+      "end": 20.567,
+      "prob": 1.0
+    },
+    {
+      "w": "mínimo.",
+      "start": 20.567,
+      "end": 20.867,
+      "prob": 1.0
+    },
+    {
+      "w": "Y",
+      "start": 21.225,
+      "end": 21.28,
+      "prob": 1.0
+    },
+    {
+      "w": "por",
+      "start": 21.28,
+      "end": 21.44,
+      "prob": 0.98
+    },
+    {
+      "w": "último,",
+      "start": 21.44,
+      "end": 21.74,
+      "prob": 1.0
+    },
+    {
+      "w": "tus",
+      "start": 22.0,
+      "end": 22.18,
+      "prob": 1.0
+    },
+    {
+      "w": "órdenes",
+      "start": 22.18,
+      "end": 22.58,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 22.58,
+      "end": 22.7,
+      "prob": 1.0
+    },
+    {
+      "w": "compra",
+      "start": 22.7,
+      "end": 23.06,
+      "prob": 0.999
+    },
+    {
+      "w": "actuales",
+      "start": 23.06,
+      "end": 23.785,
+      "prob": 1.0
+    },
+    {
+      "w": "Con",
+      "start": 24.022,
+      "end": 24.12,
+      "prob": 0.876
+    },
+    {
+      "w": "tu",
+      "start": 24.12,
+      "end": 24.24,
+      "prob": 1.0
+    },
+    {
+      "w": "fecha",
+      "start": 24.24,
+      "end": 24.56,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 24.56,
+      "end": 24.68,
+      "prob": 1.0
+    },
+    {
+      "w": "tu",
+      "start": 24.68,
+      "end": 24.78,
+      "prob": 1.0
+    },
+    {
+      "w": "llegada",
+      "start": 24.78,
+      "end": 25.08,
+      "prob": 1.0
+    },
+    {
+      "w": "estimada.",
+      "start": 25.08,
+      "end": 25.54,
+      "prob": 0.99
+    },
+    {
+      "w": "Esta",
+      "start": 25.861,
+      "end": 25.98,
+      "prob": 0.796
+    },
+    {
+      "w": "es",
+      "start": 25.98,
+      "end": 26.08,
+      "prob": 0.998
+    },
+    {
+      "w": "información",
+      "start": 26.08,
+      "end": 26.38,
+      "prob": 0.896
+    },
+    {
+      "w": "que",
+      "start": 26.38,
+      "end": 26.58,
+      "prob": 0.99
+    },
+    {
+      "w": "puedes",
+      "start": 26.58,
+      "end": 26.74,
+      "prob": 0.941
+    },
+    {
+      "w": "sacar",
+      "start": 26.74,
+      "end": 26.96,
+      "prob": 0.998
+    },
+    {
+      "w": "de",
+      "start": 26.96,
+      "end": 27.1,
+      "prob": 0.975
+    },
+    {
+      "w": "tu",
+      "start": 27.1,
+      "end": 27.22,
+      "prob": 1.0
+    },
+    {
+      "w": "ERP",
+      "start": 27.22,
+      "end": 27.56,
+      "prob": 0.796
+    },
+    {
+      "w": "y",
+      "start": 27.56,
+      "end": 27.74,
+      "prob": 0.549
+    },
+    {
+      "w": "que",
+      "start": 27.74,
+      "end": 27.86,
+      "prob": 1.0
+    },
+    {
+      "w": "muy",
+      "start": 27.86,
+      "end": 28.04,
+      "prob": 0.994
+    },
+    {
+      "w": "probablemente",
+      "start": 28.04,
+      "end": 28.48,
+      "prob": 0.996
+    },
+    {
+      "w": "ya",
+      "start": 28.48,
+      "end": 28.6,
+      "prob": 0.984
+    },
+    {
+      "w": "la",
+      "start": 28.6,
+      "end": 28.7,
+      "prob": 0.999
+    },
+    {
+      "w": "tengas",
+      "start": 28.7,
+      "end": 28.98,
+      "prob": 1.0
+    },
+    {
+      "w": "porque",
+      "start": 28.98,
+      "end": 29.16,
+      "prob": 0.879
+    },
+    {
+      "w": "la",
+      "start": 29.16,
+      "end": 29.28,
+      "prob": 0.998
+    },
+    {
+      "w": "tienes",
+      "start": 29.28,
+      "end": 29.44,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 29.44,
+      "end": 29.58,
+      "prob": 0.999
+    },
+    {
+      "w": "trabajar",
+      "start": 29.58,
+      "end": 29.86,
+      "prob": 0.998
+    },
+    {
+      "w": "cada",
+      "start": 29.86,
+      "end": 30.12,
+      "prob": 0.996
+    },
+    {
+      "w": "vez",
+      "start": 30.12,
+      "end": 30.26,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 30.26,
+      "end": 30.38,
+      "prob": 1.0
+    },
+    {
+      "w": "haces",
+      "start": 30.38,
+      "end": 30.5,
+      "prob": 0.982
+    },
+    {
+      "w": "compras.",
+      "start": 30.5,
+      "end": 31.0,
+      "prob": 0.999
+    },
+    {
+      "w": "Bueno,",
+      "start": 31.335,
+      "end": 31.453,
+      "prob": 0.991
+    },
+    {
+      "w": "ya",
+      "start": 31.553,
+      "end": 31.653,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 31.653,
+      "end": 31.773,
+      "prob": 1.0
+    },
+    {
+      "w": "tengas",
+      "start": 31.773,
+      "end": 32.013,
+      "prob": 1.0
+    },
+    {
+      "w": "eso",
+      "start": 32.013,
+      "end": 32.133,
+      "prob": 0.987
+    },
+    {
+      "w": "vas",
+      "start": 32.133,
+      "end": 32.273,
+      "prob": 0.568
+    },
+    {
+      "w": "a",
+      "start": 32.273,
+      "end": 32.333,
+      "prob": 1.0
+    },
+    {
+      "w": "crear",
+      "start": 32.333,
+      "end": 32.513,
+      "prob": 0.999
+    },
+    {
+      "w": "un",
+      "start": 32.513,
+      "end": 32.613,
+      "prob": 0.999
+    },
+    {
+      "w": "nuevo",
+      "start": 32.613,
+      "end": 32.733,
+      "prob": 1.0
+    },
+    {
+      "w": "proyecto",
+      "start": 32.733,
+      "end": 33.093,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 33.093,
+      "end": 33.273,
+      "prob": 0.999
+    },
+    {
+      "w": "Claude.",
+      "start": 33.273,
+      "end": 33.533,
+      "prob": 0.486
+    },
+    {
+      "w": "Y",
+      "start": 33.902,
+      "end": 33.967,
+      "prob": 0.999
+    },
+    {
+      "w": "aquí",
+      "start": 33.967,
+      "end": 34.187,
+      "prob": 1.0
+    },
+    {
+      "w": "en",
+      "start": 34.187,
+      "end": 34.327,
+      "prob": 0.999
+    },
+    {
+      "w": "instrucciones",
+      "start": 34.327,
+      "end": 34.767,
+      "prob": 0.937
+    },
+    {
+      "w": "del",
+      "start": 34.767,
+      "end": 34.927,
+      "prob": 1.0
+    },
+    {
+      "w": "proyecto",
+      "start": 34.927,
+      "end": 35.227,
+      "prob": 1.0
+    },
+    {
+      "w": "vas",
+      "start": 35.227,
+      "end": 35.407,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 35.407,
+      "end": 35.487,
+      "prob": 1.0
+    },
+    {
+      "w": "pegar",
+      "start": 35.487,
+      "end": 35.707,
+      "prob": 0.999
+    },
+    {
+      "w": "la",
+      "start": 35.707,
+      "end": 36.027,
+      "prob": 1.0
+    },
+    {
+      "w": "siguiente",
+      "start": 36.027,
+      "end": 36.247,
+      "prob": 1.0
+    },
+    {
+      "w": "información.",
+      "start": 36.247,
+      "end": 36.847,
+      "prob": 1.0
+    },
+    {
+      "w": "Es",
+      "start": 37.335,
+      "end": 37.407,
+      "prob": 0.852
+    },
+    {
+      "w": "prácticamente",
+      "start": 37.407,
+      "end": 37.847,
+      "prob": 1.0
+    },
+    {
+      "w": "esto,",
+      "start": 37.847,
+      "end": 38.107,
+      "prob": 0.995
+    },
+    {
+      "w": "yo",
+      "start": 38.147,
+      "end": 38.227,
+      "prob": 0.993
+    },
+    {
+      "w": "te",
+      "start": 38.227,
+      "end": 38.327,
+      "prob": 1.0
+    },
+    {
+      "w": "lo",
+      "start": 38.327,
+      "end": 38.407,
+      "prob": 0.99
+    },
+    {
+      "w": "voy",
+      "start": 38.407,
+      "end": 38.567,
+      "prob": 0.947
+    },
+    {
+      "w": "a",
+      "start": 38.567,
+      "end": 38.617,
+      "prob": 0.999
+    },
+    {
+      "w": "dejar",
+      "start": 38.587,
+      "end": 38.647,
+      "prob": 0.993
+    },
+    {
+      "w": "en",
+      "start": 38.647,
+      "end": 38.747,
+      "prob": 0.991
+    },
+    {
+      "w": "los",
+      "start": 38.747,
+      "end": 38.827,
+      "prob": 1.0
+    },
+    {
+      "w": "comentarios,",
+      "start": 38.827,
+      "end": 39.187,
+      "prob": 1.0
+    },
+    {
+      "w": "no",
+      "start": 39.327,
+      "end": 39.387,
+      "prob": 1.0
+    },
+    {
+      "w": "tienes",
+      "start": 39.387,
+      "end": 39.587,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 39.587,
+      "end": 39.687,
+      "prob": 1.0
+    },
+    {
+      "w": "comentar",
+      "start": 39.687,
+      "end": 40.067,
+      "prob": 1.0
+    },
+    {
+      "w": "nada.",
+      "start": 40.067,
+      "end": 40.307,
+      "prob": 1.0
+    },
+    {
+      "w": "Bueno,",
+      "start": 40.57,
+      "end": 40.793,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 40.913,
+      "end": 41.133,
+      "prob": 1.0
+    },
+    {
+      "w": "esto",
+      "start": 41.133,
+      "end": 41.313,
+      "prob": 1.0
+    },
+    {
+      "w": "ya",
+      "start": 41.313,
+      "end": 41.433,
+      "prob": 1.0
+    },
+    {
+      "w": "vas",
+      "start": 41.433,
+      "end": 41.553,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 41.553,
+      "end": 41.633,
+      "prob": 1.0
+    },
+    {
+      "w": "poder",
+      "start": 41.633,
+      "end": 41.793,
+      "prob": 1.0
+    },
+    {
+      "w": "chatear",
+      "start": 41.793,
+      "end": 42.273,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 42.273,
+      "end": 42.433,
+      "prob": 1.0
+    },
+    {
+      "w": "esa",
+      "start": 42.433,
+      "end": 42.613,
+      "prob": 0.999
+    },
+    {
+      "w": "información.",
+      "start": 42.613,
+      "end": 43.093,
+      "prob": 1.0
+    },
+    {
+      "w": "Y",
+      "start": 43.77,
+      "end": 43.853,
+      "prob": 1.0
+    },
+    {
+      "w": "lo",
+      "start": 43.853,
+      "end": 43.973,
+      "prob": 1.0
+    },
+    {
+      "w": "único",
+      "start": 43.973,
+      "end": 44.153,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 44.153,
+      "end": 44.313,
+      "prob": 1.0
+    },
+    {
+      "w": "tienes",
+      "start": 44.313,
+      "end": 44.473,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 44.473,
+      "end": 44.573,
+      "prob": 1.0
+    },
+    {
+      "w": "hacer",
+      "start": 44.573,
+      "end": 44.693,
+      "prob": 1.0
+    },
+    {
+      "w": "es",
+      "start": 44.693,
+      "end": 44.793,
+      "prob": 1.0
+    },
+    {
+      "w": "actualizar",
+      "start": 44.793,
+      "end": 45.293,
+      "prob": 0.946
+    },
+    {
+      "w": "los",
+      "start": 45.293,
+      "end": 45.413,
+      "prob": 1.0
+    },
+    {
+      "w": "archivos",
+      "start": 45.413,
+      "end": 45.833,
+      "prob": 1.0
+    },
+    {
+      "w": "cada",
+      "start": 45.833,
+      "end": 46.113,
+      "prob": 1.0
+    },
+    {
+      "w": "vez",
+      "start": 46.113,
+      "end": 46.293,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 46.293,
+      "end": 46.473,
+      "prob": 1.0
+    },
+    {
+      "w": "quieras",
+      "start": 46.473,
+      "end": 47.013,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 47.013,
+      "end": 47.149,
+      "prob": 0.268
+    },
+    {
+      "w": "se",
+      "start": 47.533,
+      "end": 47.913,
+      "prob": 0.989
+    },
+    {
+      "w": "actualice",
+      "start": 47.913,
+      "end": 48.313,
+      "prob": 0.998
+    },
+    {
+      "w": "prácticamente.",
+      "start": 48.313,
+      "end": 48.733,
+      "prob": 0.999
+    },
+    {
+      "w": "Después",
+      "start": 49.192,
+      "end": 49.447,
+      "prob": 0.973
+    },
+    {
+      "w": "dentro",
+      "start": 49.447,
+      "end": 49.687,
+      "prob": 0.991
+    },
+    {
+      "w": "de",
+      "start": 49.687,
+      "end": 49.827,
+      "prob": 1.0
+    },
+    {
+      "w": "este",
+      "start": 49.827,
+      "end": 49.927,
+      "prob": 1.0
+    },
+    {
+      "w": "mismo",
+      "start": 49.927,
+      "end": 50.147,
+      "prob": 1.0
+    },
+    {
+      "w": "chat",
+      "start": 50.147,
+      "end": 50.347,
+      "prob": 1.0
+    },
+    {
+      "w": "vas",
+      "start": 50.347,
+      "end": 50.487,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 50.487,
+      "end": 50.567,
+      "prob": 1.0
+    },
+    {
+      "w": "crear",
+      "start": 50.567,
+      "end": 50.747,
+      "prob": 1.0
+    },
+    {
+      "w": "un",
+      "start": 50.747,
+      "end": 50.927,
+      "prob": 1.0
+    },
+    {
+      "w": "artifact.",
+      "start": 50.927,
+      "end": 51.467,
+      "prob": 0.71
+    },
+    {
+      "w": "Es",
+      "start": 51.467,
+      "end": 51.601,
+      "prob": 0.655
+    },
+    {
+      "w": "eso,",
+      "start": 51.96,
+      "end": 52.16,
+      "prob": 0.614
+    },
+    {
+      "w": "simplemente",
+      "start": 52.22,
+      "end": 52.56,
+      "prob": 0.991
+    },
+    {
+      "w": "una",
+      "start": 52.56,
+      "end": 52.84,
+      "prob": 0.992
+    },
+    {
+      "w": "miniapp",
+      "start": 52.84,
+      "end": 53.24,
+      "prob": 0.975
+    },
+    {
+      "w": "que",
+      "start": 53.24,
+      "end": 53.4,
+      "prob": 0.927
+    },
+    {
+      "w": "funciona",
+      "start": 53.4,
+      "end": 53.78,
+      "prob": 0.997
+    },
+    {
+      "w": "dentro",
+      "start": 53.78,
+      "end": 54.02,
+      "prob": 0.989
+    },
+    {
+      "w": "de",
+      "start": 54.02,
+      "end": 54.18,
+      "prob": 0.994
+    },
+    {
+      "w": "Claude.",
+      "start": 54.18,
+      "end": 54.52,
+      "prob": 0.467
+    },
+    {
+      "w": "Y",
+      "start": 54.843,
+      "end": 54.893,
+      "prob": 0.952
+    },
+    {
+      "w": "sí,",
+      "start": 54.887,
+      "end": 54.987,
+      "prob": 0.685
+    },
+    {
+      "w": "la",
+      "start": 55.047,
+      "end": 55.147,
+      "prob": 0.999
+    },
+    {
+      "w": "vas",
+      "start": 55.147,
+      "end": 55.287,
+      "prob": 1.0
+    },
+    {
+      "w": "a",
+      "start": 55.287,
+      "end": 55.367,
+      "prob": 1.0
+    },
+    {
+      "w": "poder",
+      "start": 55.367,
+      "end": 55.527,
+      "prob": 1.0
+    },
+    {
+      "w": "compartir",
+      "start": 55.527,
+      "end": 55.947,
+      "prob": 1.0
+    },
+    {
+      "w": "con",
+      "start": 55.947,
+      "end": 56.127,
+      "prob": 1.0
+    },
+    {
+      "w": "otros",
+      "start": 56.127,
+      "end": 56.347,
+      "prob": 1.0
+    },
+    {
+      "w": "miembros",
+      "start": 56.347,
+      "end": 56.667,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 56.667,
+      "end": 56.787,
+      "prob": 1.0
+    },
+    {
+      "w": "tu",
+      "start": 56.787,
+      "end": 56.867,
+      "prob": 1.0
+    },
+    {
+      "w": "equipo.",
+      "start": 56.867,
+      "end": 57.147,
+      "prob": 1.0
+    },
+    {
+      "w": "Literal,",
+      "start": 57.496,
+      "end": 57.88,
+      "prob": 0.999
+    },
+    {
+      "w": "un",
+      "start": 58.02,
+      "end": 58.12,
+      "prob": 1.0
+    },
+    {
+      "w": "prompt",
+      "start": 58.12,
+      "end": 58.36,
+      "prob": 0.999
+    },
+    {
+      "w": "así",
+      "start": 58.36,
+      "end": 58.6,
+      "prob": 0.925
+    },
+    {
+      "w": "como",
+      "start": 58.6,
+      "end": 58.82,
+      "prob": 1.0
+    },
+    {
+      "w": "este.",
+      "start": 58.82,
+      "end": 59.103,
+      "prob": 0.979
+    },
+    {
+      "w": "Tienes",
+      "start": 59.369,
+      "end": 59.44,
+      "prob": 0.846
+    },
+    {
+      "w": "tu",
+      "start": 59.44,
+      "end": 59.54,
+      "prob": 0.998
+    },
+    {
+      "w": "tablero",
+      "start": 59.54,
+      "end": 59.9,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 59.9,
+      "end": 60.12,
+      "prob": 0.85
+    },
+    {
+      "w": "aparte",
+      "start": 60.12,
+      "end": 60.44,
+      "prob": 0.986
+    },
+    {
+      "w": "de",
+      "start": 60.44,
+      "end": 60.52,
+      "prob": 0.998
+    },
+    {
+      "w": "aquí",
+      "start": 60.52,
+      "end": 60.68,
+      "prob": 1.0
+    },
+    {
+      "w": "puedes",
+      "start": 60.68,
+      "end": 60.88,
+      "prob": 0.991
+    },
+    {
+      "w": "automatizar",
+      "start": 60.88,
+      "end": 61.34,
+      "prob": 0.999
+    },
+    {
+      "w": "luego",
+      "start": 61.34,
+      "end": 61.5,
+      "prob": 0.996
+    },
+    {
+      "w": "un",
+      "start": 61.5,
+      "end": 61.62,
+      "prob": 1.0
+    },
+    {
+      "w": "montón",
+      "start": 61.62,
+      "end": 61.86,
+      "prob": 1.0
+    },
+    {
+      "w": "más",
+      "start": 61.86,
+      "end": 62.06,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 62.06,
+      "end": 62.18,
+      "prob": 1.0
+    },
+    {
+      "w": "cosas.",
+      "start": 62.18,
+      "end": 62.48,
+      "prob": 1.0
+    },
+    {
+      "w": "Inclusive",
+      "start": 63.013,
+      "end": 63.413,
+      "prob": 0.985
+    },
+    {
+      "w": "conectar",
+      "start": 63.413,
+      "end": 63.813,
+      "prob": 0.893
+    },
+    {
+      "w": "el",
+      "start": 63.813,
+      "end": 63.913,
+      "prob": 0.988
+    },
+    {
+      "w": "ERP",
+      "start": 63.913,
+      "end": 64.173,
+      "prob": 0.646
+    },
+    {
+      "w": "a",
+      "start": 64.173,
+      "end": 64.273,
+      "prob": 0.999
+    },
+    {
+      "w": "este",
+      "start": 64.273,
+      "end": 64.373,
+      "prob": 1.0
+    },
+    {
+      "w": "tipo",
+      "start": 64.373,
+      "end": 64.553,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 64.553,
+      "end": 64.653,
+      "prob": 1.0
+    },
+    {
+      "w": "interfaces",
+      "start": 64.653,
+      "end": 65.013,
+      "prob": 0.997
+    },
+    {
+      "w": "para",
+      "start": 65.013,
+      "end": 65.253,
+      "prob": 0.991
+    },
+    {
+      "w": "que",
+      "start": 65.253,
+      "end": 65.393,
+      "prob": 1.0
+    },
+    {
+      "w": "todo",
+      "start": 65.393,
+      "end": 65.533,
+      "prob": 0.99
+    },
+    {
+      "w": "esto",
+      "start": 65.533,
+      "end": 65.693,
+      "prob": 1.0
+    },
+    {
+      "w": "suceda",
+      "start": 65.693,
+      "end": 65.993,
+      "prob": 0.989
+    },
+    {
+      "w": "en",
+      "start": 65.993,
+      "end": 66.073,
+      "prob": 0.996
+    },
+    {
+      "w": "tiempo",
+      "start": 66.073,
+      "end": 66.233,
+      "prob": 0.997
+    },
+    {
+      "w": "real",
+      "start": 66.233,
+      "end": 66.413,
+      "prob": 0.992
+    },
+    {
+      "w": "y",
+      "start": 66.413,
+      "end": 66.533,
+      "prob": 0.854
+    },
+    {
+      "w": "tú",
+      "start": 66.533,
+      "end": 66.593,
+      "prob": 0.477
+    },
+    {
+      "w": "tengas",
+      "start": 66.593,
+      "end": 66.793,
+      "prob": 1.0
+    },
+    {
+      "w": "un",
+      "start": 66.793,
+      "end": 66.953,
+      "prob": 1.0
+    },
+    {
+      "w": "tablero",
+      "start": 66.953,
+      "end": 67.393,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 67.393,
+      "end": 67.513,
+      "prob": 1.0
+    },
+    {
+      "w": "te",
+      "start": 67.513,
+      "end": 67.613,
+      "prob": 1.0
+    },
+    {
+      "w": "da",
+      "start": 67.613,
+      "end": 67.693,
+      "prob": 0.997
+    },
+    {
+      "w": "visibilidad",
+      "start": 67.693,
+      "end": 68.053,
+      "prob": 0.999
+    },
+    {
+      "w": "sobre",
+      "start": 68.053,
+      "end": 68.293,
+      "prob": 1.0
+    },
+    {
+      "w": "todo",
+      "start": 68.293,
+      "end": 68.533,
+      "prob": 1.0
+    },
+    {
+      "w": "esto.",
+      "start": 68.533,
+      "end": 68.833,
+      "prob": 1.0
+    },
+    {
+      "w": "Y",
+      "start": 68.833,
+      "end": 68.883,
+      "prob": 0.695
+    },
+    {
+      "w": "esto",
+      "start": 69.107,
+      "end": 69.347,
+      "prob": 1.0
+    },
+    {
+      "w": "te",
+      "start": 69.347,
+      "end": 69.587,
+      "prob": 0.977
+    },
+    {
+      "w": "lo",
+      "start": 69.587,
+      "end": 69.687,
+      "prob": 1.0
+    },
+    {
+      "w": "digo",
+      "start": 69.687,
+      "end": 69.867,
+      "prob": 1.0
+    },
+    {
+      "w": "para",
+      "start": 69.867,
+      "end": 70.007,
+      "prob": 0.926
+    },
+    {
+      "w": "que",
+      "start": 70.007,
+      "end": 70.127,
+      "prob": 1.0
+    },
+    {
+      "w": "veas",
+      "start": 70.127,
+      "end": 70.407,
+      "prob": 0.999
+    },
+    {
+      "w": "nada",
+      "start": 70.407,
+      "end": 70.827,
+      "prob": 0.377
+    },
+    {
+      "w": "más",
+      "start": 70.827,
+      "end": 71.007,
+      "prob": 0.999
+    },
+    {
+      "w": "y",
+      "start": 71.007,
+      "end": 71.247,
+      "prob": 0.555
+    },
+    {
+      "w": "dimensiones",
+      "start": 71.247,
+      "end": 71.727,
+      "prob": 0.999
+    },
+    {
+      "w": "el",
+      "start": 71.727,
+      "end": 71.847,
+      "prob": 0.879
+    },
+    {
+      "w": "potencial",
+      "start": 71.847,
+      "end": 72.147,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 72.147,
+      "end": 72.287,
+      "prob": 0.878
+    },
+    {
+      "w": "lo",
+      "start": 72.287,
+      "end": 72.387,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 72.387,
+      "end": 72.487,
+      "prob": 1.0
+    },
+    {
+      "w": "se",
+      "start": 72.487,
+      "end": 72.607,
+      "prob": 1.0
+    },
+    {
+      "w": "puede",
+      "start": 72.607,
+      "end": 72.787,
+      "prob": 0.994
+    },
+    {
+      "w": "hacer",
+      "start": 72.787,
+      "end": 72.947,
+      "prob": 0.999
+    },
+    {
+      "w": "con",
+      "start": 72.947,
+      "end": 73.127,
+      "prob": 0.986
+    },
+    {
+      "w": "inteligencia",
+      "start": 73.127,
+      "end": 73.667,
+      "prob": 0.986
+    },
+    {
+      "w": "artificial.",
+      "start": 73.667,
+      "end": 74.067,
+      "prob": 1.0
+    },
+    {
+      "w": "Y",
+      "start": 74.367,
+      "end": 74.478,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 74.807,
+      "end": 74.927,
+      "prob": 1.0
+    },
+    {
+      "w": "cómo",
+      "start": 74.927,
+      "end": 75.187,
+      "prob": 0.973
+    },
+    {
+      "w": "este",
+      "start": 75.187,
+      "end": 75.527,
+      "prob": 1.0
+    },
+    {
+      "w": "tipo",
+      "start": 75.527,
+      "end": 75.747,
+      "prob": 1.0
+    },
+    {
+      "w": "de",
+      "start": 75.747,
+      "end": 75.887,
+      "prob": 1.0
+    },
+    {
+      "w": "tecnologías,",
+      "start": 75.887,
+      "end": 76.427,
+      "prob": 0.999
+    },
+    {
+      "w": "ahorita",
+      "start": 76.427,
+      "end": 76.927,
+      "prob": 0.883
+    },
+    {
+      "w": "que",
+      "start": 76.927,
+      "end": 77.067,
+      "prob": 1.0
+    },
+    {
+      "w": "estás",
+      "start": 77.067,
+      "end": 77.227,
+      "prob": 0.996
+    },
+    {
+      "w": "a",
+      "start": 77.227,
+      "end": 77.287,
+      "prob": 0.989
+    },
+    {
+      "w": "tiempo",
+      "start": 77.287,
+      "end": 77.507,
+      "prob": 0.999
+    },
+    {
+      "w": "las",
+      "start": 77.507,
+      "end": 77.667,
+      "prob": 0.995
+    },
+    {
+      "w": "puedes",
+      "start": 77.667,
+      "end": 77.847,
+      "prob": 0.962
+    },
+    {
+      "w": "utilizar",
+      "start": 77.847,
+      "end": 78.167,
+      "prob": 0.999
+    },
+    {
+      "w": "como",
+      "start": 78.167,
+      "end": 78.367,
+      "prob": 1.0
+    },
+    {
+      "w": "tu",
+      "start": 78.367,
+      "end": 78.507,
+      "prob": 1.0
+    },
+    {
+      "w": "ventaja",
+      "start": 78.507,
+      "end": 78.867,
+      "prob": 1.0
+    },
+    {
+      "w": "competitiva.",
+      "start": 78.867,
+      "end": 79.547,
+      "prob": 1.0
+    },
+    {
+      "w": "O",
+      "start": 79.852,
+      "end": 79.94,
+      "prob": 1.0
+    },
+    {
+      "w": "más",
+      "start": 79.94,
+      "end": 80.16,
+      "prob": 1.0
+    },
+    {
+      "w": "bien",
+      "start": 80.16,
+      "end": 80.38,
+      "prob": 1.0
+    },
+    {
+      "w": "para",
+      "start": 80.38,
+      "end": 80.64,
+      "prob": 0.974
+    },
+    {
+      "w": "crear",
+      "start": 80.64,
+      "end": 80.98,
+      "prob": 1.0
+    },
+    {
+      "w": "tu",
+      "start": 80.98,
+      "end": 81.18,
+      "prob": 1.0
+    },
+    {
+      "w": "ventaja",
+      "start": 81.18,
+      "end": 81.52,
+      "prob": 1.0
+    },
+    {
+      "w": "competitiva.",
+      "start": 81.52,
+      "end": 82.14,
+      "prob": 1.0
+    },
+    {
+      "w": "Espero",
+      "start": 82.449,
+      "end": 82.593,
+      "prob": 0.999
+    },
+    {
+      "w": "te",
+      "start": 82.593,
+      "end": 82.713,
+      "prob": 0.984
+    },
+    {
+      "w": "haya",
+      "start": 82.713,
+      "end": 82.813,
+      "prob": 1.0
+    },
+    {
+      "w": "funcionado",
+      "start": 82.813,
+      "end": 83.253,
+      "prob": 1.0
+    },
+    {
+      "w": "y",
+      "start": 83.253,
+      "end": 83.413,
+      "prob": 0.973
+    },
+    {
+      "w": "¿qué",
+      "start": 83.413,
+      "end": 83.573,
+      "prob": 0.877
+    },
+    {
+      "w": "otra",
+      "start": 83.573,
+      "end": 83.793,
+      "prob": 0.981
+    },
+    {
+      "w": "área",
+      "start": 83.793,
+      "end": 83.993,
+      "prob": 0.999
+    },
+    {
+      "w": "te",
+      "start": 83.993,
+      "end": 84.153,
+      "prob": 1.0
+    },
+    {
+      "w": "gustaría",
+      "start": 84.153,
+      "end": 84.413,
+      "prob": 1.0
+    },
+    {
+      "w": "que",
+      "start": 84.413,
+      "end": 84.573,
+      "prob": 1.0
+    },
+    {
+      "w": "digitalizáramos,",
+      "start": 84.573,
+      "end": 85.373,
+      "prob": 0.998
+    },
+    {
+      "w": "o",
+      "start": 85.493,
+      "end": 85.673,
+      "prob": 0.985
+    },
+    {
+      "w": "qué",
+      "start": 85.673,
+      "end": 85.813,
+      "prob": 0.996
+    },
+    {
+      "w": "tipo",
+      "start": 85.813,
+      "end": 86.253,
+      "prob": 0.999
+    },
+    {
+      "w": "de",
+      "start": 86.253,
+      "end": 86.373,
+      "prob": 1.0
+    },
+    {
+      "w": "negocio?",
+      "start": 86.373,
+      "end": 86.704,
+      "prob": 1.0
+    },
+    {
+      "w": "Nos",
+      "start": 86.966,
+      "end": 87.253,
+      "prob": 0.989
+    },
+    {
+      "w": "vemos.",
+      "start": 87.253,
+      "end": 87.613,
+      "prob": 1.0
+    }
+  ],
+  "subs": [
+    {
+      "start": 0.092,
+      "end": 1.02,
+      "words": [
+        {
+          "w": "¿Cómo",
+          "start": 0.092
+        },
+        {
+          "w": "crear",
+          "start": 0.26
+        },
+        {
+          "w": "un",
+          "start": 0.58
+        },
+        {
+          "w": "dashboard",
+          "start": 0.7,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 1.02,
+      "end": 2.06,
+      "words": [
+        {
+          "w": "para",
+          "start": 1.02
+        },
+        {
+          "w": "el",
+          "start": 1.3
+        },
+        {
+          "w": "área",
+          "start": 1.44
+        },
+        {
+          "w": "de",
+          "start": 1.6
+        },
+        {
+          "w": "compras",
+          "start": 1.74,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 2.06,
+      "end": 3.2,
+      "words": [
+        {
+          "w": "de",
+          "start": 2.06
+        },
+        {
+          "w": "tu",
+          "start": 2.18
+        },
+        {
+          "w": "empresa",
+          "start": 2.28
+        },
+        {
+          "w": "con",
+          "start": 2.62
+        },
+        {
+          "w": "Claude",
+          "start": 2.92,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 3.2,
+      "end": 4.344,
+      "words": [
+        {
+          "w": "sin",
+          "start": 3.2
+        },
+        {
+          "w": "programar?",
+          "start": 3.46,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 4.344,
+      "end": 5.04,
+      "words": [
+        {
+          "w": "Esto",
+          "start": 4.344
+        },
+        {
+          "w": "te",
+          "start": 4.54
+        },
+        {
+          "w": "puede",
+          "start": 4.68
+        },
+        {
+          "w": "ahorrar",
+          "start": 4.82,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 5.04,
+      "end": 5.74,
+      "words": [
+        {
+          "w": "muchísimo",
+          "start": 5.04
+        },
+        {
+          "w": "dinero",
+          "start": 5.38,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 5.74,
+      "end": 6.86,
+      "words": [
+        {
+          "w": "y",
+          "start": 5.74
+        },
+        {
+          "w": "tiempo",
+          "start": 5.98
+        },
+        {
+          "w": "y",
+          "start": 6.28
+        },
+        {
+          "w": "funciona",
+          "start": 6.5,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 6.86,
+      "end": 7.84,
+      "words": [
+        {
+          "w": "con",
+          "start": 6.86
+        },
+        {
+          "w": "los",
+          "start": 7.04
+        },
+        {
+          "w": "Excel",
+          "start": 7.22
+        },
+        {
+          "w": "que",
+          "start": 7.44
+        },
+        {
+          "w": "ya",
+          "start": 7.68
+        }
+      ]
+    },
+    {
+      "start": 7.84,
+      "end": 8.538,
+      "words": [
+        {
+          "w": "tienes",
+          "start": 7.84,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 8.538,
+      "end": 9.5,
+      "words": [
+        {
+          "w": "Necesitas",
+          "start": 8.538,
+          "key": true
+        },
+        {
+          "w": "tu",
+          "start": 8.96
+        },
+        {
+          "w": "Excel",
+          "start": 9.18
+        }
+      ]
+    },
+    {
+      "start": 9.5,
+      "end": 10.24,
+      "words": [
+        {
+          "w": "con",
+          "start": 9.5
+        },
+        {
+          "w": "las",
+          "start": 9.72
+        },
+        {
+          "w": "salidas",
+          "start": 9.88,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 10.24,
+      "end": 11.284,
+      "words": [
+        {
+          "w": "del",
+          "start": 10.24
+        },
+        {
+          "w": "almacén",
+          "start": 10.44,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 11.284,
+      "end": 13.225,
+      "words": [
+        {
+          "w": "Tu",
+          "start": 11.284
+        },
+        {
+          "w": "inventario",
+          "start": 11.367,
+          "key": true
+        },
+        {
+          "w": "actual",
+          "start": 12.047
+        }
+      ]
+    },
+    {
+      "start": 13.225,
+      "end": 13.887,
+      "words": [
+        {
+          "w": "Muy",
+          "start": 13.225
+        },
+        {
+          "w": "importante",
+          "start": 13.407,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 13.887,
+      "end": 14.507,
+      "words": [
+        {
+          "w": "que",
+          "start": 13.887
+        },
+        {
+          "w": "puedas",
+          "start": 14.087,
+          "key": true
+        },
+        {
+          "w": "saber",
+          "start": 14.327
+        }
+      ]
+    },
+    {
+      "start": 14.507,
+      "end": 15.427,
+      "words": [
+        {
+          "w": "qué",
+          "start": 14.507
+        },
+        {
+          "w": "producto",
+          "start": 14.707,
+          "key": true
+        },
+        {
+          "w": "te",
+          "start": 15.067
+        },
+        {
+          "w": "surte",
+          "start": 15.207
+        }
+      ]
+    },
+    {
+      "start": 15.427,
+      "end": 16.547,
+      "words": [
+        {
+          "w": "cada",
+          "start": 15.427
+        },
+        {
+          "w": "proveedor",
+          "start": 15.627,
+          "key": true
+        },
+        {
+          "w": "y",
+          "start": 16.087
+        },
+        {
+          "w": "cuáles",
+          "start": 16.307
+        }
+      ]
+    },
+    {
+      "start": 16.547,
+      "end": 17.947,
+      "words": [
+        {
+          "w": "son",
+          "start": 16.547
+        },
+        {
+          "w": "los",
+          "start": 16.667
+        },
+        {
+          "w": "días",
+          "start": 16.847
+        },
+        {
+          "w": "de",
+          "start": 17.107
+        },
+        {
+          "w": "entrega",
+          "start": 17.367,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 17.947,
+      "end": 18.647,
+      "words": [
+        {
+          "w": "promedio",
+          "start": 17.947,
+          "key": true
+        },
+        {
+          "w": "y",
+          "start": 18.267
+        },
+        {
+          "w": "cuál",
+          "start": 18.407
+        },
+        {
+          "w": "es",
+          "start": 18.527
+        }
+      ]
+    },
+    {
+      "start": 18.647,
+      "end": 19.367,
+      "words": [
+        {
+          "w": "el",
+          "start": 18.647
+        },
+        {
+          "w": "empaque",
+          "start": 18.747,
+          "key": true
+        },
+        {
+          "w": "mínimo",
+          "start": 19.047
+        }
+      ]
+    },
+    {
+      "start": 19.367,
+      "end": 20.327,
+      "words": [
+        {
+          "w": "o",
+          "start": 19.367
+        },
+        {
+          "w": "cuánto",
+          "start": 19.607,
+          "key": true
+        },
+        {
+          "w": "te",
+          "start": 19.927
+        },
+        {
+          "w": "surte",
+          "start": 20.047
+        }
+      ]
+    },
+    {
+      "start": 20.327,
+      "end": 21.225,
+      "words": [
+        {
+          "w": "como",
+          "start": 20.327
+        },
+        {
+          "w": "mínimo",
+          "start": 20.567,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 21.225,
+      "end": 22.0,
+      "words": [
+        {
+          "w": "Y",
+          "start": 21.225
+        },
+        {
+          "w": "por",
+          "start": 21.28
+        },
+        {
+          "w": "último",
+          "start": 21.44,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 22.0,
+      "end": 23.06,
+      "words": [
+        {
+          "w": "tus",
+          "start": 22.0
+        },
+        {
+          "w": "órdenes",
+          "start": 22.18,
+          "key": true
+        },
+        {
+          "w": "de",
+          "start": 22.58
+        },
+        {
+          "w": "compra",
+          "start": 22.7
+        }
+      ]
+    },
+    {
+      "start": 23.06,
+      "end": 24.56,
+      "words": [
+        {
+          "w": "actuales",
+          "start": 23.06,
+          "key": true
+        },
+        {
+          "w": "Con",
+          "start": 24.022
+        },
+        {
+          "w": "tu",
+          "start": 24.12
+        },
+        {
+          "w": "fecha",
+          "start": 24.24
+        }
+      ]
+    },
+    {
+      "start": 24.56,
+      "end": 25.861,
+      "words": [
+        {
+          "w": "y",
+          "start": 24.56
+        },
+        {
+          "w": "tu",
+          "start": 24.68
+        },
+        {
+          "w": "llegada",
+          "start": 24.78
+        },
+        {
+          "w": "estimada",
+          "start": 25.08,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 25.861,
+      "end": 26.38,
+      "words": [
+        {
+          "w": "Esta",
+          "start": 25.861
+        },
+        {
+          "w": "es",
+          "start": 25.98
+        },
+        {
+          "w": "información",
+          "start": 26.08,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 26.38,
+      "end": 26.96,
+      "words": [
+        {
+          "w": "que",
+          "start": 26.38
+        },
+        {
+          "w": "puedes",
+          "start": 26.58,
+          "key": true
+        },
+        {
+          "w": "sacar",
+          "start": 26.74
+        }
+      ]
+    },
+    {
+      "start": 26.96,
+      "end": 27.56,
+      "words": [
+        {
+          "w": "de",
+          "start": 26.96
+        },
+        {
+          "w": "tu",
+          "start": 27.1
+        },
+        {
+          "w": "ERP",
+          "start": 27.22
+        }
+      ]
+    },
+    {
+      "start": 27.56,
+      "end": 28.48,
+      "words": [
+        {
+          "w": "y",
+          "start": 27.56
+        },
+        {
+          "w": "que",
+          "start": 27.74
+        },
+        {
+          "w": "muy",
+          "start": 27.86
+        },
+        {
+          "w": "probablemente",
+          "start": 28.04,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 28.48,
+      "end": 29.16,
+      "words": [
+        {
+          "w": "ya",
+          "start": 28.48
+        },
+        {
+          "w": "la",
+          "start": 28.6
+        },
+        {
+          "w": "tengas",
+          "start": 28.7,
+          "key": true
+        },
+        {
+          "w": "porque",
+          "start": 28.98
+        }
+      ]
+    },
+    {
+      "start": 29.16,
+      "end": 29.86,
+      "words": [
+        {
+          "w": "la",
+          "start": 29.16
+        },
+        {
+          "w": "tienes",
+          "start": 29.28
+        },
+        {
+          "w": "que",
+          "start": 29.44
+        },
+        {
+          "w": "trabajar",
+          "start": 29.58,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 29.86,
+      "end": 30.5,
+      "words": [
+        {
+          "w": "cada",
+          "start": 29.86
+        },
+        {
+          "w": "vez",
+          "start": 30.12
+        },
+        {
+          "w": "que",
+          "start": 30.26
+        },
+        {
+          "w": "haces",
+          "start": 30.38
+        }
+      ]
+    },
+    {
+      "start": 30.5,
+      "end": 31.335,
+      "words": [
+        {
+          "w": "compras",
+          "start": 30.5,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 31.335,
+      "end": 32.133,
+      "words": [
+        {
+          "w": "Bueno",
+          "start": 31.335
+        },
+        {
+          "w": "ya",
+          "start": 31.553
+        },
+        {
+          "w": "que",
+          "start": 31.653
+        },
+        {
+          "w": "tengas",
+          "start": 31.773,
+          "key": true
+        },
+        {
+          "w": "eso",
+          "start": 32.013
+        }
+      ]
+    },
+    {
+      "start": 32.133,
+      "end": 32.733,
+      "words": [
+        {
+          "w": "vas",
+          "start": 32.133
+        },
+        {
+          "w": "a",
+          "start": 32.273
+        },
+        {
+          "w": "crear",
+          "start": 32.333
+        },
+        {
+          "w": "un",
+          "start": 32.513
+        },
+        {
+          "w": "nuevo",
+          "start": 32.613
+        }
+      ]
+    },
+    {
+      "start": 32.733,
+      "end": 33.902,
+      "words": [
+        {
+          "w": "proyecto",
+          "start": 32.733
+        },
+        {
+          "w": "en",
+          "start": 33.093
+        },
+        {
+          "w": "Claude",
+          "start": 33.273,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 33.902,
+      "end": 34.767,
+      "words": [
+        {
+          "w": "Y",
+          "start": 33.902
+        },
+        {
+          "w": "aquí",
+          "start": 33.967
+        },
+        {
+          "w": "en",
+          "start": 34.187
+        },
+        {
+          "w": "instrucciones",
+          "start": 34.327,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 34.767,
+      "end": 35.707,
+      "words": [
+        {
+          "w": "del",
+          "start": 34.767
+        },
+        {
+          "w": "proyecto",
+          "start": 34.927,
+          "key": true
+        },
+        {
+          "w": "vas",
+          "start": 35.227
+        },
+        {
+          "w": "a",
+          "start": 35.407
+        },
+        {
+          "w": "pegar",
+          "start": 35.487
+        }
+      ]
+    },
+    {
+      "start": 35.707,
+      "end": 37.335,
+      "words": [
+        {
+          "w": "la",
+          "start": 35.707
+        },
+        {
+          "w": "siguiente",
+          "start": 36.027
+        },
+        {
+          "w": "información",
+          "start": 36.247,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 37.335,
+      "end": 38.147,
+      "words": [
+        {
+          "w": "Es",
+          "start": 37.335
+        },
+        {
+          "w": "prácticamente",
+          "start": 37.407,
+          "key": true
+        },
+        {
+          "w": "esto",
+          "start": 37.847
+        }
+      ]
+    },
+    {
+      "start": 38.147,
+      "end": 38.567,
+      "words": [
+        {
+          "w": "yo",
+          "start": 38.147
+        },
+        {
+          "w": "te",
+          "start": 38.227
+        },
+        {
+          "w": "lo",
+          "start": 38.327
+        },
+        {
+          "w": "voy",
+          "start": 38.407
+        }
+      ]
+    },
+    {
+      "start": 38.567,
+      "end": 38.647,
+      "words": [
+        {
+          "w": "a",
+          "start": 38.567
+        },
+        {
+          "w": "dejar",
+          "start": 38.587
+        }
+      ]
+    },
+    {
+      "start": 38.647,
+      "end": 39.327,
+      "words": [
+        {
+          "w": "en",
+          "start": 38.647
+        },
+        {
+          "w": "los",
+          "start": 38.747
+        },
+        {
+          "w": "comentarios",
+          "start": 38.827,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 39.327,
+      "end": 40.067,
+      "words": [
+        {
+          "w": "no",
+          "start": 39.327
+        },
+        {
+          "w": "tienes",
+          "start": 39.387
+        },
+        {
+          "w": "que",
+          "start": 39.587
+        },
+        {
+          "w": "comentar",
+          "start": 39.687,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 40.067,
+      "end": 40.57,
+      "words": [
+        {
+          "w": "nada",
+          "start": 40.067
+        }
+      ]
+    },
+    {
+      "start": 40.57,
+      "end": 41.553,
+      "words": [
+        {
+          "w": "Bueno",
+          "start": 40.57
+        },
+        {
+          "w": "con",
+          "start": 40.913
+        },
+        {
+          "w": "esto",
+          "start": 41.133
+        },
+        {
+          "w": "ya",
+          "start": 41.313
+        },
+        {
+          "w": "vas",
+          "start": 41.433
+        }
+      ]
+    },
+    {
+      "start": 41.553,
+      "end": 42.273,
+      "words": [
+        {
+          "w": "a",
+          "start": 41.553
+        },
+        {
+          "w": "poder",
+          "start": 41.633
+        },
+        {
+          "w": "chatear",
+          "start": 41.793,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 42.273,
+      "end": 43.343,
+      "words": [
+        {
+          "w": "con",
+          "start": 42.273
+        },
+        {
+          "w": "esa",
+          "start": 42.433
+        },
+        {
+          "w": "información",
+          "start": 42.613,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 43.77,
+      "end": 44.473,
+      "words": [
+        {
+          "w": "Y",
+          "start": 43.77
+        },
+        {
+          "w": "lo",
+          "start": 43.853
+        },
+        {
+          "w": "único",
+          "start": 43.973
+        },
+        {
+          "w": "que",
+          "start": 44.153
+        },
+        {
+          "w": "tienes",
+          "start": 44.313,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 44.473,
+      "end": 45.293,
+      "words": [
+        {
+          "w": "que",
+          "start": 44.473
+        },
+        {
+          "w": "hacer",
+          "start": 44.573
+        },
+        {
+          "w": "es",
+          "start": 44.693
+        },
+        {
+          "w": "actualizar",
+          "start": 44.793,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 45.293,
+      "end": 46.293,
+      "words": [
+        {
+          "w": "los",
+          "start": 45.293
+        },
+        {
+          "w": "archivos",
+          "start": 45.413,
+          "key": true
+        },
+        {
+          "w": "cada",
+          "start": 45.833
+        },
+        {
+          "w": "vez",
+          "start": 46.113
+        }
+      ]
+    },
+    {
+      "start": 46.293,
+      "end": 47.013,
+      "words": [
+        {
+          "w": "que",
+          "start": 46.293
+        },
+        {
+          "w": "quieras",
+          "start": 46.473,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 47.013,
+      "end": 48.313,
+      "words": [
+        {
+          "w": "que",
+          "start": 47.013
+        },
+        {
+          "w": "se",
+          "start": 47.533
+        },
+        {
+          "w": "actualice",
+          "start": 47.913,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 48.313,
+      "end": 49.192,
+      "words": [
+        {
+          "w": "prácticamente",
+          "start": 48.313,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 49.192,
+      "end": 49.687,
+      "words": [
+        {
+          "w": "Después",
+          "start": 49.192,
+          "key": true
+        },
+        {
+          "w": "dentro",
+          "start": 49.447
+        }
+      ]
+    },
+    {
+      "start": 49.687,
+      "end": 50.487,
+      "words": [
+        {
+          "w": "de",
+          "start": 49.687
+        },
+        {
+          "w": "este",
+          "start": 49.827
+        },
+        {
+          "w": "mismo",
+          "start": 49.927
+        },
+        {
+          "w": "chat",
+          "start": 50.147
+        },
+        {
+          "w": "vas",
+          "start": 50.347
+        }
+      ]
+    },
+    {
+      "start": 50.487,
+      "end": 51.467,
+      "words": [
+        {
+          "w": "a",
+          "start": 50.487
+        },
+        {
+          "w": "crear",
+          "start": 50.567
+        },
+        {
+          "w": "un",
+          "start": 50.747
+        },
+        {
+          "w": "artifact",
+          "start": 50.927,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 51.467,
+      "end": 52.56,
+      "words": [
+        {
+          "w": "Es",
+          "start": 51.467
+        },
+        {
+          "w": "eso",
+          "start": 51.96
+        },
+        {
+          "w": "simplemente",
+          "start": 52.22,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 52.56,
+      "end": 53.78,
+      "words": [
+        {
+          "w": "una",
+          "start": 52.56
+        },
+        {
+          "w": "miniapp",
+          "start": 52.84
+        },
+        {
+          "w": "que",
+          "start": 53.24
+        },
+        {
+          "w": "funciona",
+          "start": 53.4,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 53.78,
+      "end": 54.843,
+      "words": [
+        {
+          "w": "dentro",
+          "start": 53.78
+        },
+        {
+          "w": "de",
+          "start": 54.02
+        },
+        {
+          "w": "Claude",
+          "start": 54.18,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 54.843,
+      "end": 55.287,
+      "words": [
+        {
+          "w": "Y",
+          "start": 54.843
+        },
+        {
+          "w": "sí",
+          "start": 54.887
+        },
+        {
+          "w": "la",
+          "start": 55.047
+        },
+        {
+          "w": "vas",
+          "start": 55.147
+        }
+      ]
+    },
+    {
+      "start": 55.287,
+      "end": 55.947,
+      "words": [
+        {
+          "w": "a",
+          "start": 55.287
+        },
+        {
+          "w": "poder",
+          "start": 55.367
+        },
+        {
+          "w": "compartir",
+          "start": 55.527,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 55.947,
+      "end": 56.667,
+      "words": [
+        {
+          "w": "con",
+          "start": 55.947
+        },
+        {
+          "w": "otros",
+          "start": 56.127
+        },
+        {
+          "w": "miembros",
+          "start": 56.347,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 56.667,
+      "end": 57.496,
+      "words": [
+        {
+          "w": "de",
+          "start": 56.667
+        },
+        {
+          "w": "tu",
+          "start": 56.787
+        },
+        {
+          "w": "equipo",
+          "start": 56.867,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 57.496,
+      "end": 58.6,
+      "words": [
+        {
+          "w": "Literal",
+          "start": 57.496,
+          "key": true
+        },
+        {
+          "w": "un",
+          "start": 58.02
+        },
+        {
+          "w": "prompt",
+          "start": 58.12
+        },
+        {
+          "w": "así",
+          "start": 58.36
+        }
+      ]
+    },
+    {
+      "start": 58.6,
+      "end": 59.369,
+      "words": [
+        {
+          "w": "como",
+          "start": 58.6
+        },
+        {
+          "w": "este",
+          "start": 58.82
+        }
+      ]
+    },
+    {
+      "start": 59.369,
+      "end": 59.9,
+      "words": [
+        {
+          "w": "Tienes",
+          "start": 59.369
+        },
+        {
+          "w": "tu",
+          "start": 59.44
+        },
+        {
+          "w": "tablero",
+          "start": 59.54,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 59.9,
+      "end": 60.88,
+      "words": [
+        {
+          "w": "y",
+          "start": 59.9
+        },
+        {
+          "w": "aparte",
+          "start": 60.12,
+          "key": true
+        },
+        {
+          "w": "de",
+          "start": 60.44
+        },
+        {
+          "w": "aquí",
+          "start": 60.52
+        },
+        {
+          "w": "puedes",
+          "start": 60.68
+        }
+      ]
+    },
+    {
+      "start": 60.88,
+      "end": 61.5,
+      "words": [
+        {
+          "w": "automatizar",
+          "start": 60.88,
+          "key": true
+        },
+        {
+          "w": "luego",
+          "start": 61.34
+        }
+      ]
+    },
+    {
+      "start": 61.5,
+      "end": 63.013,
+      "words": [
+        {
+          "w": "un",
+          "start": 61.5
+        },
+        {
+          "w": "montón",
+          "start": 61.62,
+          "key": true
+        },
+        {
+          "w": "más",
+          "start": 61.86
+        },
+        {
+          "w": "de",
+          "start": 62.06
+        },
+        {
+          "w": "cosas",
+          "start": 62.18
+        }
+      ]
+    },
+    {
+      "start": 63.013,
+      "end": 63.813,
+      "words": [
+        {
+          "w": "Inclusive",
+          "start": 63.013,
+          "key": true
+        },
+        {
+          "w": "conectar",
+          "start": 63.413
+        }
+      ]
+    },
+    {
+      "start": 63.813,
+      "end": 64.553,
+      "words": [
+        {
+          "w": "el",
+          "start": 63.813
+        },
+        {
+          "w": "ERP",
+          "start": 63.913
+        },
+        {
+          "w": "a",
+          "start": 64.173
+        },
+        {
+          "w": "este",
+          "start": 64.273
+        },
+        {
+          "w": "tipo",
+          "start": 64.373
+        }
+      ]
+    },
+    {
+      "start": 64.553,
+      "end": 65.013,
+      "words": [
+        {
+          "w": "de",
+          "start": 64.553
+        },
+        {
+          "w": "interfaces",
+          "start": 64.653,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 65.013,
+      "end": 65.693,
+      "words": [
+        {
+          "w": "para",
+          "start": 65.013
+        },
+        {
+          "w": "que",
+          "start": 65.253
+        },
+        {
+          "w": "todo",
+          "start": 65.393
+        },
+        {
+          "w": "esto",
+          "start": 65.533
+        }
+      ]
+    },
+    {
+      "start": 65.693,
+      "end": 66.413,
+      "words": [
+        {
+          "w": "suceda",
+          "start": 65.693,
+          "key": true
+        },
+        {
+          "w": "en",
+          "start": 65.993
+        },
+        {
+          "w": "tiempo",
+          "start": 66.073
+        },
+        {
+          "w": "real",
+          "start": 66.233
+        }
+      ]
+    },
+    {
+      "start": 66.413,
+      "end": 67.393,
+      "words": [
+        {
+          "w": "y",
+          "start": 66.413
+        },
+        {
+          "w": "tú",
+          "start": 66.533
+        },
+        {
+          "w": "tengas",
+          "start": 66.593
+        },
+        {
+          "w": "un",
+          "start": 66.793
+        },
+        {
+          "w": "tablero",
+          "start": 66.953,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 67.393,
+      "end": 68.053,
+      "words": [
+        {
+          "w": "que",
+          "start": 67.393
+        },
+        {
+          "w": "te",
+          "start": 67.513
+        },
+        {
+          "w": "da",
+          "start": 67.613
+        },
+        {
+          "w": "visibilidad",
+          "start": 67.693,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 68.053,
+      "end": 68.833,
+      "words": [
+        {
+          "w": "sobre",
+          "start": 68.053
+        },
+        {
+          "w": "todo",
+          "start": 68.293
+        },
+        {
+          "w": "esto",
+          "start": 68.533
+        }
+      ]
+    },
+    {
+      "start": 68.833,
+      "end": 69.867,
+      "words": [
+        {
+          "w": "Y",
+          "start": 68.833
+        },
+        {
+          "w": "esto",
+          "start": 69.107
+        },
+        {
+          "w": "te",
+          "start": 69.347
+        },
+        {
+          "w": "lo",
+          "start": 69.587
+        },
+        {
+          "w": "digo",
+          "start": 69.687
+        }
+      ]
+    },
+    {
+      "start": 69.867,
+      "end": 70.827,
+      "words": [
+        {
+          "w": "para",
+          "start": 69.867
+        },
+        {
+          "w": "que",
+          "start": 70.007
+        },
+        {
+          "w": "veas",
+          "start": 70.127
+        },
+        {
+          "w": "nada",
+          "start": 70.407
+        }
+      ]
+    },
+    {
+      "start": 70.827,
+      "end": 71.727,
+      "words": [
+        {
+          "w": "más",
+          "start": 70.827
+        },
+        {
+          "w": "y",
+          "start": 71.007
+        },
+        {
+          "w": "dimensiones",
+          "start": 71.247,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 71.727,
+      "end": 72.147,
+      "words": [
+        {
+          "w": "el",
+          "start": 71.727
+        },
+        {
+          "w": "potencial",
+          "start": 71.847,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 72.147,
+      "end": 72.787,
+      "words": [
+        {
+          "w": "de",
+          "start": 72.147
+        },
+        {
+          "w": "lo",
+          "start": 72.287
+        },
+        {
+          "w": "que",
+          "start": 72.387
+        },
+        {
+          "w": "se",
+          "start": 72.487
+        },
+        {
+          "w": "puede",
+          "start": 72.607
+        }
+      ]
+    },
+    {
+      "start": 72.787,
+      "end": 73.667,
+      "words": [
+        {
+          "w": "hacer",
+          "start": 72.787
+        },
+        {
+          "w": "con",
+          "start": 72.947
+        },
+        {
+          "w": "inteligencia",
+          "start": 73.127,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 73.667,
+      "end": 74.367,
+      "words": [
+        {
+          "w": "artificial",
+          "start": 73.667,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 74.367,
+      "end": 75.747,
+      "words": [
+        {
+          "w": "Y",
+          "start": 74.367
+        },
+        {
+          "w": "de",
+          "start": 74.807
+        },
+        {
+          "w": "cómo",
+          "start": 74.927
+        },
+        {
+          "w": "este",
+          "start": 75.187
+        },
+        {
+          "w": "tipo",
+          "start": 75.527
+        }
+      ]
+    },
+    {
+      "start": 75.747,
+      "end": 76.927,
+      "words": [
+        {
+          "w": "de",
+          "start": 75.747
+        },
+        {
+          "w": "tecnologías",
+          "start": 75.887,
+          "key": true
+        },
+        {
+          "w": "ahorita",
+          "start": 76.427
+        }
+      ]
+    },
+    {
+      "start": 76.927,
+      "end": 77.507,
+      "words": [
+        {
+          "w": "que",
+          "start": 76.927
+        },
+        {
+          "w": "estás",
+          "start": 77.067
+        },
+        {
+          "w": "a",
+          "start": 77.227
+        },
+        {
+          "w": "tiempo",
+          "start": 77.287,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 77.507,
+      "end": 78.167,
+      "words": [
+        {
+          "w": "las",
+          "start": 77.507
+        },
+        {
+          "w": "puedes",
+          "start": 77.667
+        },
+        {
+          "w": "utilizar",
+          "start": 77.847,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 78.167,
+      "end": 78.867,
+      "words": [
+        {
+          "w": "como",
+          "start": 78.167
+        },
+        {
+          "w": "tu",
+          "start": 78.367
+        },
+        {
+          "w": "ventaja",
+          "start": 78.507,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 78.867,
+      "end": 79.852,
+      "words": [
+        {
+          "w": "competitiva",
+          "start": 78.867,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 79.852,
+      "end": 80.98,
+      "words": [
+        {
+          "w": "O",
+          "start": 79.852
+        },
+        {
+          "w": "más",
+          "start": 79.94
+        },
+        {
+          "w": "bien",
+          "start": 80.16
+        },
+        {
+          "w": "para",
+          "start": 80.38
+        },
+        {
+          "w": "crear",
+          "start": 80.64
+        }
+      ]
+    },
+    {
+      "start": 80.98,
+      "end": 82.449,
+      "words": [
+        {
+          "w": "tu",
+          "start": 80.98
+        },
+        {
+          "w": "ventaja",
+          "start": 81.18
+        },
+        {
+          "w": "competitiva",
+          "start": 81.52,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 82.449,
+      "end": 82.813,
+      "words": [
+        {
+          "w": "Espero",
+          "start": 82.449,
+          "key": true
+        },
+        {
+          "w": "te",
+          "start": 82.593
+        },
+        {
+          "w": "haya",
+          "start": 82.713
+        }
+      ]
+    },
+    {
+      "start": 82.813,
+      "end": 83.793,
+      "words": [
+        {
+          "w": "funcionado",
+          "start": 82.813,
+          "key": true
+        },
+        {
+          "w": "y",
+          "start": 83.253
+        },
+        {
+          "w": "¿qué",
+          "start": 83.413
+        },
+        {
+          "w": "otra",
+          "start": 83.573
+        }
+      ]
+    },
+    {
+      "start": 83.793,
+      "end": 84.413,
+      "words": [
+        {
+          "w": "área",
+          "start": 83.793
+        },
+        {
+          "w": "te",
+          "start": 83.993
+        },
+        {
+          "w": "gustaría",
+          "start": 84.153,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 84.413,
+      "end": 85.493,
+      "words": [
+        {
+          "w": "que",
+          "start": 84.413
+        },
+        {
+          "w": "digitalizáramos",
+          "start": 84.573,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 85.493,
+      "end": 86.966,
+      "words": [
+        {
+          "w": "o",
+          "start": 85.493
+        },
+        {
+          "w": "qué",
+          "start": 85.673
+        },
+        {
+          "w": "tipo",
+          "start": 85.813
+        },
+        {
+          "w": "de",
+          "start": 86.253
+        },
+        {
+          "w": "negocio?",
+          "start": 86.373,
+          "key": true
+        }
+      ]
+    },
+    {
+      "start": 86.966,
+      "end": 87.863,
+      "words": [
+        {
+          "w": "Nos",
+          "start": 86.966
+        },
+        {
+          "w": "vemos",
+          "start": 87.253
+        }
+      ]
+    }
+  ]
+}

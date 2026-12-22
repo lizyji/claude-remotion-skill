@@ -90,3 +90,22 @@ export const Paso: React.FC<{ n: number; p: number }> = ({ n, p }) => (
     {n}
   </div>
 );
+
+// Subtítulo de una sola línea en una altura fija (formato "franja superior": bajo la barbilla).
+export const SubtituloLinea: React.FC<{ bloque: BloqueSub; t: number; y: number }> = ({ bloque, t, y }) => {
+  const p = interpolate(t, [bloque.start, bloque.start + sub.popSec], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: theme.ease.out });
+  const n = bloque.words.map((w) => w.w).join(" ").length;
+  const size = Math.min(sub.size, Math.floor(1560 / n)); // 960 px de ancho útil
+  const capa = (stroke: boolean) => (
+    <div style={{ position: stroke ? "absolute" : "relative", inset: 0, display: "flex", justifyContent: "center", columnGap: sub.wordGap, whiteSpace: "nowrap", fontFamily: font.texto, fontWeight: 800, fontSize: size, lineHeight: 1.12 }}>
+      {bloque.words.map((w, i) => (
+        <span key={i} style={stroke ? { color: color.negro, WebkitTextStroke: `${sub.stroke * 2}px ${color.negro}`, strokeLinejoin: "round" } : { color: w.key ? color.naranja : color.blanco }}>{w.w}</span>
+      ))}
+    </div>
+  );
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, top: y, opacity: Math.min(1, p * 2), transform: `translateY(-50%) scale(${interpolate(p, [0, 1], [0.8, 1])})` }}>
+      <div style={{ position: "relative" }}>{capa(true)}{capa(false)}</div>
+    </div>
+  );
+};

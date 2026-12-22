@@ -1,0 +1,2076 @@
+{
+ "slug": "dashboard-compras",
+ "duracion": 87.9,
+ "manuel": "reels/dashboard-compras/manuel.mp4",
+ "subY": 1570,
+ "subs": [
+  {
+   "start": 0.092,
+   "end": 1.02,
+   "words": [
+    {
+     "w": "¿Cómo"
+    },
+    {
+     "w": "crear"
+    },
+    {
+     "w": "un"
+    },
+    {
+     "w": "dashboard",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 1.02,
+   "end": 2.06,
+   "words": [
+    {
+     "w": "para"
+    },
+    {
+     "w": "el"
+    },
+    {
+     "w": "área"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "compras",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 2.06,
+   "end": 2.62,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "tu"
+    },
+    {
+     "w": "empresa",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 2.62,
+   "end": 3.2,
+   "words": [
+    {
+     "w": "con"
+    },
+    {
+     "w": "Claude",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 3.2,
+   "end": 4.344,
+   "words": [
+    {
+     "w": "sin"
+    },
+    {
+     "w": "programar?",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 4.344,
+   "end": 5.04,
+   "words": [
+    {
+     "w": "Esto"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "puede"
+    },
+    {
+     "w": "ahorrar",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 5.04,
+   "end": 6.28,
+   "words": [
+    {
+     "w": "muchísimo"
+    },
+    {
+     "w": "dinero",
+     "key": true
+    },
+    {
+     "w": "y"
+    },
+    {
+     "w": "tiempo"
+    }
+   ]
+  },
+  {
+   "start": 6.28,
+   "end": 7.44,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "funciona"
+    },
+    {
+     "w": "con"
+    },
+    {
+     "w": "los"
+    },
+    {
+     "w": "Excel",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 7.44,
+   "end": 8.538,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "ya"
+    },
+    {
+     "w": "tienes"
+    }
+   ]
+  },
+  {
+   "start": 8.538,
+   "end": 9.5,
+   "words": [
+    {
+     "w": "Necesitas"
+    },
+    {
+     "w": "tu"
+    },
+    {
+     "w": "Excel",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 9.5,
+   "end": 11.284,
+   "words": [
+    {
+     "w": "con"
+    },
+    {
+     "w": "las"
+    },
+    {
+     "w": "salidas",
+     "key": true
+    },
+    {
+     "w": "del"
+    },
+    {
+     "w": "almacén"
+    }
+   ]
+  },
+  {
+   "start": 11.284,
+   "end": 12.847,
+   "words": [
+    {
+     "w": "Tu"
+    },
+    {
+     "w": "inventario",
+     "key": true
+    },
+    {
+     "w": "actual"
+    }
+   ]
+  },
+  {
+   "start": 13.225,
+   "end": 13.887,
+   "words": [
+    {
+     "w": "Muy"
+    },
+    {
+     "w": "importante",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 13.887,
+   "end": 14.507,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "puedas"
+    },
+    {
+     "w": "saber"
+    }
+   ]
+  },
+  {
+   "start": 14.507,
+   "end": 15.427,
+   "words": [
+    {
+     "w": "qué"
+    },
+    {
+     "w": "producto",
+     "key": true
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "surte"
+    }
+   ]
+  },
+  {
+   "start": 15.427,
+   "end": 16.087,
+   "words": [
+    {
+     "w": "cada"
+    },
+    {
+     "w": "proveedor",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 16.087,
+   "end": 17.107,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "cuáles"
+    },
+    {
+     "w": "son"
+    },
+    {
+     "w": "los"
+    },
+    {
+     "w": "días"
+    }
+   ]
+  },
+  {
+   "start": 17.107,
+   "end": 18.267,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "entrega",
+     "key": true
+    },
+    {
+     "w": "promedio"
+    }
+   ]
+  },
+  {
+   "start": 18.267,
+   "end": 19.367,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "cuál"
+    },
+    {
+     "w": "es"
+    },
+    {
+     "w": "el"
+    },
+    {
+     "w": "empaque",
+     "key": true
+    },
+    {
+     "w": "mínimo"
+    }
+   ]
+  },
+  {
+   "start": 19.367,
+   "end": 20.327,
+   "words": [
+    {
+     "w": "o"
+    },
+    {
+     "w": "cuánto"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "surte"
+    }
+   ]
+  },
+  {
+   "start": 20.327,
+   "end": 21.225,
+   "words": [
+    {
+     "w": "como"
+    },
+    {
+     "w": "mínimo",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 21.225,
+   "end": 22.0,
+   "words": [
+    {
+     "w": "Y"
+    },
+    {
+     "w": "por"
+    },
+    {
+     "w": "último"
+    }
+   ]
+  },
+  {
+   "start": 22.0,
+   "end": 23.06,
+   "words": [
+    {
+     "w": "tus"
+    },
+    {
+     "w": "órdenes",
+     "key": true
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "compra"
+    }
+   ]
+  },
+  {
+   "start": 23.06,
+   "end": 24.022,
+   "words": [
+    {
+     "w": "actuales"
+    }
+   ]
+  },
+  {
+   "start": 24.022,
+   "end": 24.56,
+   "words": [
+    {
+     "w": "Con"
+    },
+    {
+     "w": "tu"
+    },
+    {
+     "w": "fecha",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 24.56,
+   "end": 25.861,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "tu"
+    },
+    {
+     "w": "llegada",
+     "key": true
+    },
+    {
+     "w": "estimada"
+    }
+   ]
+  },
+  {
+   "start": 25.861,
+   "end": 26.38,
+   "words": [
+    {
+     "w": "Esta"
+    },
+    {
+     "w": "es"
+    },
+    {
+     "w": "información",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 26.38,
+   "end": 26.96,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "puedes"
+    },
+    {
+     "w": "sacar"
+    }
+   ]
+  },
+  {
+   "start": 26.96,
+   "end": 27.56,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "tu"
+    },
+    {
+     "w": "ERP",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 27.56,
+   "end": 28.48,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "muy"
+    },
+    {
+     "w": "probablemente"
+    }
+   ]
+  },
+  {
+   "start": 28.48,
+   "end": 28.98,
+   "words": [
+    {
+     "w": "ya"
+    },
+    {
+     "w": "la"
+    },
+    {
+     "w": "tengas",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 28.98,
+   "end": 29.44,
+   "words": [
+    {
+     "w": "porque"
+    },
+    {
+     "w": "la"
+    },
+    {
+     "w": "tienes"
+    }
+   ]
+  },
+  {
+   "start": 29.44,
+   "end": 29.86,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "trabajar",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 29.86,
+   "end": 31.335,
+   "words": [
+    {
+     "w": "cada"
+    },
+    {
+     "w": "vez"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "haces"
+    },
+    {
+     "w": "compras",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 31.335,
+   "end": 32.133,
+   "words": [
+    {
+     "w": "Bueno"
+    },
+    {
+     "w": "ya"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "tengas"
+    },
+    {
+     "w": "eso"
+    }
+   ]
+  },
+  {
+   "start": 32.133,
+   "end": 32.513,
+   "words": [
+    {
+     "w": "vas"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "crear"
+    }
+   ]
+  },
+  {
+   "start": 32.513,
+   "end": 33.093,
+   "words": [
+    {
+     "w": "un"
+    },
+    {
+     "w": "nuevo"
+    },
+    {
+     "w": "proyecto",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 33.093,
+   "end": 33.902,
+   "words": [
+    {
+     "w": "en"
+    },
+    {
+     "w": "Claude",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 33.902,
+   "end": 34.767,
+   "words": [
+    {
+     "w": "Y"
+    },
+    {
+     "w": "aquí"
+    },
+    {
+     "w": "en"
+    },
+    {
+     "w": "instrucciones",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 34.767,
+   "end": 35.707,
+   "words": [
+    {
+     "w": "del"
+    },
+    {
+     "w": "proyecto"
+    },
+    {
+     "w": "vas"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "pegar",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 35.707,
+   "end": 37.047,
+   "words": [
+    {
+     "w": "la"
+    },
+    {
+     "w": "siguiente"
+    },
+    {
+     "w": "información",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 37.335,
+   "end": 38.147,
+   "words": [
+    {
+     "w": "Es"
+    },
+    {
+     "w": "prácticamente"
+    },
+    {
+     "w": "esto"
+    }
+   ]
+  },
+  {
+   "start": 38.147,
+   "end": 38.647,
+   "words": [
+    {
+     "w": "yo"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "lo"
+    },
+    {
+     "w": "voy"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "dejar"
+    }
+   ]
+  },
+  {
+   "start": 38.647,
+   "end": 39.327,
+   "words": [
+    {
+     "w": "en"
+    },
+    {
+     "w": "los"
+    },
+    {
+     "w": "comentarios",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 39.327,
+   "end": 40.57,
+   "words": [
+    {
+     "w": "no"
+    },
+    {
+     "w": "tienes"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "comentar",
+     "key": true
+    },
+    {
+     "w": "nada"
+    }
+   ]
+  },
+  {
+   "start": 40.57,
+   "end": 41.313,
+   "words": [
+    {
+     "w": "Bueno"
+    },
+    {
+     "w": "con"
+    },
+    {
+     "w": "esto"
+    }
+   ]
+  },
+  {
+   "start": 41.313,
+   "end": 42.273,
+   "words": [
+    {
+     "w": "ya"
+    },
+    {
+     "w": "vas"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "poder"
+    },
+    {
+     "w": "chatear",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 42.273,
+   "end": 43.293,
+   "words": [
+    {
+     "w": "con"
+    },
+    {
+     "w": "esa"
+    },
+    {
+     "w": "información",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 43.77,
+   "end": 44.153,
+   "words": [
+    {
+     "w": "Y"
+    },
+    {
+     "w": "lo"
+    },
+    {
+     "w": "único",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 44.153,
+   "end": 44.693,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "tienes"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "hacer"
+    }
+   ]
+  },
+  {
+   "start": 44.693,
+   "end": 45.833,
+   "words": [
+    {
+     "w": "es"
+    },
+    {
+     "w": "actualizar",
+     "key": true
+    },
+    {
+     "w": "los"
+    },
+    {
+     "w": "archivos"
+    }
+   ]
+  },
+  {
+   "start": 45.833,
+   "end": 47.013,
+   "words": [
+    {
+     "w": "cada"
+    },
+    {
+     "w": "vez"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "quieras",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 47.013,
+   "end": 48.313,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "se"
+    },
+    {
+     "w": "actualice",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 48.313,
+   "end": 48.933,
+   "words": [
+    {
+     "w": "prácticamente"
+    }
+   ]
+  },
+  {
+   "start": 49.192,
+   "end": 49.687,
+   "words": [
+    {
+     "w": "Después"
+    },
+    {
+     "w": "dentro"
+    }
+   ]
+  },
+  {
+   "start": 49.687,
+   "end": 50.347,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "este"
+    },
+    {
+     "w": "mismo"
+    },
+    {
+     "w": "chat",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 50.347,
+   "end": 51.467,
+   "words": [
+    {
+     "w": "vas"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "crear"
+    },
+    {
+     "w": "un"
+    },
+    {
+     "w": "artifact",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 51.467,
+   "end": 52.56,
+   "words": [
+    {
+     "w": "Es"
+    },
+    {
+     "w": "eso"
+    },
+    {
+     "w": "simplemente"
+    }
+   ]
+  },
+  {
+   "start": 52.56,
+   "end": 53.24,
+   "words": [
+    {
+     "w": "una"
+    },
+    {
+     "w": "miniapp",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 53.24,
+   "end": 53.78,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "funciona"
+    }
+   ]
+  },
+  {
+   "start": 53.78,
+   "end": 54.843,
+   "words": [
+    {
+     "w": "dentro"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "Claude",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 54.843,
+   "end": 55.527,
+   "words": [
+    {
+     "w": "Y"
+    },
+    {
+     "w": "sí"
+    },
+    {
+     "w": "la"
+    },
+    {
+     "w": "vas"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "poder"
+    }
+   ]
+  },
+  {
+   "start": 55.527,
+   "end": 55.947,
+   "words": [
+    {
+     "w": "compartir",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 55.947,
+   "end": 56.667,
+   "words": [
+    {
+     "w": "con"
+    },
+    {
+     "w": "otros"
+    },
+    {
+     "w": "miembros"
+    }
+   ]
+  },
+  {
+   "start": 56.667,
+   "end": 57.496,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "tu"
+    },
+    {
+     "w": "equipo",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 57.496,
+   "end": 58.36,
+   "words": [
+    {
+     "w": "Literal"
+    },
+    {
+     "w": "un"
+    },
+    {
+     "w": "prompt",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 58.36,
+   "end": 59.369,
+   "words": [
+    {
+     "w": "así"
+    },
+    {
+     "w": "como"
+    },
+    {
+     "w": "este"
+    }
+   ]
+  },
+  {
+   "start": 59.369,
+   "end": 59.9,
+   "words": [
+    {
+     "w": "Tienes"
+    },
+    {
+     "w": "tu"
+    },
+    {
+     "w": "tablero",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 59.9,
+   "end": 60.68,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "aparte"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "aquí"
+    }
+   ]
+  },
+  {
+   "start": 60.68,
+   "end": 61.5,
+   "words": [
+    {
+     "w": "puedes"
+    },
+    {
+     "w": "automatizar",
+     "key": true
+    },
+    {
+     "w": "luego"
+    }
+   ]
+  },
+  {
+   "start": 61.5,
+   "end": 62.68,
+   "words": [
+    {
+     "w": "un"
+    },
+    {
+     "w": "montón",
+     "key": true
+    },
+    {
+     "w": "más"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "cosas"
+    }
+   ]
+  },
+  {
+   "start": 63.013,
+   "end": 63.813,
+   "words": [
+    {
+     "w": "Inclusive"
+    },
+    {
+     "w": "conectar"
+    }
+   ]
+  },
+  {
+   "start": 63.813,
+   "end": 64.173,
+   "words": [
+    {
+     "w": "el"
+    },
+    {
+     "w": "ERP",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 64.173,
+   "end": 65.013,
+   "words": [
+    {
+     "w": "a"
+    },
+    {
+     "w": "este"
+    },
+    {
+     "w": "tipo"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "interfaces"
+    }
+   ]
+  },
+  {
+   "start": 65.013,
+   "end": 65.993,
+   "words": [
+    {
+     "w": "para"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "todo"
+    },
+    {
+     "w": "esto"
+    },
+    {
+     "w": "suceda"
+    }
+   ]
+  },
+  {
+   "start": 65.993,
+   "end": 66.413,
+   "words": [
+    {
+     "w": "en"
+    },
+    {
+     "w": "tiempo",
+     "key": true
+    },
+    {
+     "w": "real",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 66.413,
+   "end": 67.393,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "tú"
+    },
+    {
+     "w": "tengas"
+    },
+    {
+     "w": "un"
+    },
+    {
+     "w": "tablero",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 67.393,
+   "end": 68.053,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "da"
+    },
+    {
+     "w": "visibilidad",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 68.053,
+   "end": 68.833,
+   "words": [
+    {
+     "w": "sobre"
+    },
+    {
+     "w": "todo"
+    },
+    {
+     "w": "esto"
+    }
+   ]
+  },
+  {
+   "start": 68.833,
+   "end": 69.867,
+   "words": [
+    {
+     "w": "Y"
+    },
+    {
+     "w": "esto"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "lo"
+    },
+    {
+     "w": "digo"
+    }
+   ]
+  },
+  {
+   "start": 69.867,
+   "end": 71.007,
+   "words": [
+    {
+     "w": "para"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "veas",
+     "key": true
+    },
+    {
+     "w": "nada"
+    },
+    {
+     "w": "más"
+    }
+   ]
+  },
+  {
+   "start": 71.007,
+   "end": 71.727,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "dimensiones",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 71.727,
+   "end": 72.147,
+   "words": [
+    {
+     "w": "el"
+    },
+    {
+     "w": "potencial",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 72.147,
+   "end": 72.947,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "lo"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "se"
+    },
+    {
+     "w": "puede"
+    },
+    {
+     "w": "hacer"
+    }
+   ]
+  },
+  {
+   "start": 72.947,
+   "end": 74.367,
+   "words": [
+    {
+     "w": "con"
+    },
+    {
+     "w": "inteligencia",
+     "key": true
+    },
+    {
+     "w": "artificial",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 74.367,
+   "end": 75.747,
+   "words": [
+    {
+     "w": "Y"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "cómo"
+    },
+    {
+     "w": "este"
+    },
+    {
+     "w": "tipo"
+    }
+   ]
+  },
+  {
+   "start": 75.747,
+   "end": 76.427,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "tecnologías",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 76.427,
+   "end": 77.507,
+   "words": [
+    {
+     "w": "ahorita"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "estás"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "tiempo",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 77.507,
+   "end": 78.167,
+   "words": [
+    {
+     "w": "las"
+    },
+    {
+     "w": "puedes"
+    },
+    {
+     "w": "utilizar",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 78.167,
+   "end": 79.852,
+   "words": [
+    {
+     "w": "como"
+    },
+    {
+     "w": "tu"
+    },
+    {
+     "w": "ventaja",
+     "key": true
+    },
+    {
+     "w": "competitiva"
+    }
+   ]
+  },
+  {
+   "start": 79.852,
+   "end": 80.98,
+   "words": [
+    {
+     "w": "O"
+    },
+    {
+     "w": "más"
+    },
+    {
+     "w": "bien"
+    },
+    {
+     "w": "para"
+    },
+    {
+     "w": "crear",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 80.98,
+   "end": 82.449,
+   "words": [
+    {
+     "w": "tu"
+    },
+    {
+     "w": "ventaja"
+    },
+    {
+     "w": "competitiva",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 82.449,
+   "end": 83.253,
+   "words": [
+    {
+     "w": "Espero"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "haya"
+    },
+    {
+     "w": "funcionado",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 83.253,
+   "end": 83.993,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "¿qué"
+    },
+    {
+     "w": "otra"
+    },
+    {
+     "w": "área",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 83.993,
+   "end": 84.413,
+   "words": [
+    {
+     "w": "te"
+    },
+    {
+     "w": "gustaría"
+    }
+   ]
+  },
+  {
+   "start": 84.413,
+   "end": 85.493,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "digitalizáramos",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 85.493,
+   "end": 86.966,
+   "words": [
+    {
+     "w": "o"
+    },
+    {
+     "w": "qué"
+    },
+    {
+     "w": "tipo"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "negocio?",
+     "key": true
+    }
+   ]
+  },
+  {
+   "start": 86.966,
+   "end": 87.9,
+   "words": [
+    {
+     "w": "Nos"
+    },
+    {
+     "w": "vemos"
+    }
+   ]
+  }
+ ],
+ "panel": [
+  {
+   "id": "T1_B1_titulo",
+   "tipo": "titulo",
+   "start": 4.2333,
+   "end": 5.3333,
+   "t": [
+    0.433
+   ],
+   "primero": true
+  },
+  {
+   "id": "T1_B2_ahorro",
+   "tipo": "video",
+   "start": 5.3333,
+   "end": 6.5,
+   "src": "reels/dashboard-compras/stock/dinero.mp4",
+   "texto": "Ahorra *dinero* y *tiempo*",
+   "t": [
+    0.067
+   ]
+  },
+  {
+   "id": "T1_B2_excel-a-tablero",
+   "tipo": "excel",
+   "start": 6.5,
+   "end": 8.4667,
+   "t": [
+    0.533
+   ],
+   "ultimo": true
+  },
+  {
+   "id": "T2_B4_sale-de-tu-erp",
+   "tipo": "erp",
+   "start": 25.7667,
+   "end": 27.6,
+   "t": [
+    0.867
+   ],
+   "primero": true
+  },
+  {
+   "id": "T2_B3_checklist",
+   "tipo": "checklist",
+   "start": 27.6,
+   "end": 29.5333
+  },
+  {
+   "id": "T2_extra_compras",
+   "tipo": "video",
+   "start": 29.5333,
+   "end": 31.2667,
+   "src": "reels/dashboard-compras/stock/montacargas.mp4",
+   "texto": "Cada vez que haces *compras*",
+   "t": [
+    0.333
+   ],
+   "ultimo": true
+  },
+  {
+   "id": "T3_B6_logo-claude",
+   "tipo": "logo",
+   "start": 43.7,
+   "end": 45.0333,
+   "primero": true
+  },
+  {
+   "id": "T3_B7_actualiza-archivos",
+   "tipo": "video",
+   "start": 45.0333,
+   "end": 47.3333,
+   "src": "reels/dashboard-compras/pantalla-excel.mp4",
+   "texto": "*Actualiza* los archivos y listo",
+   "t": [
+    0.267
+   ]
+  },
+  {
+   "id": "T3_B5_comentarios",
+   "tipo": "comentarios",
+   "start": 47.3333,
+   "end": 49.1,
+   "ultimo": true
+  },
+  {
+   "id": "T4_B9_artifact-miniapp",
+   "tipo": "artifact",
+   "start": 51.7667,
+   "end": 53.6,
+   "t": [
+    1.033
+   ],
+   "primero": true
+  },
+  {
+   "id": "T4_B9_tablero",
+   "tipo": "video",
+   "start": 53.6,
+   "end": 54.7667,
+   "src": "reels/dashboard-compras/pantalla-tablero.mp4",
+   "texto": "Funciona dentro de *Claude*",
+   "t": [
+    0.1
+   ]
+  },
+  {
+   "id": "T4_B9_compartela",
+   "tipo": "video",
+   "start": 54.7667,
+   "end": 56.1,
+   "src": "reels/dashboard-compras/stock/colegas.mp4",
+   "texto": "*Compártela* con tu equipo",
+   "t": [
+    0.533
+   ]
+  },
+  {
+   "id": "T4_B9_equipo",
+   "tipo": "equipo",
+   "start": 56.1,
+   "end": 57.4,
+   "ultimo": true
+  },
+  {
+   "id": "T5_B11_erp-a-tablero",
+   "tipo": "erpvivo",
+   "start": 62.7667,
+   "end": 65.3333,
+   "t": [
+    1.367
+   ],
+   "primero": true
+  },
+  {
+   "id": "T5_B11_tiempo-real",
+   "tipo": "tiemporeal",
+   "start": 65.3333,
+   "end": 66.7333,
+   "t": [
+    0.6
+   ]
+  },
+  {
+   "id": "T5_B10_tablero",
+   "tipo": "video",
+   "start": 66.7333,
+   "end": 67.7333,
+   "src": "reels/dashboard-compras/pantalla-tablero2.mp4"
+  },
+  {
+   "id": "T5_extra_visibilidad",
+   "tipo": "video",
+   "start": 67.7333,
+   "end": 69.1667,
+   "src": "reels/dashboard-compras/stock/junta.mp4",
+   "texto": "*Visibilidad* sobre todo",
+   "t": [
+    0.033
+   ]
+  },
+  {
+   "id": "T5_extra_almacen",
+   "tipo": "video",
+   "start": 69.1667,
+   "end": 71.1667,
+   "src": "reels/dashboard-compras/stock/almacen.mp4"
+  },
+  {
+   "id": "T5_extra_potencial",
+   "tipo": "video",
+   "start": 71.1667,
+   "end": 73.0,
+   "src": "reels/dashboard-compras/stock/presenta.mp4",
+   "texto": "Dimensiona el *potencial*",
+   "t": [
+    0.2
+   ]
+  },
+  {
+   "id": "T5_extra_ia",
+   "tipo": "ia",
+   "start": 73.0,
+   "end": 74.6667,
+   "t": [
+    0.133,
+    0.667
+   ]
+  },
+  {
+   "id": "T5_extra_tecnologias",
+   "tipo": "video",
+   "start": 74.6667,
+   "end": 76.4667,
+   "src": "reels/dashboard-compras/stock/oficina.mp4",
+   "texto": "Este tipo de *tecnologías*",
+   "t": [
+    0.733
+   ]
+  },
+  {
+   "id": "T5_extra_a-tiempo",
+   "tipo": "reloj",
+   "start": 76.4667,
+   "end": 77.9667,
+   "t": [
+    0.6
+   ]
+  },
+  {
+   "id": "T5_B12_ventaja",
+   "tipo": "ventaja",
+   "start": 77.9667,
+   "end": 79.8,
+   "t": [
+    0.533,
+    0.9
+   ]
+  },
+  {
+   "id": "T5_B12_crear-ventaja",
+   "tipo": "crear",
+   "start": 79.8,
+   "end": 82.3667,
+   "t": [
+    0.8,
+    1.367
+   ]
+  },
+  {
+   "id": "T6_extra_funciono",
+   "tipo": "video",
+   "start": 82.3667,
+   "end": 83.4333,
+   "src": "reels/dashboard-compras/stock/sonrie.mp4"
+  },
+  {
+   "id": "T6_B13_que-area",
+   "tipo": "cierre",
+   "start": 83.4333,
+   "end": 87.9,
+   "t": [
+    1.1,
+    1.7,
+    2.3,
+    2.8
+   ],
+   "ultimo": true
+  }
+ ],
+ "sfx": [
+  {
+   "t": 4.666,
+   "s": "pop"
+  },
+  {
+   "t": 5.4,
+   "s": "pop"
+  },
+  {
+   "t": 7.033,
+   "s": "pop"
+  },
+  {
+   "t": 26.634,
+   "s": "pop"
+  },
+  {
+   "t": 27.9,
+   "s": "tick"
+  },
+  {
+   "t": 28.12,
+   "s": "tick"
+  },
+  {
+   "t": 28.34,
+   "s": "tick"
+  },
+  {
+   "t": 28.56,
+   "s": "tick"
+  },
+  {
+   "t": 29.866,
+   "s": "pop"
+  },
+  {
+   "t": 43.85,
+   "s": "pop"
+  },
+  {
+   "t": 45.3,
+   "s": "pop"
+  },
+  {
+   "t": 47.483,
+   "s": "pop"
+  },
+  {
+   "t": 52.8,
+   "s": "pop"
+  },
+  {
+   "t": 53.7,
+   "s": "pop"
+  },
+  {
+   "t": 55.3,
+   "s": "pop"
+  },
+  {
+   "t": 56.25,
+   "s": "pop"
+  },
+  {
+   "t": 64.134,
+   "s": "pop"
+  },
+  {
+   "t": 65.933,
+   "s": "pop"
+  },
+  {
+   "t": 67.766,
+   "s": "pop"
+  },
+  {
+   "t": 71.367,
+   "s": "pop"
+  },
+  {
+   "t": 73.133,
+   "s": "pop"
+  },
+  {
+   "t": 73.667,
+   "s": "pop"
+  },
+  {
+   "t": 75.4,
+   "s": "pop"
+  },
+  {
+   "t": 77.067,
+   "s": "pop"
+  },
+  {
+   "t": 78.5,
+   "s": "pop"
+  },
+  {
+   "t": 78.867,
+   "s": "pop"
+  },
+  {
+   "t": 80.6,
+   "s": "pop"
+  },
+  {
+   "t": 81.167,
+   "s": "pop"
+  },
+  {
+   "t": 84.533,
+   "s": "pop"
+  },
+  {
+   "t": 85.133,
+   "s": "pop"
+  },
+  {
+   "t": 85.733,
+   "s": "pop"
+  },
+  {
+   "t": 86.233,
+   "s": "pop"
+  },
+  {
+   "t": 4.2333,
+   "s": "whoosh"
+  },
+  {
+   "t": 43.7,
+   "s": "whoosh"
+  },
+  {
+   "t": 83.4333,
+   "s": "whoosh"
+  }
+ ]
+}
