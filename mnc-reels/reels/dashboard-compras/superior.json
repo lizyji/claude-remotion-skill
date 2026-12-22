@@ -1835,87 +1835,13 @@
    "id": "T5_extra_visibilidad",
    "tipo": "video",
    "start": 67.7333,
-   "end": 69.1667,
+   "end": 69.0,
    "src": "reels/dashboard-compras/stock/junta.mp4",
    "texto": "*Visibilidad* sobre todo",
    "t": [
     0.033
-   ]
-  },
-  {
-   "id": "T5_extra_almacen",
-   "tipo": "video",
-   "start": 69.1667,
-   "end": 71.1667,
-   "src": "reels/dashboard-compras/stock/almacen.mp4"
-  },
-  {
-   "id": "T5_extra_potencial",
-   "tipo": "video",
-   "start": 71.1667,
-   "end": 73.0,
-   "src": "reels/dashboard-compras/stock/presenta.mp4",
-   "texto": "Dimensiona el *potencial*",
-   "t": [
-    0.2
-   ]
-  },
-  {
-   "id": "T5_extra_ia",
-   "tipo": "ia",
-   "start": 73.0,
-   "end": 74.6667,
-   "t": [
-    0.133,
-    0.667
-   ]
-  },
-  {
-   "id": "T5_extra_tecnologias",
-   "tipo": "video",
-   "start": 74.6667,
-   "end": 76.4667,
-   "src": "reels/dashboard-compras/stock/oficina.mp4",
-   "texto": "Este tipo de *tecnologías*",
-   "t": [
-    0.733
-   ]
-  },
-  {
-   "id": "T5_extra_a-tiempo",
-   "tipo": "reloj",
-   "start": 76.4667,
-   "end": 77.9667,
-   "t": [
-    0.6
-   ]
-  },
-  {
-   "id": "T5_B12_ventaja",
-   "tipo": "ventaja",
-   "start": 77.9667,
-   "end": 79.8,
-   "t": [
-    0.533,
-    0.9
-   ]
-  },
-  {
-   "id": "T5_B12_crear-ventaja",
-   "tipo": "crear",
-   "start": 79.8,
-   "end": 82.3667,
-   "t": [
-    0.1,
-    1.367
-   ]
-  },
-  {
-   "id": "T6_extra_funciono",
-   "tipo": "video",
-   "start": 82.3667,
-   "end": 83.4333,
-   "src": "reels/dashboard-compras/stock/sonrie.mp4"
+   ],
+   "ultimo": true
   },
   {
    "id": "T6_B13_que-area",
@@ -1928,6 +1854,7 @@
     2.3,
     2.8
    ],
+   "primero": true,
    "ultimo": true
   }
  ],
@@ -1937,15 +1864,7 @@
    "s": "pop"
   },
   {
-   "t": 5.4,
-   "s": "pop"
-  },
-  {
    "t": 7.033,
-   "s": "pop"
-  },
-  {
-   "t": 26.634,
    "s": "pop"
   },
   {
@@ -1953,27 +1872,7 @@
    "s": "tick"
   },
   {
-   "t": 28.12,
-   "s": "tick"
-  },
-  {
-   "t": 28.34,
-   "s": "tick"
-  },
-  {
-   "t": 28.56,
-   "s": "tick"
-  },
-  {
-   "t": 29.866,
-   "s": "pop"
-  },
-  {
    "t": 43.85,
-   "s": "pop"
-  },
-  {
-   "t": 45.3,
    "s": "pop"
   },
   {
@@ -1981,23 +1880,11 @@
    "s": "pop"
   },
   {
-   "t": 52.8,
-   "s": "pop"
-  },
-  {
    "t": 53.7,
    "s": "pop"
   },
   {
-   "t": 55.3,
-   "s": "pop"
-  },
-  {
    "t": 56.25,
-   "s": "pop"
-  },
-  {
-   "t": 64.134,
    "s": "pop"
   },
   {
@@ -2009,55 +1896,7 @@
    "s": "pop"
   },
   {
-   "t": 71.367,
-   "s": "pop"
-  },
-  {
-   "t": 73.133,
-   "s": "pop"
-  },
-  {
-   "t": 73.667,
-   "s": "pop"
-  },
-  {
-   "t": 75.4,
-   "s": "pop"
-  },
-  {
-   "t": 77.067,
-   "s": "pop"
-  },
-  {
-   "t": 78.5,
-   "s": "pop"
-  },
-  {
-   "t": 78.867,
-   "s": "pop"
-  },
-  {
-   "t": 79.9,
-   "s": "pop"
-  },
-  {
-   "t": 81.167,
-   "s": "pop"
-  },
-  {
    "t": 84.533,
-   "s": "pop"
-  },
-  {
-   "t": 85.133,
-   "s": "pop"
-  },
-  {
-   "t": 85.733,
-   "s": "pop"
-  },
-  {
-   "t": 86.233,
    "s": "pop"
   },
   {

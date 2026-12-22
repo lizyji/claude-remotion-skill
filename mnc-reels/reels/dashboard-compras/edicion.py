@@ -56,16 +56,9 @@ V = [
  [("T5_B11_erp-a-tablero", "erpvivo", 67.9, 70.6, dict(t=[69.4])),
   ("T5_B11_tiempo-real", "tiemporeal", 70.6, 72.0, dict(t=[71.2])),
   ("T5_B10_tablero", "video", 72.0, 73.0, dict(src="pantalla-tablero2.mp4")),
-  ("T5_extra_visibilidad", "video", 73.0, 74.7, dict(src="stock/junta.mp4", texto="*Visibilidad* sobre todo", t=[73.05])),
-  ("T5_extra_almacen", "video", 74.7, 76.7, dict(src="stock/almacen.mp4")),
-  ("T5_extra_potencial", "video", 76.7, 78.55, dict(src="stock/presenta.mp4", texto="Dimensiona el *potencial*", t=[76.9])),
-  ("T5_extra_ia", "ia", 78.55, 80.2, dict(t=[78.66, 79.2])),
-  ("T5_extra_tecnologias", "video", 80.2, 82.0, dict(src="stock/oficina.mp4", texto="Este tipo de *tecnologías*", t=[80.95])),
-  ("T5_extra_a-tiempo", "reloj", 82.0, 83.5, dict(t=[82.6])),
-  ("T5_B12_ventaja", "ventaja", 83.5, 85.5, dict(t=[84.04, 84.4])),
-  ("T5_B12_crear-ventaja", "crear", 85.5, 88.15, dict(t=[85.6, 86.88])),
-  ("T6_extra_funciono", "video", 88.15, 89.3, dict(src="stock/sonrie.mp4")),
-  ("T6_B13_que-area", "cierre", 89.3, 94, dict(t=[90.4, 91.0, 91.6, 92.1]))],
+  ("T5_extra_visibilidad", "video", 73.0, 74.5271, dict(src="stock/junta.mp4", texto="*Visibilidad* sobre todo", t=[73.05]))],
+ # De 1:09 a la pregunta final: solo Manuel con subtítulos (pedido de Lizy)
+ [("T6_B13_que-area", "cierre", 89.3, 94, dict(t=[90.4, 91.0, 91.6, 92.1]))],
 ]
 panel, sfx = [], []
 for v in V:
@@ -79,6 +72,9 @@ for v in V:
         if tipo == "checklist": sfx += [{"t": round(a_ + 0.3 + j * 0.22, 3), "s": "tick"} for j in range(4)]
         if tipo in ("logo", "comentarios", "equipo"): sfx.append({"t": round(a_ + 0.15, 3), "s": "pop"})
         panel.append(dict(id=id_, tipo=tipo, start=a_, end=b_, **x, **({"primero": True} if k == 0 else {}), **({"ultimo": True} if k == len(v) - 1 else {})))
+# Menos pops: uno por clip como máximo y solo en clips alternados
+porclip = [min((x for x in sfx if c["start"] <= x["t"] < c["end"]), key=lambda x: x["t"], default=None) for c in panel]
+sfx = [x for k, x in enumerate(porclip) if x and (k % 2 == 0 or k == len(panel) - 1)]
 # Whoosh: exactamente 3 en todo el video (gancho, mitad y cierre)
 sfx += [{"t": m(t), "s": "whoosh"} for t in (4.9, 46.6667, 89.3)]
 assert sum(s["s"] == "whoosh" for s in sfx) == 3
