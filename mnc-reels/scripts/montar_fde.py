@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Monta el reel "fde": Manuel sin zoom + panel de 600 px arriba + subtítulos en el pecho + SFX + tarjeta final.
+"""Monta el reel "fde": Manuel sin zoom + panel de 600 px arriba + subtítulos en el pecho + SFX.
+Termina con "Nos vemos" de Manuel, sin panel.
 
-Uso:  python3 scripts/montar_fde.py            (requiere out/fde/panel.mp4 y out/fde/cierre.mp4)
+Uso:  python3 scripts/montar_fde.py            (requiere out/fde/panel.mp4)
       python3 scripts/montar_fde.py --subs     (solo imprime los subtítulos)
 Sin música. Whoosh exactamente 3 veces.
 """
@@ -61,8 +62,7 @@ WHOOSH = [at(49), at(184), at(302)]
 SFX = ([(t - 0.08, "whoosh", 0.32) for t in WHOOSH]
        + [(at(i), "pop", 0.22) for i in (29, 45, 96, 102, 105, 113, 173, 195, 201, 220, 251, 294, 317, 319, 321, 323, 344, 356, 360)]
        + [(at(i), "tick", 0.22) for i in (13, 61, 71, 149, 150, 152, 289)]
-       + [(at(i), "bass", 0.30) for i in (73, 280)]
-       + [(DUR, "pop", 0.25)])
+       + [(at(i), "bass", 0.30) for i in (73, 280)])
 
 
 def lee_wav(p):
@@ -85,7 +85,7 @@ def main():
         for g in G:
             print(f"{at(g[0]):6.2f} ", " ".join(f"*{limpiar(W[i]['w'])}*" if i in CLAVES else limpiar(W[i]["w"]) for i in g))
         return
-    n = round((DUR + 2.0) * SR)
+    n = round(DUR * SR)
     fx = np.zeros(n, np.float32)
     for t, s, v in SFX:
         a = lee_wav(RAIZ / f"public/sfx/{s}.wav") * v
@@ -99,12 +99,10 @@ def main():
     # Borde inferior del panel: fundido corto dentro de los mismos 600 px.
     fc = (f"color=white:s=1080x{PANEL}:r=30,format=gray,geq=lum='if(lt(Y,568),255,255*(599-Y)/31)',trim=end_frame=1,loop=-1:1,setpts=N/30/TB[m];"
           f"[1:v]{BT709}[p0];[p0][m]alphamerge[p];")
-    fc += (f"[0:v]trim=end_frame={nf},setpts=PTS-STARTPTS,fps=30[a];[a][p]overlay=0:0:shortest=1[b];"
-           f"[b]ass={work}/subs.ass:fontsdir={RAIZ}/public/fonts,format=yuv420p,setsar=1[c];"
-           f"[2:v]{BT709},setsar=1,fps=30[d];[c][d]concat=n=2:v=1[v];"
-           f"[0:a]aresample={SR},apad[va];[va][3:a]amix=inputs=2:duration=shortest:normalize=0,alimiter=limit=0.89:level=0[x]")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(RAIZ / "public" / r["manuel"]), "-i", str(out / "panel.mp4"), "-i", str(out / "cierre.mp4"),
-                    "-i", str(work / "sfx.wav"), "-filter_complex", fc, "-map", "[v]", "-map", "[x]", "-r", "30", "-c:v", "libx264", "-crf", "21",
+    fc += (f"[0:v]trim=end_frame={nf},setpts=PTS-STARTPTS,fps=30[a];[a][p]overlay=0:0:shortest=1:enable='lt(n,{round(at(373) * 30)})'[b];"
+           f"[b]ass={work}/subs.ass:fontsdir={RAIZ}/public/fonts,format=yuv420p,setsar=1[v];"
+           f"[0:a]aresample={SR},apad[va];[va][2:a]amix=inputs=2:duration=shortest:normalize=0,alimiter=limit=0.89:level=0[x]")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(RAIZ / "public" / r["manuel"]), "-i", str(out / "panel.mp4"),                     "-i", str(work / "sfx.wav"), "-filter_complex", fc, "-map", "[v]", "-map", "[x]", "-shortest", "-r", "30", "-c:v", "libx264", "-crf", "21",
                     "-preset", "veryfast", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", str(out / "fde_final.mp4")], check=True)
 
 

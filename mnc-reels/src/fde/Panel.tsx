@@ -485,7 +485,7 @@ export const CLIPS: Clip[] = [
   { id: "T4_B11_fde", t: at(275), el: <FDE /> },
   { id: "T5_B12a_sueldo", t: at(283), el: <Sueldo /> },
   { id: "T5_B12b_vacante_real", t: at(293) - 0.1, el: <Vacante /> },
-  { id: "T6_B13a_duenos", t: at(302), el: <><Vid v="112" /><Tag t={at(306)}>Quieren implementar IA</Tag></> },
+  { id: "T6_B13a_duenos", t: at(302), el: <><Vid v="137" /><Tag t={at(306)}>Quieren implementar IA</Tag></> },
   { id: "T6_B13b_potencial", t: at(310), el: <Lampara /> },
   { id: "T6_B13c_titulares", t: at(319), el: <Titulares /> },
   { id: "T6_B13d_ya_contratan", t: at(331) - 0.1, el: <Logos /> },
@@ -506,14 +506,5 @@ export const Panel: React.FC = () => (
         </Sequence>
       );
     })}
-  </AbsoluteFill>
-);
-
-// Tarjeta final a pantalla completa (entra cuando Manuel ya terminó de hablar).
-export const Cierre: React.FC = () => (
-  <AbsoluteFill style={{ background: C.verde, alignItems: "center", justifyContent: "center", textAlign: "center" }}>
-    <Pop t={0} golpe><T s={150}>¿Qué opinas?</T></Pop>
-    <div style={{ margin: "60px 0" }}><Share s={340} t={0.2} /></div>
-    <Pop t={0.35}><T s={104} c={C.naranja}>Compártelo</T><T s={64} style={{ marginTop: 14 }}>con quien debería saberlo</T></Pop>
   </AbsoluteFill>
 );

@@ -8,7 +8,7 @@ import json, re
 r = json.load(open("reels/fde/reel.json")); W = r["palabras"]
 C = [(m[1], 0 if m[2] == "0" else W[int(m[3])]["start"] - (0.1 if m[4] else 0))
      for m in re.finditer(r'\{ id: "([^"]+)", t: (0|at\((\d+)\)( - 0\.1)?),', open("src/fde/Panel.tsx").read())]
-C.append(("fin", r["duracion"]))
+C.append(("fin", W[373]["start"]))  # "Nos vemos" va sin b-roll
 for (n, a), (_, b) in zip(C, C[1:]):
     a, b = round(a * 30), round(b * 30)
     print(n, f"{a/30:.4f}", f"{(b-a)/30:.4f}")
