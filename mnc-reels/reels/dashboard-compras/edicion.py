@@ -63,7 +63,7 @@ V = [
   ("T5_extra_tecnologias", "video", 80.2, 82.0, dict(src="stock/oficina.mp4", texto="Este tipo de *tecnologías*", t=[80.95])),
   ("T5_extra_a-tiempo", "reloj", 82.0, 83.5, dict(t=[82.6])),
   ("T5_B12_ventaja", "ventaja", 83.5, 85.5, dict(t=[84.04, 84.4])),
-  ("T5_B12_crear-ventaja", "crear", 85.5, 88.15, dict(t=[86.3, 86.88])),
+  ("T5_B12_crear-ventaja", "crear", 85.5, 88.15, dict(t=[85.6, 86.88])),
   ("T6_extra_funciono", "video", 88.15, 89.3, dict(src="stock/sonrie.mp4")),
   ("T6_B13_que-area", "cierre", 89.3, 94, dict(t=[90.4, 91.0, 91.6, 92.1]))],
 ]

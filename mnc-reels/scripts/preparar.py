@@ -113,8 +113,9 @@ def main():
     asel = "+".join(f"gte(t,{s:.5f})*lt(t,{e:.5f})" for s, e in quedan)
     vf = f"fps={FPS},select='{sel}',setpts=N/{FPS}/TB,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1"
     af = f"asetnsamples=n=64,aselect='{asel}',asetpts=N/SR/TB,aresample=48000"
-    tmp = work / "recortado.mkv"
-    sh(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-vf", vf, "-af", af, "-c:v", "libx264", "-crf", "14", "-preset", "veryfast", "-g", "30", "-c:a", "pcm_s16le", str(tmp)])
+    # .mov y no .mkv: Matroska redondea a milisegundos y Remotion toma el cuadro anterior en 1 de cada 3
+    tmp = work / "recortado.mov"
+    sh(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-vf", vf, "-af", af, "-c:v", "libx264", "-crf", "14", "-preset", "veryfast", "-g", "30", "-video_track_timescale", "30000", "-c:a", "pcm_s16le", str(tmp)])
 
     # 2) loudnorm dos pasadas → −14 LUFS
     medir = sh(["ffmpeg", "-v", "info", "-i", str(tmp), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"]).stderr
@@ -123,7 +124,7 @@ def main():
           f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     salida = RAIZ / "public" / "reels" / a.slug / "manuel.mp4"
     salida.parent.mkdir(parents=True, exist_ok=True)
-    sh(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-c:v", "copy", "-af", ln + ",aresample=48000", "-c:a", "aac", "-b:a", "256k", str(salida)])
+    sh(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-c:v", "copy", "-video_track_timescale", "30000", "-af", ln + ",aresample=48000", "-c:a", "aac", "-b:a", "256k", str(salida)])
 
     dur = duracion(salida)
     reel_p = RAIZ / "reels" / a.slug / "reel.json"
