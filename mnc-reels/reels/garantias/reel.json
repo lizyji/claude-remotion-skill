@@ -1,6 +1,6 @@
 {
  "slug": "garantias",
- "duracion": 110.633,
+ "duracion": 108.6333,
  "finVideo": 108.6333,
  "manuel": "reels/garantias/manuel.mp4",
  "tomas": [
@@ -37,17 +37,20 @@
   {
    "start": 91.8333,
    "end": 95.4333,
-   "baja": 24
+   "baja": 0,
+   "limpia": true
   },
   {
    "start": 95.4333,
    "end": 107.5667,
-   "baja": 76
+   "baja": 0,
+   "limpia": true
   },
   {
    "start": 107.5667,
    "end": 108.6333,
-   "baja": 48
+   "baja": 0,
+   "limpia": true
   }
  ],
  "escenas": [
@@ -92,29 +95,10 @@
    "end": 14.6
   },
   {
-   "id": "T1_B3b_negocio",
-   "tipo": "stock",
-   "start": 14.6,
-   "end": 16.6333,
-   "src": "reels/garantias/stock/almacen.mp4",
-   "desde": 1,
-   "y": 20,
-   "texto": "Para tu negocio o trabajo"
-  },
-  {
    "id": "T1_B3c_paso-a-paso",
    "tipo": "pasos",
    "start": 16.6333,
    "end": 18.2333
-  },
-  {
-   "id": "T2_B4a_captura",
-   "tipo": "stock",
-   "start": 18.2333,
-   "end": 19.6,
-   "src": "reels/garantias/stock/teclado.mp4",
-   "desde": 1,
-   "y": 55
   },
   {
    "id": "T2_B4b_dos-excel",
@@ -165,74 +149,6 @@
    "tipo": "actualiza",
    "start": 89.6,
    "end": 91.8333
-  },
-  {
-   "id": "T6_B12a_operacion",
-   "tipo": "stock",
-   "start": 91.8333,
-   "end": 93.1,
-   "src": "reels/garantias/stock/fabrica.mp4",
-   "desde": 1,
-   "y": 50
-  },
-  {
-   "id": "T6_B12b_automatica",
-   "tipo": "switch",
-   "start": 93.1,
-   "end": 95.2,
-   "hitos": [
-    0.633
-   ]
-  },
-  {
-   "id": "T6_B12c_erp",
-   "tipo": "erp",
-   "start": 95.2,
-   "end": 98.9333,
-   "hitos": [
-    0.9,
-    2.6
-   ]
-  },
-  {
-   "id": "T6_B12d_automatizaciones",
-   "tipo": "stock",
-   "start": 98.9333,
-   "end": 100.1333,
-   "src": "reels/garantias/stock/resultados.mp4",
-   "desde": 1.5,
-   "y": 22
-  },
-  {
-   "id": "T6_B12e_tiempo-real",
-   "tipo": "vivo",
-   "start": 100.1333,
-   "end": 101.8333,
-   "hitos": [
-    0.867
-   ]
-  },
-  {
-   "id": "T6_B13a_equipo",
-   "tipo": "stock",
-   "start": 101.8333,
-   "end": 103.1333,
-   "src": "reels/garantias/stock/equipo.mp4",
-   "desde": 1,
-   "y": 25
-  },
-  {
-   "id": "T6_B13b_pregunta",
-   "tipo": "pregunta",
-   "start": 103.1333,
-   "end": 105.7667
-  },
-  {
-   "id": "T6_B13c_claude",
-   "tipo": "claude",
-   "start": 105.7667,
-   "end": 108.6333,
-   "src": "reels/garantias/claude.svg"
   }
  ],
  "sfx": [
@@ -322,44 +238,14 @@
    "v": 0.16
   },
   {
+   "t": 89.6,
+   "s": "whoosh",
+   "v": 0.32
+  },
+  {
    "t": 90.3,
    "s": "pop",
    "v": 0.16
-  },
-  {
-   "t": 93.733,
-   "s": "click",
-   "v": 0.35
-  },
-  {
-   "t": 96.1,
-   "s": "pop",
-   "v": 0.16
-  },
-  {
-   "t": 97.8,
-   "s": "pop",
-   "v": 0.16
-  },
-  {
-   "t": 101.0,
-   "s": "pop",
-   "v": 0.16
-  },
-  {
-   "t": 103.353,
-   "s": "pop",
-   "v": 0.16
-  },
-  {
-   "t": 105.817,
-   "s": "pop",
-   "v": 0.16
-  },
-  {
-   "t": 108.583,
-   "s": "whoosh",
-   "v": 0.32
   }
  ],
  "subs": [

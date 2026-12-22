@@ -103,19 +103,22 @@ for g in E:
         if h:
             e["hitos"] = [round(m(v) - m(a), 3) for v in h]
         esc.append(e)
+# Pedido de Lizy: fuera los B-rolls del 0:14 y 0:18, y nada de gráficos desde 1:32 (toma 6): solo Manuel y subtítulos
+FUERA = {"T1_B3b_negocio", "T2_B4a_captura"}
+LIMPIO = 92.4333  # tiempo en bruto; 1:32 en el video final
+esc = [e for e in esc if e["id"] not in FUERA and e["start"] < m(LIMPIO)]
 fin = m(NF / 30)
 by = {e["id"]: e for e in esc}
 at = lambda i, d=0.0: round(by[i]["start"] + d, 3)
 # Solo 3 whoosh en todo el video; lo demás, efectos cortos y suaves
-sfx = [{"t": at("T1_B1a_tablero-equipo"), "s": "whoosh", "v": 0.32}, {"t": at("T3_B7a_lotes"), "s": "whoosh", "v": 0.32}, {"t": round(fin - 0.05, 3), "s": "whoosh", "v": 0.32}]
+sfx = [{"t": at("T1_B1a_tablero-equipo"), "s": "whoosh", "v": 0.32}, {"t": at("T3_B7a_lotes"), "s": "whoosh", "v": 0.32}, {"t": at("T5_B11_se-actualiza"), "s": "whoosh", "v": 0.32}]
 P = lambda i, *ds, s="pop", v=0.16: sfx.extend({"t": at(i, d), "s": s, "v": v} for d in ds)
 P("T1_B2a_200-reclamos", 0.72, s="tick", v=0.3); P("T1_B2b_misma-falla", by["T1_B2b_misma-falla"]["hitos"][0]); P("T1_B3a_proveedor", by["T1_B3a_proveedor"]["hitos"][0])
 P("T1_B1b_sin-programar", 0.35); P("T1_B3c_paso-a-paso", 0.12, 0.34, 0.56, s="tick", v=0.25); P("T2_B4b_dos-excel", 0.05, 0.35)
 P("T2_B5a_columnas", 0.12, 0.38, 0.64, 0.9, s="tick", v=0.22); P("T2_B5b_descargar", 0.9); P("T3_B7c_relacion", 0.78)
-P("T5_B11_se-actualiza", 0.7); P("T6_B12b_automatica", by["T6_B12b_automatica"]["hitos"][0], s="click", v=0.35)
-P("T6_B12c_erp", *by["T6_B12c_erp"]["hitos"]); P("T6_B12e_tiempo-real", by["T6_B12e_tiempo-real"]["hitos"][0]); P("T6_B13b_pregunta", 0.22); P("T6_B13c_claude", 0.05)
-out = {"slug": "garantias", "duracion": round(fin + 2.0, 3), "finVideo": fin, "manuel": "reels/garantias/manuel.mp4",
-       "tomas": [{"start": m(a), "end": m(b), "baja": d} for a, b, d in TOMAS], "escenas": esc, "sfx": sorted(sfx, key=lambda s: s["t"]), "subs": subs}
+P("T5_B11_se-actualiza", 0.7)
+out = {"slug": "garantias", "duracion": fin, "finVideo": fin, "manuel": "reels/garantias/manuel.mp4",
+       "tomas": [{"start": m(a), "end": m(b), **({"baja": 0, "limpia": True} if a >= LIMPIO else {"baja": d})} for a, b, d in TOMAS], "escenas": esc, "sfx": sorted(sfx, key=lambda s: s["t"]), "subs": subs}
 (R / "reel.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 print("fin", fin, "dur", out["duracion"], "cortes", [(round(a, 2), round(b, 2)) for a, b in cor], "whoosh", sum(s["s"] == "whoosh" for s in sfx))
 for e in esc: print(e["id"], e["start"], round(e["end"] - e["start"], 2), e.get("hitos", ""))
