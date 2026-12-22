@@ -1,0 +1,2450 @@
+{
+ "slug": "garantias",
+ "duracion": 110.633,
+ "finVideo": 108.6333,
+ "manuel": "reels/garantias/manuel.mp4",
+ "tomas": [
+  {
+   "start": 5.3,
+   "end": 12.7,
+   "baja": 0
+  },
+  {
+   "start": 12.7,
+   "end": 18.2333,
+   "baja": 44
+  },
+  {
+   "start": 18.2333,
+   "end": 21.2,
+   "baja": 36
+  },
+  {
+   "start": 33.0,
+   "end": 37.3,
+   "baja": 54
+  },
+  {
+   "start": 56.6,
+   "end": 62.0667,
+   "baja": 0
+  },
+  {
+   "start": 89.6,
+   "end": 91.8333,
+   "baja": 8
+  },
+  {
+   "start": 91.8333,
+   "end": 95.4333,
+   "baja": 24
+  },
+  {
+   "start": 95.4333,
+   "end": 107.5667,
+   "baja": 76
+  },
+  {
+   "start": 107.5667,
+   "end": 108.6333,
+   "baja": 48
+  }
+ ],
+ "escenas": [
+  {
+   "id": "T1_B1a_tablero-equipo",
+   "tipo": "stock",
+   "start": 5.3,
+   "end": 6.7,
+   "src": "reels/garantias/stock/junta.mp4",
+   "desde": 1.6,
+   "y": 18,
+   "texto": "Tablero de garantías"
+  },
+  {
+   "id": "T1_B2a_200-reclamos",
+   "tipo": "reclamos200",
+   "start": 6.7,
+   "end": 8.6
+  },
+  {
+   "id": "T1_B2b_misma-falla",
+   "tipo": "pastel",
+   "start": 8.6,
+   "end": 10.6667,
+   "hitos": [
+    1.367
+   ]
+  },
+  {
+   "id": "T1_B3a_proveedor",
+   "tipo": "proveedor",
+   "start": 10.6667,
+   "end": 12.7,
+   "hitos": [
+    1.067
+   ]
+  },
+  {
+   "id": "T1_B1b_sin-programar",
+   "tipo": "sinprogramar",
+   "start": 12.7,
+   "end": 14.6
+  },
+  {
+   "id": "T1_B3b_negocio",
+   "tipo": "stock",
+   "start": 14.6,
+   "end": 16.6333,
+   "src": "reels/garantias/stock/almacen.mp4",
+   "desde": 1,
+   "y": 20,
+   "texto": "Para tu negocio o trabajo"
+  },
+  {
+   "id": "T1_B3c_paso-a-paso",
+   "tipo": "pasos",
+   "start": 16.6333,
+   "end": 18.2333
+  },
+  {
+   "id": "T2_B4a_captura",
+   "tipo": "stock",
+   "start": 18.2333,
+   "end": 19.6,
+   "src": "reels/garantias/stock/teclado.mp4",
+   "desde": 1,
+   "y": 55
+  },
+  {
+   "id": "T2_B4b_dos-excel",
+   "tipo": "dosexcel",
+   "start": 19.6,
+   "end": 21.2
+  },
+  {
+   "id": "T2_B5a_columnas",
+   "tipo": "columnas",
+   "start": 33.0,
+   "end": 34.9
+  },
+  {
+   "id": "T2_B5b_descargar",
+   "tipo": "sistema",
+   "start": 34.9,
+   "end": 37.3
+  },
+  {
+   "id": "T3_B7a_lotes",
+   "tipo": "stock",
+   "start": 56.6,
+   "end": 58.4,
+   "src": "reels/garantias/stock/montacargas.mp4",
+   "desde": 1,
+   "y": 45,
+   "texto": "¿Qué lote falla más?"
+  },
+  {
+   "id": "T3_B7b_proveedores",
+   "tipo": "stock",
+   "start": 58.4,
+   "end": 60.0,
+   "src": "reels/garantias/stock/bodega.mp4",
+   "desde": 2,
+   "y": 40,
+   "texto": "¿Qué proveedor lo surte?"
+  },
+  {
+   "id": "T3_B7c_relacion",
+   "tipo": "relacion",
+   "start": 60.0,
+   "end": 62.0667
+  },
+  {
+   "id": "T5_B11_se-actualiza",
+   "tipo": "actualiza",
+   "start": 89.6,
+   "end": 91.8333
+  },
+  {
+   "id": "T6_B12a_operacion",
+   "tipo": "stock",
+   "start": 91.8333,
+   "end": 93.1,
+   "src": "reels/garantias/stock/fabrica.mp4",
+   "desde": 1,
+   "y": 50
+  },
+  {
+   "id": "T6_B12b_automatica",
+   "tipo": "switch",
+   "start": 93.1,
+   "end": 95.2,
+   "hitos": [
+    0.633
+   ]
+  },
+  {
+   "id": "T6_B12c_erp",
+   "tipo": "erp",
+   "start": 95.2,
+   "end": 98.9333,
+   "hitos": [
+    0.9,
+    2.6
+   ]
+  },
+  {
+   "id": "T6_B12d_automatizaciones",
+   "tipo": "stock",
+   "start": 98.9333,
+   "end": 100.1333,
+   "src": "reels/garantias/stock/resultados.mp4",
+   "desde": 1.5,
+   "y": 22
+  },
+  {
+   "id": "T6_B12e_tiempo-real",
+   "tipo": "vivo",
+   "start": 100.1333,
+   "end": 101.8333,
+   "hitos": [
+    0.867
+   ]
+  },
+  {
+   "id": "T6_B13a_equipo",
+   "tipo": "stock",
+   "start": 101.8333,
+   "end": 103.1333,
+   "src": "reels/garantias/stock/equipo.mp4",
+   "desde": 1,
+   "y": 25
+  },
+  {
+   "id": "T6_B13b_pregunta",
+   "tipo": "pregunta",
+   "start": 103.1333,
+   "end": 105.7667
+  },
+  {
+   "id": "T6_B13c_claude",
+   "tipo": "claude",
+   "start": 105.7667,
+   "end": 108.6333,
+   "src": "reels/garantias/claude.svg"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 5.3,
+   "s": "whoosh",
+   "v": 0.32
+  },
+  {
+   "t": 7.42,
+   "s": "tick",
+   "v": 0.3
+  },
+  {
+   "t": 9.967,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 11.734,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 13.05,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 16.753,
+   "s": "tick",
+   "v": 0.25
+  },
+  {
+   "t": 16.973,
+   "s": "tick",
+   "v": 0.25
+  },
+  {
+   "t": 17.193,
+   "s": "tick",
+   "v": 0.25
+  },
+  {
+   "t": 19.65,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 19.95,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 33.12,
+   "s": "tick",
+   "v": 0.22
+  },
+  {
+   "t": 33.38,
+   "s": "tick",
+   "v": 0.22
+  },
+  {
+   "t": 33.64,
+   "s": "tick",
+   "v": 0.22
+  },
+  {
+   "t": 33.9,
+   "s": "tick",
+   "v": 0.22
+  },
+  {
+   "t": 35.8,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 56.6,
+   "s": "whoosh",
+   "v": 0.32
+  },
+  {
+   "t": 60.78,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 90.3,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 93.733,
+   "s": "click",
+   "v": 0.35
+  },
+  {
+   "t": 96.1,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 97.8,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 101.0,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 103.353,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 105.817,
+   "s": "pop",
+   "v": 0.16
+  },
+  {
+   "t": 108.583,
+   "s": "whoosh",
+   "v": 0.32
+  }
+ ],
+ "subs": [
+  {
+   "start": 0.3,
+   "words": [
+    {
+     "w": "¿Cómo"
+    },
+    {
+     "w": "crear"
+    }
+   ],
+   "end": 1.0667
+  },
+  {
+   "start": 1.0667,
+   "words": [
+    {
+     "w": "un"
+    },
+    {
+     "w": "dashboard",
+     "key": true
+    }
+   ],
+   "end": 1.5667
+  },
+  {
+   "start": 1.5667,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "garantías",
+     "key": true
+    }
+   ],
+   "end": 2.3667
+  },
+  {
+   "start": 2.3667,
+   "words": [
+    {
+     "w": "con"
+    },
+    {
+     "w": "inteligencia",
+     "key": true
+    }
+   ],
+   "end": 3.1333
+  },
+  {
+   "start": 3.1333,
+   "words": [
+    {
+     "w": "artificial"
+    }
+   ],
+   "end": 3.4333
+  },
+  {
+   "start": 3.4333,
+   "words": [
+    {
+     "w": "sin"
+    },
+    {
+     "w": "necesidad"
+    }
+   ],
+   "end": 4.2667
+  },
+  {
+   "start": 4.2667,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "saber"
+    },
+    {
+     "w": "programación?",
+     "key": true
+    }
+   ],
+   "end": 5.3333
+  },
+  {
+   "start": 5.3333,
+   "words": [
+    {
+     "w": "Con"
+    },
+    {
+     "w": "este"
+    },
+    {
+     "w": "tablero",
+     "key": true
+    }
+   ],
+   "end": 6.0333
+  },
+  {
+   "start": 6.0333,
+   "words": [
+    {
+     "w": "rápidamente"
+    },
+    {
+     "w": "leímos"
+    }
+   ],
+   "end": 6.9
+  },
+  {
+   "start": 6.9,
+   "words": [
+    {
+     "w": "200",
+     "key": true
+    },
+    {
+     "w": "reclamos"
+    }
+   ],
+   "end": 7.6333
+  },
+  {
+   "start": 7.6333,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "garantía"
+    }
+   ],
+   "end": 8.1667
+  },
+  {
+   "start": 8.1667,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "encontramos"
+    }
+   ],
+   "end": 8.5333
+  },
+  {
+   "start": 8.5333,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "casi"
+    },
+    {
+     "w": "la",
+     "key": true
+    },
+    {
+     "w": "mitad",
+     "key": true
+    }
+   ],
+   "end": 9.5667
+  },
+  {
+   "start": 9.5667,
+   "words": [
+    {
+     "w": "son"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "la"
+    },
+    {
+     "w": "misma",
+     "key": true
+    },
+    {
+     "w": "falla",
+     "key": true
+    }
+   ],
+   "end": 10.5333
+  },
+  {
+   "start": 10.5333,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "casi",
+     "key": true
+    },
+    {
+     "w": "todos",
+     "key": true
+    }
+   ],
+   "end": 11.2667
+  },
+  {
+   "start": 11.2667,
+   "words": [
+    {
+     "w": "vienen"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "un"
+    },
+    {
+     "w": "solo"
+    }
+   ],
+   "end": 11.9333
+  },
+  {
+   "start": 11.9333,
+   "words": [
+    {
+     "w": "proveedor",
+     "key": true
+    }
+   ],
+   "end": 12.9333
+  },
+  {
+   "start": 12.9333,
+   "words": [
+    {
+     "w": "Así"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "no"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "vayas"
+    }
+   ],
+   "end": 13.9333
+  },
+  {
+   "start": 13.9333,
+   "words": [
+    {
+     "w": "a"
+    },
+    {
+     "w": "perder"
+    },
+    {
+     "w": "el"
+    },
+    {
+     "w": "video",
+     "key": true
+    }
+   ],
+   "end": 14.4667
+  },
+  {
+   "start": 14.4667,
+   "words": [
+    {
+     "w": "porque"
+    },
+    {
+     "w": "esto"
+    }
+   ],
+   "end": 14.8667
+  },
+  {
+   "start": 14.8667,
+   "words": [
+    {
+     "w": "puede"
+    },
+    {
+     "w": "funcionarte",
+     "key": true
+    }
+   ],
+   "end": 15.3667
+  },
+  {
+   "start": 15.3667,
+   "words": [
+    {
+     "w": "para"
+    },
+    {
+     "w": "tu"
+    },
+    {
+     "w": "negocio",
+     "key": true
+    }
+   ],
+   "end": 16.0667
+  },
+  {
+   "start": 16.0667,
+   "words": [
+    {
+     "w": "o"
+    },
+    {
+     "w": "trabajo",
+     "key": true
+    }
+   ],
+   "end": 16.6667
+  },
+  {
+   "start": 16.6667,
+   "words": [
+    {
+     "w": "Aquí"
+    },
+    {
+     "w": "va"
+    }
+   ],
+   "end": 17.0667
+  },
+  {
+   "start": 17.0667,
+   "words": [
+    {
+     "w": "el"
+    },
+    {
+     "w": "paso",
+     "key": true
+    },
+    {
+     "w": "a",
+     "key": true
+    },
+    {
+     "w": "paso",
+     "key": true
+    }
+   ],
+   "end": 18.0667
+  },
+  {
+   "start": 18.0667,
+   "words": [
+    {
+     "w": "Para"
+    },
+    {
+     "w": "hacer"
+    },
+    {
+     "w": "esto"
+    }
+   ],
+   "end": 18.8333
+  },
+  {
+   "start": 18.8333,
+   "words": [
+    {
+     "w": "lo"
+    },
+    {
+     "w": "primero",
+     "key": true
+    }
+   ],
+   "end": 19.2
+  },
+  {
+   "start": 19.2,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "necesitamos"
+    }
+   ],
+   "end": 19.6667
+  },
+  {
+   "start": 19.6667,
+   "words": [
+    {
+     "w": "son"
+    },
+    {
+     "w": "dos",
+     "key": true
+    },
+    {
+     "w": "Exceles",
+     "key": true
+    }
+   ],
+   "end": 20.7333
+  },
+  {
+   "start": 21.4667,
+   "words": [
+    {
+     "w": "El"
+    },
+    {
+     "w": "primero",
+     "key": true
+    },
+    {
+     "w": "es"
+    }
+   ],
+   "end": 22.3667
+  },
+  {
+   "start": 22.3667,
+   "words": [
+    {
+     "w": "tener"
+    },
+    {
+     "w": "tu"
+    },
+    {
+     "w": "base",
+     "key": true
+    },
+    {
+     "w": "de",
+     "key": true
+    },
+    {
+     "w": "datos",
+     "key": true
+    }
+   ],
+   "end": 23.2667
+  },
+  {
+   "start": 23.2667,
+   "words": [
+    {
+     "w": "puede"
+    },
+    {
+     "w": "ser"
+    },
+    {
+     "w": "en"
+    },
+    {
+     "w": "Excel",
+     "key": true
+    }
+   ],
+   "end": 24.0667
+  },
+  {
+   "start": 24.0667,
+   "words": [
+    {
+     "w": "o"
+    },
+    {
+     "w": "bajarlo"
+    },
+    {
+     "w": "del"
+    },
+    {
+     "w": "ERP",
+     "key": true
+    }
+   ],
+   "end": 25.0
+  },
+  {
+   "start": 25.0,
+   "words": [
+    {
+     "w": "con"
+    },
+    {
+     "w": "toda"
+    },
+    {
+     "w": "la"
+    },
+    {
+     "w": "parte"
+    }
+   ],
+   "end": 25.9333
+  },
+  {
+   "start": 25.9333,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "garantías",
+     "key": true
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "tienes"
+    }
+   ],
+   "end": 26.8667
+  },
+  {
+   "start": 26.8667,
+   "words": [
+    {
+     "w": "Desde"
+    },
+    {
+     "w": "cuándo",
+     "key": true
+    },
+    {
+     "w": "se"
+    },
+    {
+     "w": "creó"
+    }
+   ],
+   "end": 27.8333
+  },
+  {
+   "start": 27.8333,
+   "words": [
+    {
+     "w": "la"
+    },
+    {
+     "w": "garantía"
+    }
+   ],
+   "end": 28.8333
+  },
+  {
+   "start": 28.8333,
+   "words": [
+    {
+     "w": "el"
+    },
+    {
+     "w": "modelo",
+     "key": true
+    }
+   ],
+   "end": 30.0
+  },
+  {
+   "start": 30.0,
+   "words": [
+    {
+     "w": "qué"
+    },
+    {
+     "w": "fue"
+    },
+    {
+     "w": "lo"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "dijo"
+    }
+   ],
+   "end": 30.8333
+  },
+  {
+   "start": 30.8333,
+   "words": [
+    {
+     "w": "exactamente"
+    },
+    {
+     "w": "el"
+    },
+    {
+     "w": "cliente",
+     "key": true
+    }
+   ],
+   "end": 32.0
+  },
+  {
+   "start": 32.0,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "el"
+    },
+    {
+     "w": "estatus",
+     "key": true
+    }
+   ],
+   "end": 33.0333
+  },
+  {
+   "start": 33.0333,
+   "words": [
+    {
+     "w": "Y"
+    },
+    {
+     "w": "seguramente"
+    }
+   ],
+   "end": 33.8667
+  },
+  {
+   "start": 33.8667,
+   "words": [
+    {
+     "w": "esta"
+    },
+    {
+     "w": "información",
+     "key": true
+    }
+   ],
+   "end": 34.2333
+  },
+  {
+   "start": 34.2333,
+   "words": [
+    {
+     "w": "ya"
+    },
+    {
+     "w": "la"
+    },
+    {
+     "w": "tienes"
+    },
+    {
+     "w": "en"
+    },
+    {
+     "w": "Excel",
+     "key": true
+    }
+   ],
+   "end": 35.0667
+  },
+  {
+   "start": 35.0667,
+   "words": [
+    {
+     "w": "o"
+    },
+    {
+     "w": "en"
+    },
+    {
+     "w": "algún"
+    },
+    {
+     "w": "sistema",
+     "key": true
+    }
+   ],
+   "end": 35.8667
+  },
+  {
+   "start": 35.8667,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "la"
+    },
+    {
+     "w": "puedes"
+    },
+    {
+     "w": "descargar",
+     "key": true
+    }
+   ],
+   "end": 37.3667
+  },
+  {
+   "start": 37.3667,
+   "words": [
+    {
+     "w": "Lo"
+    },
+    {
+     "w": "siguiente"
+    }
+   ],
+   "end": 38.1
+  },
+  {
+   "start": 38.1,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "tenemos"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "tener"
+    }
+   ],
+   "end": 39.0333
+  },
+  {
+   "start": 39.0333,
+   "words": [
+    {
+     "w": "es"
+    },
+    {
+     "w": "los"
+    },
+    {
+     "w": "Exceles",
+     "key": true
+    }
+   ],
+   "end": 40.5
+  },
+  {
+   "start": 40.5,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "tus"
+    },
+    {
+     "w": "lotes",
+     "key": true
+    }
+   ],
+   "end": 41.0667
+  },
+  {
+   "start": 41.0667,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "fabricación"
+    }
+   ],
+   "end": 41.7333
+  },
+  {
+   "start": 41.7333,
+   "words": [
+    {
+     "w": "o"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "tus"
+    },
+    {
+     "w": "entradas",
+     "key": true
+    }
+   ],
+   "end": 42.4667
+  },
+  {
+   "start": 42.4667,
+   "words": [
+    {
+     "w": "al"
+    },
+    {
+     "w": "inventario",
+     "key": true
+    }
+   ],
+   "end": 42.9333
+  },
+  {
+   "start": 42.9333,
+   "words": [
+    {
+     "w": "en"
+    },
+    {
+     "w": "caso"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "sea"
+    }
+   ],
+   "end": 43.5333
+  },
+  {
+   "start": 43.5333,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "distribución",
+     "key": true
+    }
+   ],
+   "end": 44.3333
+  },
+  {
+   "start": 44.3333,
+   "words": [
+    {
+     "w": "En"
+    },
+    {
+     "w": "este"
+    },
+    {
+     "w": "ejemplo"
+    }
+   ],
+   "end": 45.1667
+  },
+  {
+   "start": 45.1667,
+   "words": [
+    {
+     "w": "podemos"
+    },
+    {
+     "w": "relacionar",
+     "key": true
+    }
+   ],
+   "end": 46.1
+  },
+  {
+   "start": 46.1,
+   "words": [
+    {
+     "w": "por"
+    },
+    {
+     "w": "el"
+    },
+    {
+     "w": "lote",
+     "key": true
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "fabricación"
+    }
+   ],
+   "end": 47.2333
+  },
+  {
+   "start": 47.2333,
+   "words": [
+    {
+     "w": "Este"
+    },
+    {
+     "w": "es"
+    },
+    {
+     "w": "el"
+    },
+    {
+     "w": "Excel",
+     "key": true
+    }
+   ],
+   "end": 48.0
+  },
+  {
+   "start": 48.0,
+   "words": [
+    {
+     "w": "donde"
+    },
+    {
+     "w": "están"
+    }
+   ],
+   "end": 48.5667
+  },
+  {
+   "start": 48.5667,
+   "words": [
+    {
+     "w": "los"
+    },
+    {
+     "w": "reclamos",
+     "key": true
+    }
+   ],
+   "end": 49.1333
+  },
+  {
+   "start": 49.1333,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "aquí"
+    },
+    {
+     "w": "está"
+    },
+    {
+     "w": "el"
+    },
+    {
+     "w": "lote",
+     "key": true
+    }
+   ],
+   "end": 50.2667
+  },
+  {
+   "start": 50.2667,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "fabricación"
+    }
+   ],
+   "end": 50.8667
+  },
+  {
+   "start": 50.8667,
+   "words": [
+    {
+     "w": "del"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "provino"
+    }
+   ],
+   "end": 51.5
+  },
+  {
+   "start": 51.5,
+   "words": [
+    {
+     "w": "el"
+    },
+    {
+     "w": "producto",
+     "key": true
+    }
+   ],
+   "end": 51.9
+  },
+  {
+   "start": 51.9,
+   "words": [
+    {
+     "w": "donde"
+    },
+    {
+     "w": "hay"
+    },
+    {
+     "w": "el"
+    },
+    {
+     "w": "reclamo",
+     "key": true
+    }
+   ],
+   "end": 53.1333
+  },
+  {
+   "start": 53.1333,
+   "words": [
+    {
+     "w": "Entonces"
+    },
+    {
+     "w": "con"
+    },
+    {
+     "w": "esta"
+    }
+   ],
+   "end": 53.9333
+  },
+  {
+   "start": 53.9333,
+   "words": [
+    {
+     "w": "información",
+     "key": true
+    }
+   ],
+   "end": 54.2333
+  },
+  {
+   "start": 54.2333,
+   "words": [
+    {
+     "w": "vamos"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "poder"
+    },
+    {
+     "w": "saber"
+    }
+   ],
+   "end": 55.2333
+  },
+  {
+   "start": 55.2333,
+   "words": [
+    {
+     "w": "exactamente",
+     "key": true
+    }
+   ],
+   "end": 56.0333
+  },
+  {
+   "start": 56.6,
+   "words": [
+    {
+     "w": "qué"
+    },
+    {
+     "w": "lotes",
+     "key": true
+    },
+    {
+     "w": "son"
+    }
+   ],
+   "end": 57.3333
+  },
+  {
+   "start": 57.3333,
+   "words": [
+    {
+     "w": "los"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "más",
+     "key": true
+    },
+    {
+     "w": "reclamos",
+     "key": true
+    }
+   ],
+   "end": 58.0667
+  },
+  {
+   "start": 58.0667,
+   "words": [
+    {
+     "w": "tienen"
+    }
+   ],
+   "end": 58.3667
+  },
+  {
+   "start": 58.3667,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "qué"
+    },
+    {
+     "w": "proveedores",
+     "key": true
+    }
+   ],
+   "end": 59.7333
+  },
+  {
+   "start": 59.7333,
+   "words": [
+    {
+     "w": "son"
+    },
+    {
+     "w": "los"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "surten"
+    }
+   ],
+   "end": 60.5667
+  },
+  {
+   "start": 60.5667,
+   "words": [
+    {
+     "w": "los"
+    },
+    {
+     "w": "productos",
+     "key": true
+    }
+   ],
+   "end": 61.0333
+  },
+  {
+   "start": 61.0333,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "ese"
+    },
+    {
+     "w": "lote",
+     "key": true
+    }
+   ],
+   "end": 62.1
+  },
+  {
+   "start": 62.1,
+   "words": [
+    {
+     "w": "Que"
+    },
+    {
+     "w": "tengas"
+    },
+    {
+     "w": "eso"
+    }
+   ],
+   "end": 62.6
+  },
+  {
+   "start": 62.6,
+   "words": [
+    {
+     "w": "te"
+    },
+    {
+     "w": "vas"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "ir"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "Claude",
+     "key": true
+    }
+   ],
+   "end": 63.3
+  },
+  {
+   "start": 63.3,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "vas"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "crear"
+    }
+   ],
+   "end": 63.8
+  },
+  {
+   "start": 63.8,
+   "words": [
+    {
+     "w": "un"
+    },
+    {
+     "w": "nuevo",
+     "key": true
+    },
+    {
+     "w": "proyecto",
+     "key": true
+    }
+   ],
+   "end": 65.0
+  },
+  {
+   "start": 65.0,
+   "words": [
+    {
+     "w": "Vas"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "poner"
+    },
+    {
+     "w": "garantías",
+     "key": true
+    }
+   ],
+   "end": 65.9667
+  },
+  {
+   "start": 65.9667,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "le"
+    },
+    {
+     "w": "vas"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "picar"
+    }
+   ],
+   "end": 66.5667
+  },
+  {
+   "start": 66.5667,
+   "words": [
+    {
+     "w": "en"
+    },
+    {
+     "w": "la"
+    },
+    {
+     "w": "tuerquita",
+     "key": true
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "acá"
+    }
+   ],
+   "end": 67.7667
+  },
+  {
+   "start": 67.7667,
+   "words": [
+    {
+     "w": "Aquí"
+    },
+    {
+     "w": "en"
+    },
+    {
+     "w": "instrucciones",
+     "key": true
+    }
+   ],
+   "end": 68.6
+  },
+  {
+   "start": 68.6,
+   "words": [
+    {
+     "w": "vas"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "pegar",
+     "key": true
+    },
+    {
+     "w": "lo"
+    },
+    {
+     "w": "siguiente"
+    }
+   ],
+   "end": 69.8
+  },
+  {
+   "start": 70.2333,
+   "words": [
+    {
+     "w": "Es"
+    },
+    {
+     "w": "este"
+    },
+    {
+     "w": "prompt",
+     "key": true
+    }
+   ],
+   "end": 70.9333
+  },
+  {
+   "start": 70.9333,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "voy"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "dejar"
+    },
+    {
+     "w": "yo"
+    }
+   ],
+   "end": 71.7
+  },
+  {
+   "start": 71.7,
+   "words": [
+    {
+     "w": "en"
+    },
+    {
+     "w": "los"
+    },
+    {
+     "w": "comentarios",
+     "key": true
+    }
+   ],
+   "end": 72.7667
+  },
+  {
+   "start": 72.7667,
+   "words": [
+    {
+     "w": "Este"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "pedir"
+    }
+   ],
+   "end": 73.6
+  },
+  {
+   "start": 73.6,
+   "words": [
+    {
+     "w": "por"
+    },
+    {
+     "w": "los"
+    },
+    {
+     "w": "archivos",
+     "key": true
+    }
+   ],
+   "end": 74.5
+  },
+  {
+   "start": 74.5,
+   "words": [
+    {
+     "w": "se"
+    },
+    {
+     "w": "los"
+    },
+    {
+     "w": "subes",
+     "key": true
+    }
+   ],
+   "end": 75.5
+  },
+  {
+   "start": 75.5,
+   "words": [
+    {
+     "w": "Lo"
+    },
+    {
+     "w": "primero"
+    }
+   ],
+   "end": 76.0333
+  },
+  {
+   "start": 76.0333,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "hacer"
+    }
+   ],
+   "end": 76.6
+  },
+  {
+   "start": 76.6,
+   "words": [
+    {
+     "w": "va"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "ser"
+    },
+    {
+     "w": "un"
+    },
+    {
+     "w": "reporte",
+     "key": true
+    }
+   ],
+   "end": 77.5
+  },
+  {
+   "start": 77.9,
+   "words": [
+    {
+     "w": "Ya"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "lo"
+    },
+    {
+     "w": "hayas"
+    }
+   ],
+   "end": 78.5333
+  },
+  {
+   "start": 78.5333,
+   "words": [
+    {
+     "w": "revisado",
+     "key": true
+    },
+    {
+     "w": "después"
+    }
+   ],
+   "end": 79.0333
+  },
+  {
+   "start": 79.0333,
+   "words": [
+    {
+     "w": "le"
+    },
+    {
+     "w": "vas"
+    },
+    {
+     "w": "a"
+    },
+    {
+     "w": "pedir"
+    }
+   ],
+   "end": 79.6
+  },
+  {
+   "start": 79.6,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "cree"
+    },
+    {
+     "w": "un"
+    },
+    {
+     "w": "artifact",
+     "key": true
+    }
+   ],
+   "end": 81.0667
+  },
+  {
+   "start": 81.0667,
+   "words": [
+    {
+     "w": "Miren"
+    },
+    {
+     "w": "nada"
+    },
+    {
+     "w": "más"
+    }
+   ],
+   "end": 82.1667
+  },
+  {
+   "start": 82.1667,
+   "words": [
+    {
+     "w": "esto"
+    },
+    {
+     "w": "ya"
+    },
+    {
+     "w": "quedó"
+    }
+   ],
+   "end": 83.8333
+  },
+  {
+   "start": 83.8333,
+   "words": [
+    {
+     "w": "totalmente"
+    },
+    {
+     "w": "listo",
+     "key": true
+    }
+   ],
+   "end": 85.2333
+  },
+  {
+   "start": 85.2333,
+   "words": [
+    {
+     "w": "Y"
+    },
+    {
+     "w": "además"
+    },
+    {
+     "w": "lo"
+    },
+    {
+     "w": "puedes"
+    }
+   ],
+   "end": 85.9333
+  },
+  {
+   "start": 85.9333,
+   "words": [
+    {
+     "w": "compartir",
+     "key": true
+    }
+   ],
+   "end": 86.3333
+  },
+  {
+   "start": 86.3333,
+   "words": [
+    {
+     "w": "con"
+    },
+    {
+     "w": "cualquier"
+    },
+    {
+     "w": "persona"
+    }
+   ],
+   "end": 87.1333
+  },
+  {
+   "start": 87.1333,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "tu"
+    },
+    {
+     "w": "equipo",
+     "key": true
+    }
+   ],
+   "end": 87.6667
+  },
+  {
+   "start": 87.6667,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "se"
+    },
+    {
+     "w": "actualiza",
+     "key": true
+    }
+   ],
+   "end": 88.5
+  },
+  {
+   "start": 88.5,
+   "words": [
+    {
+     "w": "en"
+    },
+    {
+     "w": "tiempo"
+    },
+    {
+     "w": "real"
+    }
+   ],
+   "end": 89.4333
+  },
+  {
+   "start": 89.4333,
+   "words": [
+    {
+     "w": "Claro"
+    },
+    {
+     "w": "si"
+    },
+    {
+     "w": "le"
+    },
+    {
+     "w": "vas"
+    }
+   ],
+   "end": 90.2667
+  },
+  {
+   "start": 90.2667,
+   "words": [
+    {
+     "w": "actualizando",
+     "key": true
+    },
+    {
+     "w": "los"
+    },
+    {
+     "w": "Exceles"
+    }
+   ],
+   "end": 91.6
+  },
+  {
+   "start": 91.6,
+   "words": [
+    {
+     "w": "Ahora"
+    },
+    {
+     "w": "si"
+    },
+    {
+     "w": "quisieras"
+    }
+   ],
+   "end": 92.6667
+  },
+  {
+   "start": 92.6667,
+   "words": [
+    {
+     "w": "hacer"
+    },
+    {
+     "w": "esto"
+    },
+    {
+     "w": "de"
+    },
+    {
+     "w": "forma"
+    }
+   ],
+   "end": 93.3333
+  },
+  {
+   "start": 93.3333,
+   "words": [
+    {
+     "w": "totalmente"
+    },
+    {
+     "w": "automática",
+     "key": true
+    }
+   ],
+   "end": 94.3
+  },
+  {
+   "start": 94.3,
+   "words": [
+    {
+     "w": "también"
+    },
+    {
+     "w": "se"
+    },
+    {
+     "w": "puede"
+    }
+   ],
+   "end": 95.3
+  },
+  {
+   "start": 95.3,
+   "words": [
+    {
+     "w": "Lo"
+    },
+    {
+     "w": "único"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "hay"
+    }
+   ],
+   "end": 95.9667
+  },
+  {
+   "start": 95.9667,
+   "words": [
+    {
+     "w": "que"
+    },
+    {
+     "w": "automatizar",
+     "key": true
+    }
+   ],
+   "end": 96.4667
+  },
+  {
+   "start": 96.4667,
+   "words": [
+    {
+     "w": "es"
+    },
+    {
+     "w": "la"
+    },
+    {
+     "w": "descarga",
+     "key": true
+    }
+   ],
+   "end": 97.4333
+  },
+  {
+   "start": 97.4333,
+   "words": [
+    {
+     "w": "de"
+    },
+    {
+     "w": "información"
+    },
+    {
+     "w": "del"
+    },
+    {
+     "w": "ERP",
+     "key": true
+    }
+   ],
+   "end": 98.9667
+  },
+  {
+   "start": 98.9667,
+   "words": [
+    {
+     "w": "Algunas"
+    }
+   ],
+   "end": 99.4333
+  },
+  {
+   "start": 99.4333,
+   "words": [
+    {
+     "w": "automatizaciones",
+     "key": true
+    }
+   ],
+   "end": 99.8667
+  },
+  {
+   "start": 99.8667,
+   "words": [
+    {
+     "w": "para"
+    },
+    {
+     "w": "que"
+    },
+    {
+     "w": "esto"
+    },
+    {
+     "w": "pueda"
+    }
+   ],
+   "end": 100.6333
+  },
+  {
+   "start": 100.6333,
+   "words": [
+    {
+     "w": "suceder"
+    },
+    {
+     "w": "en"
+    },
+    {
+     "w": "tiempo",
+     "key": true
+    },
+    {
+     "w": "real",
+     "key": true
+    }
+   ],
+   "end": 101.8667
+  },
+  {
+   "start": 101.8667,
+   "words": [
+    {
+     "w": "Espero"
+    },
+    {
+     "w": "te"
+    },
+    {
+     "w": "haya"
+    }
+   ],
+   "end": 102.5667
+  },
+  {
+   "start": 102.5667,
+   "words": [
+    {
+     "w": "funcionado",
+     "key": true
+    }
+   ],
+   "end": 103.0333
+  },
+  {
+   "start": 103.0333,
+   "words": [
+    {
+     "w": "y"
+    },
+    {
+     "w": "dime"
+    },
+    {
+     "w": "qué"
+    },
+    {
+     "w": "otra"
+    },
+    {
+     "w": "cosa"
+    }
+   ],
+   "end": 103.8333
+  },
+  {
+   "start": 103.8333,
+   "words": [
+    {
+     "w": "te"
+    },
+    {
+     "w": "gustaría"
+    },
+    {
+     "w": "ver"
+    }
+   ],
+   "end": 104.5667
+  },
+  {
+   "start": 104.5667,
+   "words": [
+    {
+     "w": "cómo"
+    },
+    {
+     "w": "se"
+    },
+    {
+     "w": "digitaliza",
+     "key": true
+    }
+   ],
+   "end": 105.6667
+  },
+  {
+   "start": 105.6667,
+   "words": [
+    {
+     "w": "o"
+    },
+    {
+     "w": "cómo"
+    },
+    {
+     "w": "puedes"
+    }
+   ],
+   "end": 106.2667
+  },
+  {
+   "start": 106.2667,
+   "words": [
+    {
+     "w": "eficientarlo",
+     "key": true
+    },
+    {
+     "w": "con"
+    },
+    {
+     "w": "Claude",
+     "key": true
+    }
+   ],
+   "end": 107.4333
+  },
+  {
+   "start": 107.4333,
+   "words": [
+    {
+     "w": "¡Nos"
+    },
+    {
+     "w": "vemos!"
+    }
+   ],
+   "end": 108.2333
+  }
+ ]
+}

@@ -13,8 +13,9 @@ Uso:
 
 Requiere:  pip install faster-whisper   (modelo por defecto: large-v3; usa --modelo medium si no hay GPU)
 """
-import argparse, sys, tempfile
+import argparse, sys, tempfile, wave
 from pathlib import Path
+import numpy as np
 from comun import corregir, escribir, sh
 
 
@@ -31,8 +32,11 @@ def extraer_audio(video, desde=None, hasta=None):
 
 
 def transcribir(modelo, wav, offset=0.0):
-    segs, _ = modelo.transcribe(str(wav), language="es", word_timestamps=True, vad_filter=True,
-                                initial_prompt="Manuel NoCode habla de IA, Claude, Airtable, Make, automatización, Grok Bot.")
+    # Audio ya decodificado (16 kHz mono): evita depender de la versión de PyAV instalada
+    with wave.open(str(wav)) as f:
+        audio = np.frombuffer(f.readframes(f.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    segs, _ = modelo.transcribe(audio, language="es", word_timestamps=True, vad_filter=True,
+                                initial_prompt="Manuel NoCode habla de IA, Claude, Airtable, Make, automatización, Grok Bot, Excel, ERP, garantías, artifact.")
     out = []
     for s in segs:
         for w in s.words or []:

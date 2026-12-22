@@ -7,7 +7,7 @@ const { color, font, sub, layout } = theme;
 
 // Subtítulos: Poppins ExtraBold 72 px, blancos con contorno negro ~9 px, centrados en y=960.
 // El contorno se dibuja en una capa de atrás para que no se coma el relleno ni los espacios.
-export const Subtitulos: React.FC<{ bloque: BloqueSub; t: number }> = ({ bloque, t }) => {
+export const Subtitulos: React.FC<{ bloque: BloqueSub; t: number; y?: number; size?: number }> = ({ bloque, t, y = layout.subY, size = sub.size }) => {
   const p = interpolate(t, [bloque.start, bloque.start + sub.popSec], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
@@ -25,7 +25,7 @@ export const Subtitulos: React.FC<{ bloque: BloqueSub; t: number }> = ({ bloque,
         columnGap: sub.wordGap,
         fontFamily: font.texto,
         fontWeight: 800,
-        fontSize: sub.size,
+        fontSize: size,
         lineHeight: 1.12,
         textAlign: "center",
       }}
@@ -50,7 +50,7 @@ export const Subtitulos: React.FC<{ bloque: BloqueSub; t: number }> = ({ bloque,
         position: "absolute",
         left: 20,
         right: 20,
-        top: layout.subY,
+        top: y,
         transform: `translateY(-50%) scale(${interpolate(p, [0, 1], [0.7, 1])})`,
         opacity: p,
       }}
