@@ -54,10 +54,15 @@ C = [
  dict(id="T6_B11_tutoriales", start=91.267, end=94.35, anim="tutoriales", beats=[92.2]),
  dict(id="T6_B11_cierre", start=94.35, end=r["duracion"], anim="cierre", beats=[94.45, 94.66, 94.97, 95.38, 95.59]),
 ]
-# Whoosh: SOLO 3 en todo el video (inicio, el truco, el cierre)
-X = [dict(t=t, s="whoosh", vol=.45) for t in (8.0, 56.25, 91.15)]
+# Correcciones de Lizy (v2): Manuel solo, sin panel, en 0:00-0:23, en el B-roll de 0:40, en el truco y desde 1:08
+QUITAR = {"T3_B5_alguien_nuevo", "T4_B7_truco"}
+C = [c for c in C if 23.5 < c["start"] < 68 and c["id"] not in QUITAR]
+# Whoosh: SOLO 3 en todo el video, sobre cambios visibles (sale la pantalla, sale el panel, entra la pantalla de Share)
+X = [dict(t=t, s="whoosh", vol=.45) for t in (8.0, 56.25, 83.85)]
 pop = [1.72, 2.72, 16.6, 20.0, 27.1, 28.1, 28.82, 29.4, 32.08, 33.9, 36.3, 40.95, 41.84, 43.28, 50.6, 60.24, 61.7, 63.9, 73.64, 74.6, 79.6, 82.6, 90.1]
 X += [dict(t=t, s="pop", vol=.22) for t in pop] + [dict(t=10.15, s="click", vol=.3)] + [dict(t=77.05 + i * .17, s="tick", vol=.2) for i in range(7)]
+# Los demás efectos solo suenan si su gráfico sigue en pantalla
+X = [x for x in X if x["s"] == "whoosh" or any(c["start"] <= x["t"] < c["end"] for c in C)]
 assert sum(x["s"] == "whoosh" for x in X) == 3
 r.update(subs=subs, clips=C, sfx=X, broll=[], golpes=[]); (D / "reel.json").write_text(json.dumps(r, ensure_ascii=False, indent=1))
 print(len(subs), "subs", len(C), "clips", "máx", max(len(" ".join(w["w"] for w in s["words"])) for s in subs))

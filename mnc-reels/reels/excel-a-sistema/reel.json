@@ -14,29 +14,9 @@
    "vol": 0.45
   },
   {
-   "t": 91.15,
+   "t": 83.85,
    "s": "whoosh",
    "vol": 0.45
-  },
-  {
-   "t": 1.72,
-   "s": "pop",
-   "vol": 0.22
-  },
-  {
-   "t": 2.72,
-   "s": "pop",
-   "vol": 0.22
-  },
-  {
-   "t": 16.6,
-   "s": "pop",
-   "vol": 0.22
-  },
-  {
-   "t": 20.0,
-   "s": "pop",
-   "vol": 0.22
   },
   {
    "t": 27.1,
@@ -94,11 +74,6 @@
    "vol": 0.22
   },
   {
-   "t": 60.24,
-   "s": "pop",
-   "vol": 0.22
-  },
-  {
    "t": 61.7,
    "s": "pop",
    "vol": 0.22
@@ -107,71 +82,6 @@
    "t": 63.9,
    "s": "pop",
    "vol": 0.22
-  },
-  {
-   "t": 73.64,
-   "s": "pop",
-   "vol": 0.22
-  },
-  {
-   "t": 74.6,
-   "s": "pop",
-   "vol": 0.22
-  },
-  {
-   "t": 79.6,
-   "s": "pop",
-   "vol": 0.22
-  },
-  {
-   "t": 82.6,
-   "s": "pop",
-   "vol": 0.22
-  },
-  {
-   "t": 90.1,
-   "s": "pop",
-   "vol": 0.22
-  },
-  {
-   "t": 10.15,
-   "s": "click",
-   "vol": 0.3
-  },
-  {
-   "t": 77.05,
-   "s": "tick",
-   "vol": 0.2
-  },
-  {
-   "t": 77.22,
-   "s": "tick",
-   "vol": 0.2
-  },
-  {
-   "t": 77.39,
-   "s": "tick",
-   "vol": 0.2
-  },
-  {
-   "t": 77.56,
-   "s": "tick",
-   "vol": 0.2
-  },
-  {
-   "t": 77.73,
-   "s": "tick",
-   "vol": 0.2
-  },
-  {
-   "t": 77.89999999999999,
-   "s": "tick",
-   "vol": 0.2
-  },
-  {
-   "t": 78.07,
-   "s": "tick",
-   "vol": 0.2
   }
  ],
  "slug": "excel-a-sistema",
@@ -4634,58 +4544,6 @@
  ],
  "clips": [
   {
-   "id": "T1_B1_excel_a_sistema",
-   "start": 0,
-   "end": 3.633,
-   "anim": "transforma",
-   "beats": [
-    1.72,
-    2.72
-   ]
-  },
-  {
-   "id": "T1_B2_solo_ingenieros",
-   "start": 8.1,
-   "end": 10.967,
-   "video": "reels/excel-a-sistema/br/programadores.mp4",
-   "texto": "¿Solo para ingenieros?",
-   "textoEn": 8.8,
-   "tachadoEn": 10.15
-  },
-  {
-   "id": "T1_B2_te_descartas",
-   "start": 10.967,
-   "end": 13.1,
-   "video": "reels/excel-a-sistema/br/frustrado.mp4",
-   "texto": "Te descartas tú solito",
-   "textoEn": 11.6
-  },
-  {
-   "id": "T1_B3_si_lo_intenta",
-   "start": 13.1,
-   "end": 17.6,
-   "anim": "siluetas",
-   "beats": [
-    13.4,
-    15.02,
-    16.6
-   ]
-  },
-  {
-   "id": "T1_B3_oportunidades",
-   "start": 17.6,
-   "end": 21.167,
-   "video": "reels/excel-a-sistema/br/oportunidad.mp4",
-   "texto": "Oportunidades",
-   "textoEn": 20.0
-  },
-  {
-   "id": "T1_B3_te_enseno",
-   "start": 21.167,
-   "end": 23.433,
-   "anim": "flujo"
-  },
-  {
    "id": "T2_B4_areas",
    "start": 26.467,
    "end": 30.333,
@@ -4728,13 +4586,6 @@
    "end": 38.6,
    "video": "reels/excel-a-sistema/br/chat.mp4",
    "texto": "Explícaselo"
-  },
-  {
-   "id": "T3_B5_alguien_nuevo",
-   "start": 38.6,
-   "end": 40.867,
-   "video": "reels/excel-a-sistema/br/nuevo.mp4",
-   "texto": "Como a alguien nuevo"
   },
   {
    "id": "T3_B5_preguntas",
@@ -4789,17 +4640,6 @@
    ]
   },
   {
-   "id": "T4_B7_truco",
-   "start": 56.333,
-   "end": 61.533,
-   "anim": "truco",
-   "beats": [
-    56.75,
-    59.3,
-    60.24
-   ]
-  },
-  {
    "id": "T4_B7_sin_con",
    "start": 61.533,
    "end": 65.9,
@@ -4807,106 +4647,6 @@
    "beats": [
     61.55,
     63.9
-   ]
-  },
-  {
-   "id": "T5_B8_pruebalo",
-   "start": 68.033,
-   "end": 69.85,
-   "video": "reels/excel-a-sistema/br/escaner.mp4",
-   "paso": "Paso 4",
-   "texto": "Pruébalo"
-  },
-  {
-   "id": "T5_B8_no_te_gusta",
-   "start": 69.85,
-   "end": 71.5,
-   "video": "reels/excel-a-sistema/br/dos.mp4",
-   "texto": "¿Algo no te gusta?"
-  },
-  {
-   "id": "T5_B8_en_el_chat",
-   "start": 71.5,
-   "end": 73.15,
-   "video": "reels/excel-a-sistema/br/respuesta.mp4",
-   "texto": "Pídelo en el chat"
-  },
-  {
-   "id": "T5_B8_cambios",
-   "start": 73.15,
-   "end": 75.867,
-   "anim": "cambios",
-   "beats": [
-    73.64,
-    74.6
-   ]
-  },
-  {
-   "id": "T5_B9_semana",
-   "start": 75.867,
-   "end": 78.6,
-   "anim": "calendario",
-   "beats": [
-    77.05
-   ],
-   "paso": "Paso 5"
-  },
-  {
-   "id": "T5_B9_cuadra",
-   "start": 78.6,
-   "end": 81.667,
-   "anim": "cuadra",
-   "beats": [
-    79.2,
-    79.6
-   ]
-  },
-  {
-   "id": "T6_B10_share",
-   "start": 81.667,
-   "end": 83.933,
-   "video": "reels/excel-a-sistema/br/share.mp4",
-   "texto": "Botón Share",
-   "textoEn": 82.6
-  },
-  {
-   "id": "T6_B11_equipo",
-   "start": 86.733,
-   "end": 88.45,
-   "video": "reels/excel-a-sistema/br/choca.mp4",
-   "texto": "Listo y funcionando",
-   "textoEn": 87.4
-  },
-  {
-   "id": "T6_B11_cuanto_tiempo",
-   "start": 88.45,
-   "end": 91.267,
-   "anim": "tiempo",
-   "beats": [
-    88.6,
-    90.1
-   ]
-  },
-  {
-   "id": "T6_B11_tutoriales",
-   "start": 91.267,
-   "end": 94.35,
-   "anim": "tutoriales",
-   "beats": [
-    92.2
-   ]
-  },
-  {
-   "id": "T6_B11_cierre",
-   "start": 94.35,
-   "end": 96.8,
-   "anim": "cierre",
-   "beats": [
-    94.45,
-    94.66,
-    94.97,
-    95.38,
-    95.59
    ]
   }
  ]
