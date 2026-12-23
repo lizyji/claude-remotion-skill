@@ -50,6 +50,22 @@ def restar(a, b, palabras_iv):
     return [(s, e) for s, e in piezas if e - s >= MIN_CORTE]
 
 
+def ajustar_a_silencios(palabras, sils):
+    """Whisper estira el borde de las palabras dentro de las pausas; el silencio medido manda."""
+    out = []
+    for p in palabras:
+        ws, we = p["start"], p["end"]
+        for s, e in sils:
+            if we <= s or ws >= e:
+                continue
+            if we - e >= s - ws:  # la mayor parte de la palabra suena después de la pausa
+                ws = e
+            else:
+                we = s
+        out.append({**p, "start": ws, "end": max(we, ws + 0.05)})
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video")
@@ -61,6 +77,7 @@ def main():
     video = Path(a.video)
     palabras = leer(Path(a.palabras)) if a.palabras else []
     sils, total = silencios(video)
+    palabras = ajustar_a_silencios(palabras, sils)
 
     cortes = []
     for s, e in sils:
@@ -105,7 +122,7 @@ def main():
     vf = f"select='{sel}',setpts=N/FRAME_RATE/TB,fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1"
     af = f"aselect='{sel}',asetpts=N/SR/TB,aresample=48000"
     tmp = work / "recortado.mkv"
-    sh(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-vf", vf, "-af", af, "-c:v", "libx264", "-crf", "14", "-preset", "fast", "-c:a", "pcm_s16le", str(tmp)])
+    sh(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-vf", vf, "-af", af, "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-g", "30", "-c:a", "pcm_s16le", str(tmp)])
 
     # 2) loudnorm dos pasadas → −14 LUFS
     medir = sh(["ffmpeg", "-v", "info", "-i", str(tmp), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"]).stderr
