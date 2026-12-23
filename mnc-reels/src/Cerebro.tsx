@@ -115,8 +115,8 @@ type Clip = { id: string; a: number; b: number; el: React.FC<{ k: (x: number) =>
 const clips: Clip[] = [
   { id: "T1_B1_segundo-cerebro", a: 3.333, b: 5.3, pops: [3.45, 3.95], el: ({ k }) => {
     const t = useT();
-    return <Zona><Pop p={E(t, 0)}><Ico n="brain" s={270} c={C.naranja} w={1.5} /></Pop>
-      <div><Pop p={E(t, 0.08)}><Tit s={84} style={{ whiteSpace: "nowrap" }}>Tu segundo<br />cerebro<N> para la IA</N></Tit></Pop>
+    return <Zona><Pop p={E(t, 0)}><Ico n="brain" s={240} c={C.naranja} w={1.5} /></Pop>
+      <div><Pop p={E(t, 0.08)}><Tit s={74} style={{ whiteSpace: "nowrap" }}>Tu segundo<br />cerebro<N> para la IA</N></Tit></Pop>
         <div style={{ display: "flex", gap: 34, marginTop: 24, alignItems: "center" }}>
           {["c_claude-icon", "c_openai-icon", "googlegemini"].map((f, i) => <Pop key={f} p={E(t, k(3.95) + i * 0.1)}><Logo f={f} s={74} /></Pop>)}
         </div></div></Zona>;
