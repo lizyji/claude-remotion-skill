@@ -112,13 +112,11 @@ e("T6_B14_latam", "stock", T("mi intención aquí") - .05, src=ST("colegas"), te
 e("T6_B14_latam", "stock", T("lo que veo que") - .2, src=ST("preguntas"), texto="Lo que funciona en empresas")
 e("T6_B14_latam", "gente", T("Lo que me ha") + .9)
 e("T6_B14_latam", "mapa", T("y podamos digitalizar") - .1, t1=.6)
-e("T6_B15_digitalizar", "stock", T("Y tírenme de") - .1, src=ST("zocalo"))
-t = T("yo voy a") - .1; e("T6_B15_digitalizar", "granito", t, t1=rel(t, "granito de arena"))
-e("T6_B15_digitalizar", "stock", T("para que más personas") , src=ST("bellasartes"), texto="Más oportunidades")
-e("T6_B15_digitalizar", "cierre", T("oportunidades") - .1)
+# Desde "Y tírenme de loco" va solo Manuel, sin B-roll ni gráficos ni tarjeta final
+SOLO = round(T("Y tírenme de") - .4, 3)
 
 fin = round(duracion(AQUI.parent.parent / "public" / R / "manuel.mp4"), 3)
-for a, b in zip(E, E[1:] + [dict(start=fin)]):
+for a, b in zip(E, E[1:] + [dict(start=SOLO + .35)]):
     a["start"] = round(a["start"], 3); a["end"] = round(b["start"], 3)
     assert a["end"] - a["start"] > .9, a
 
@@ -136,10 +134,9 @@ for x in E:
     if x["id"] == "logos": sfx += [{"t": s + .15 + i * .25, "s": "pop"} for i in range(3)]
     if x["id"] in ("fde", "artifact", "url", "crece"): sfx.append({"t": s + .3, "s": "pop"})
     if x["id"] == "granito": sfx.append({"t": s + p["t1"] + .55, "s": "tick"})
-sfx.append({"t": fin + .05, "s": "pop"})
 for x in sfx: x["t"] = round(x["t"], 2)
 
-escribir(AQUI / "reel.json", {**{k: base[k] for k in ("slug", "manuel", "cortes")}, "duracion": round(fin + 2.2, 3), "finVoz": fin,
+escribir(AQUI / "reel.json", {**{k: base[k] for k in ("slug", "manuel", "cortes")}, "duracion": fin, "finVoz": fin, "soloManuelDesde": SOLO,
     "bajarManuel": 100, "subY": 572, "palabras": pal, "subs": subs, "escenas": E, "sfx": sorted(sfx, key=lambda x: x["t"])})
 for x in E: print(f'{x["start"]:7.2f} {x["end"]-x["start"]:5.2f} {x["clip"]:22} {x["id"]:10} {x["p"].get("texto","")}')
 print(len(E), "escenas;", max(len(" ".join(w["w"] for w in b["words"])) for b in subs), "car. máx")

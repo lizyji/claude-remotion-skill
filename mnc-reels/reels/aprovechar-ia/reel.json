@@ -5,8 +5,9 @@
     4.679,
     119.15
   ],
-  "duracion": 142.9,
-  "finVoz": 140.7,
+  "duracion": 141.478,
+  "finVoz": 141.478,
+  "soloManuelDesde": 133.17,
   "bajarManuel": 100,
   "subY": 572,
   "palabras": [
@@ -6841,42 +6842,7 @@
       "p": {
         "t1": 0.6
       },
-      "end": 133.47
-    },
-    {
-      "clip": "T6_B15_digitalizar",
-      "id": "stock",
-      "start": 133.47,
-      "p": {
-        "src": "reels/aprovechar-ia/stock/zocalo.mp4"
-      },
-      "end": 135.29
-    },
-    {
-      "clip": "T6_B15_digitalizar",
-      "id": "granito",
-      "start": 135.29,
-      "p": {
-        "t1": 1.46
-      },
-      "end": 137.41
-    },
-    {
-      "clip": "T6_B15_digitalizar",
-      "id": "stock",
-      "start": 137.41,
-      "p": {
-        "src": "reels/aprovechar-ia/stock/bellasartes.mp4",
-        "texto": "Más oportunidades"
-      },
-      "end": 139.11
-    },
-    {
-      "clip": "T6_B15_digitalizar",
-      "id": "cierre",
-      "start": 139.11,
-      "p": {},
-      "end": 140.7
+      "end": 133.52
     }
   ],
   "sfx": [
@@ -7046,18 +7012,6 @@
     },
     {
       "t": 123.95,
-      "s": "pop"
-    },
-    {
-      "t": 137.3,
-      "s": "tick"
-    },
-    {
-      "t": 137.61,
-      "s": "pop"
-    },
-    {
-      "t": 140.75,
       "s": "pop"
     }
   ]
