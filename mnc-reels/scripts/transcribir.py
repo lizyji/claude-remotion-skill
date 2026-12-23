@@ -13,7 +13,7 @@ Uso:
 
 Requiere:  pip install faster-whisper   (modelo por defecto: large-v3; usa --modelo medium si no hay GPU)
 """
-import argparse, sys, tempfile
+import argparse, sys, tempfile, wave
 from pathlib import Path
 from comun import corregir, escribir, sh
 
@@ -30,8 +30,15 @@ def extraer_audio(video, desde=None, hasta=None):
     return tmp
 
 
+def cargar(wav):
+    """WAV mono 16 kHz → float32. Evita av.open(), que falla con versiones nuevas de PyAV."""
+    import numpy as np
+    with wave.open(str(wav)) as w:
+        return np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype("float32") / 32768
+
+
 def transcribir(modelo, wav, offset=0.0):
-    segs, _ = modelo.transcribe(str(wav), language="es", word_timestamps=True, vad_filter=True,
+    segs, _ = modelo.transcribe(cargar(wav), language="es", word_timestamps=True, vad_filter=True,
                                 initial_prompt="Manuel NoCode habla de IA, Claude, Airtable, Make, automatización, Grok Bot.")
     out = []
     for s in segs:

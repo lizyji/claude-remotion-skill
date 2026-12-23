@@ -23,8 +23,8 @@ from bloques import bloques
 UMBRAL_DB, MIN_SIL, PAD_DESPUES, PAD_ANTES, MIN_CORTE = -38, 0.3, 0.10, 0.08, 0.12
 
 
-def silencios(video):
-    err = sh(["ffmpeg", "-v", "info", "-i", str(video), "-af", f"silencedetect=noise={UMBRAL_DB}dB:d={MIN_SIL}", "-f", "null", "-"]).stderr
+def silencios(video, umbral=UMBRAL_DB):
+    err = sh(["ffmpeg", "-v", "info", "-i", str(video), "-af", f"silencedetect=noise={umbral}dB:d={MIN_SIL}", "-f", "null", "-"]).stderr
     ini = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", err)]
     fin = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", err)]
     total = duracion(video)
@@ -56,11 +56,12 @@ def main():
     ap.add_argument("--slug", required=True)
     ap.add_argument("--palabras")
     ap.add_argument("--quitar", action="append", default=[], help="tramo a quitar, p. ej. 12.3-14.1")
+    ap.add_argument("--umbral", type=float, default=UMBRAL_DB, help="dB de silencio; súbelo (p. ej. -34) si la toma tiene ruido de cuarto")
     a = ap.parse_args()
 
     video = Path(a.video)
     palabras = leer(Path(a.palabras)) if a.palabras else []
-    sils, total = silencios(video)
+    sils, total = silencios(video, a.umbral)
 
     cortes = []
     for s, e in sils:

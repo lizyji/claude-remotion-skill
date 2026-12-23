@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition, Still, getInputProps } from "remotion";
 import { Reel } from "./Reel";
+import { ReelTercio, type Tercio } from "./tercio/ReelTercio";
 import { Portada } from "./Portada";
 import type { Reel as ReelData } from "./reel/types";
 import demo from "../reels/demo/reel.json";
@@ -16,6 +17,16 @@ export const Root: React.FC = () => (
       id="Reel"
       component={Reel}
       defaultProps={{ reel }}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={Math.round(reel.duracion * 30)}
+      calculateMetadata={({ props }) => ({ durationInFrames: Math.round(props.reel.duracion * 30) })}
+    />
+    <Composition
+      id="ReelTercio"
+      component={ReelTercio}
+      defaultProps={{ reel: reel as unknown as Tercio }}
       fps={30}
       width={1080}
       height={1920}

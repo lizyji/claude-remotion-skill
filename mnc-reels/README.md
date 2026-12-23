@@ -56,6 +56,13 @@ Sin `--props` se usa el reel `demo`. Para ver cualquier reel en el Studio: `npm 
 
 En entornos sin internet, Remotion no puede descargar su Chrome: pasa `--browser-executable=<ruta a chrome-headless-shell>`.
 
+## Formato "tercio superior" (`ReelTercio`)
+
+Para pedidos tipo "usa solo 2.5 de 8 pulgadas arriba": B-rolls y gráficos solo en los 600 px superiores,
+Manuel al 100 % sin zoom, sus pantallas a cuadro completo sin gráficos, subtítulos bajo la barbilla (y=1590).
+Ejemplo completo: `reels/excel-a-sistema/` (`edicion.py` genera subtítulos, clips y SFX en `reel.json`;
+`difuminar_share.py` rastrea y difumina datos en una pantalla filmada; `portada/` arma la portada ESTILO 1).
+
 ## Demo
 
 `npm run demo` genera una toma falsa (figura de reemplazo + audio sintético con silencios), la pasa por
