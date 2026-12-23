@@ -1,6 +1,6 @@
 // Reel "Tu segundo cerebro para la IA" (dic 2026).
 // Reglas de este pedido: gráficos y B-roll SOLO en la franja de arriba (2.5/8 de la pantalla = 600 px),
-// nunca sobre la cara de Manuel, sin zoom a Manuel, tomas de su pantalla intactas (sin gráficos),
+// sin gráficos en los primeros 14 s, nunca sobre la cara de Manuel, sin zoom a Manuel, tomas de su pantalla intactas (sin gráficos),
 // 3 whoosh en todo el video y sin música.
 // Los tiempos se escriben en segundos del archivo EN BRUTO; rt() los pasa al video ya recortado.
 import React from "react";
@@ -31,7 +31,7 @@ export const CEREBRO_FRAMES = Math.round((VOZ_FIN + TARJETA_FINAL) * FPS);
 // Planos donde Manuel habla a cámara: [inicio, fin, desplazamiento hacia abajo en px].
 // El desplazamiento (sin escala) deja el cabello justo debajo de la franja.
 const PLANOS: [number, number, number][] = [
-  [3.333, 5.3, 178], [5.3, 9.167, 152], [9.167, 13.8, 106], [16.133, 21, 182], [21, 26.133, 118], [26.133, 27.967, 76],
+  [16.133, 21, 182], [21, 26.133, 118], [26.133, 27.967, 76],
   [27.967, 30.633, 86], [30.633, 41.733, 114], [41.733, 52.767, 128], [52.767, 58.4, 124], [58.4, 60.067, 156],
   [60.067, 65.1, 100], [65.1, 68.133, 108], [96.767, 99.7, 76], [121.5, 126.233, 106], [143.467, 146.567, 100],
   [154.4, 160.233, 148], [164.5, 166.567, 112], [166.567, 169, 200],
@@ -113,28 +113,6 @@ const Usb: React.FC<{ c: string }> = ({ c }) => (
 type Clip = { id: string; a: number; b: number; el: React.FC<{ k: (x: number) => number }>; pops?: number[] };
 
 const clips: Clip[] = [
-  { id: "T1_B1_segundo-cerebro", a: 3.333, b: 5.3, pops: [3.45, 3.95], el: ({ k }) => {
-    const t = useT();
-    return <Zona><Pop p={E(t, 0)}><Ico n="brain" s={240} c={C.naranja} w={1.5} /></Pop>
-      <div><Pop p={E(t, 0.08)}><Tit s={74} style={{ whiteSpace: "nowrap" }}>Tu segundo<br />cerebro<N> para la IA</N></Tit></Pop>
-        <div style={{ display: "flex", gap: 34, marginTop: 24, alignItems: "center" }}>
-          {["c_claude-icon", "c_openai-icon", "googlegemini"].map((f, i) => <Pop key={f} p={E(t, k(3.95) + i * 0.1)}><Logo f={f} s={74} /></Pop>)}
-        </div></div></Zona>;
-  } },
-  { id: "T1_B1b_no-te-lo-saltes", a: 5.3, b: 7.05, pops: [6.15], el: ({ k }) => {
-    const t = useT(); const p = E(t, k(6.15), theme.spring.golpe);
-    return <Zona bg={C.negro}><Pop p={E(t, 0)}><div style={{ position: "relative" }}><Ico n="skip-forward" s={230} c={C.blanco} />
-      <div style={{ position: "absolute", left: -20, top: 108, width: 270 * p, height: 18, background: C.naranja, borderRadius: 9, transform: "rotate(-38deg)", transformOrigin: "50% 50%" }} /></div></Pop>
-      <Pop p={E(t, 0.1)}><Tit s={92} c={C.blanco}>No te saltes<br /><N>este video</N></Tit></Pop></Zona>;
-  } },
-  { id: "T1_B1c_stock-persona-laptop", a: 7.05, b: 9.167, el: () => <Stock f="lentes" pos="50% 30%" /> },
-  { id: "T1_B2_sin-conocimientos-tecnicos", a: 9.167, b: 11.4, pops: [9.6, 10.35], el: ({ k }) => {
-    const t = useT(); const p = lin(t, k(10.35), k(10.35) + 0.3);
-    return <Zona style={col}><Pop p={E(t, k(9.5), theme.spring.golpe)}><div style={{ display: "flex", gap: 24, alignItems: "center" }}><div style={{ background: C.naranja, borderRadius: 24, padding: 12 }}><Ico n="check" s={96} c={C.blanco} w={3} /></div><Tit s={130}>Fácil</Tit></div></Pop>
-      <Pop p={E(t, k(9.92))}><div style={{ display: "flex", gap: 22, alignItems: "center" }}><div style={{ position: "relative" }}><Ico n="code-xml" s={92} c={C.gris} /><div style={{ position: "absolute", left: -8, top: 40, height: 12, width: 108 * p, background: C.naranja, transform: "rotate(-35deg)" }} /></div><Tit s={60}>Sin conocimientos técnicos</Tit></div></Pop></Zona>;
-  } },
-  { id: "T1_B2b_stock-sonrisa", a: 11.4, b: 13.8, el: () => <Stock f="risa" pos="50% 25%" /> },
-
   { id: "T2_B3_usb-a-la-IA", a: 16.133, b: 21, pops: [17.7, 19.2, 20.0], el: ({ k }) => {
     const t = useT(); const con = E(t, k(17.6)); const via = lin(t, k(18.96), k(19.75)); const fin = E(t, k(19.8), theme.spring.golpe);
     // el USB (con el conector hacia la cabeza) se conecta, se llena y luego viaja a Claude
@@ -226,15 +204,11 @@ const clips: Clip[] = [
     const t = useT(); const c = (n: string, i: "refresh-cw" | "sparkles", d: number) => <Pop p={E(t, d)}><Tarjeta style={{ width: 455, height: 146, gap: 24 }}><Ico n={i} s={84} c={C.naranja} w={2.4} /><div><div style={{ fontFamily: F.texto, fontWeight: 600, fontSize: 32, color: C.gris }}>Skill</div><Tit s={50}>{n}</Tit></div></Tarjeta></Pop>;
     return <Zona style={{ ...col, gap: 18 }}><Pop p={E(t, 0)}><Tit s={62}>Mantenlo <N>vivo</N></Tit></Pop><div style={{ display: "flex", gap: 30 }}>{c("Operador", "refresh-cw", 0.15)}{c("Optimizador", "sparkles", 0.4)}</div><Pop p={E(t, k(155.7))}><Pill s={36} bg={C.negro}>Todo está en la guía</Pill></Pop></Zona>;
   } },
-  { id: "T7_B14b_youtube", a: 157.12, b: 160.233, pops: [158.3], el: ({ k }) => {
-    const t = useT();
-    return <Zona bg={C.blanco} style={{ gap: 56 }}><Pop p={E(t, k(157.6), theme.spring.golpe)}><Logo f="c_youtube-icon" s={330} /></Pop><Pop p={E(t, 0.1)}><Tit s={84}>¿Quieres<br /><N>videos</N> en<br />YouTube?</Tit></Pop></Zona>;
-  } },
   { id: "T7_B15a_brujula-ia", a: 164.5, b: 166.567, pops: [164.8, 165.7], el: ({ k }) => {
     const t = useT();
     return <Zona style={{ gap: 50 }}><Pop p={E(t, 0)}><Logo f="c_whatsapp-icon" s={260} /></Pop><div style={{ display: "flex", flexDirection: "column", gap: 24, alignItems: "flex-start" }}><Pop p={E(t, 0.06)}><Tit s={74}>Comunidad<br /><N>Brújula IA</N></Tit></Pop><Pop p={E(t, k(165.5), theme.spring.golpe)}><Pill s={46} bg={C.negro}>Link en la bio</Pill></Pop></div></Zona>;
   } },
-  { id: "T7_B15b_comenta-CEREBRO", a: 166.567, b: 168.76, pops: [166.8], el: () => <Comenta t0={0} t1={0.2} pie="y te paso la guía" t2={0.9} /> },
+  { id: "T7_B15b_comenta-CEREBRO", a: 166.567, b: 169.133, pops: [166.8], el: () => <Comenta t0={0} t1={0.2} pie="y te paso la guía" t2={0.9} /> },
 ];
 
 const LISTA: [keyof typeof iconos, string][] = [["pen-line", "Forma de escribir"], ["heart", "Principios y valores"], ["target", "Planes y metas"], ["folder-kanban", "Proyectos activos"], ["wrench", "Herramientas"], ["message-circle", "Forma de comunicarte"]];
@@ -279,8 +253,8 @@ export const Cerebro: React.FC = () => {
   const finVoz = Math.round(VOZ_FIN * FPS);
   const plano = PLANOS.find(([a, b]) => f >= fr(a) && f < fr(b));
   const s = (subs as Sub[]).find((x) => t >= x.a && t < x.b);
-  const pops = clips.flatMap((c) => c.pops ?? []);
-  const whoosh = [rt(3.333) - 0.1, rt(96.767) - 0.1, VOZ_FIN - 0.1]; // exactamente 3
+  const pops = clips.flatMap((c) => c.pops ?? []).filter((_, i) => i % 2 === 0); // solo la mitad: sonaban demasiado
+  const whoosh = [rt(16.133) - 0.1, rt(96.767) - 0.1, rt(143.467) - 0.1]; // exactamente 3; ninguno sobre el "nos vemos"
   const cierre = f - finVoz;
   return (
     <AbsoluteFill style={{ background: C.negro }}>
@@ -298,7 +272,7 @@ export const Cerebro: React.FC = () => {
         <Pop p={E(cierre / FPS, 0.4)} style={{ textAlign: "center" }}><div style={{ fontFamily: F.texto, fontWeight: 600, fontSize: 48, color: C.negro, lineHeight: 1.35 }}>Comunidad Brújula IA:<br />link en la bio</div></Pop>
       </AbsoluteFill> : null}
       {whoosh.map((w, i) => <Sequence key={`w${i}`} from={Math.round(w * FPS)} durationInFrames={30}><Audio src={staticFile("sfx/whoosh.wav")} volume={0.35} /></Sequence>)}
-      {pops.map((p, i) => <Sequence key={`p${i}`} from={fr(p)} durationInFrames={Math.min(20, durationInFrames - fr(p))}><Audio src={staticFile(`sfx/${i % 3 === 1 ? "click" : "pop"}.wav`)} volume={0.22} /></Sequence>)}
+      {pops.map((p, i) => <Sequence key={`p${i}`} from={fr(p)} durationInFrames={Math.min(20, durationInFrames - fr(p))}><Audio src={staticFile(`sfx/${i % 3 === 1 ? "click" : "pop"}.wav`)} volume={0.16} /></Sequence>)}
     </AbsoluteFill>
   );
 };
