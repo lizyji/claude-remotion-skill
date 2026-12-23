@@ -98,6 +98,9 @@ def main():
     ]
     marcas = [round(nuevo_t(s), 3) for s, _ in unidos if 0 < nuevo_t(s) < nuevo_t(total) - 0.05]
 
+    # Mapa bruto → recortado (para anclar B-rolls a tiempos del archivo original)
+    escribir(RAIZ / "reels" / a.slug / "tramos.json", [[round(s, 3), round(e, 3)] for s, e in quedan])
+
     # 1) recorte + encuadre vertical, audio PCM intermedio
     work = RAIZ / "reels" / a.slug / "work"
     work.mkdir(parents=True, exist_ok=True)
