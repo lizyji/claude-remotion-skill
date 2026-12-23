@@ -359,7 +359,7 @@ export const ESCENAS: Escena[] = [
   { id: "B8", i: 249, C: Cartas },
   { id: "B8", i: 254, C: S("7255743", 2, "Propónselo a *tu jefe*") },
   { id: "B8", i: 261, C: S("7688001", 1, "Llegas con *la propuesta*") },
-  { id: "B8", i: 269, C: S("8426338", 2, "Para tu jefe es *un alivio*") },
+  { id: "B8", i: 269, C: S("8426338", 5, "Para tu jefe es *un alivio*") },
   { id: "B9", i: 281, C: S("11274330", 1, "La parte *técnica*", { pildora: "Paso 2" }), barrido: true },
   { id: "B9", i: 295, C: () => <Paso n="2" t="Busca *un aliado*" size={92} en={0.3} /> },
   { id: "B9", i: 303, C: Proveedor },
