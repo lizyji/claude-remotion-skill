@@ -6,11 +6,23 @@ import type { Reel } from "../reel/types";
 import { Caja, Fondo, Fuente, Icono, Logo, Palomita, Persona, Stock, T, Titulo, Txt, color, font, usePop, useTramo } from "./piezas";
 
 export const reel = reelJson as unknown as Reel;
-export const COLA = 1.8; // tarjeta final a pantalla completa, ya sin voz
 export const w = (i: number) => reel.palabras[i].start;
 
+export const RAMPA = 0.2; // segundos que tarda el panel en salir o entrar
+// Tramos con Manuel solo: sin b-roll ni gráficos (solo subtítulos)
+const SIN_PANEL: [number, number][] = [[w(219), w(225)], [w(344), Infinity]];
+// 1 = panel arriba, 0 = Manuel a cuadro completo
+export const presencia = (t: number) => {
+  for (const [a, b] of SIN_PANEL) {
+    if (t < a || t >= b) continue;
+    const m = Math.max(1 - (t - a) / RAMPA, 1 - (b - t) / RAMPA, 0);
+    return m * m * (3 - 2 * m);
+  }
+  return 1;
+};
+
 type P = { at: (palabra: number) => number }; // segundos dentro de la escena en que suena esa palabra
-type Escena = { id: string; i: number; C: React.FC<P>; barrido?: boolean };
+type Escena = { id: string; i: number; C: React.FC<P>; barrido?: boolean; antes?: number };
 
 // ---------- TOMA 1 ----------
 const Camino: React.FC<P> = () => {
@@ -268,65 +280,6 @@ const Fila: React.FC<{ y: number; t: string; en: number }> = ({ y, t, en }) => {
     </Caja>
   );
 };
-const Puertas: React.FC<P> = ({ at }) => (
-  <Fondo>
-    <Titulo top={118} size={62}>{"Te puede abrir *muchas puertas*"}</Titulo>
-    {[0, 1, 2, 3].map((k) => <Puerta key={k} x={110 + k * 230} en={Math.max(0.2, at(349) - 0.4) + k * 0.2} />)}
-  </Fondo>
-);
-const Puerta: React.FC<{ x: number; en: number }> = ({ x, en }) => {
-  const p = useTramo(en, en + 0.45);
-  return (
-    <svg width={170} height={280} viewBox="0 0 170 280" style={{ position: "absolute", left: x, top: 225, overflow: "visible" }}>
-      <rect x="4" y="4" width="162" height="272" fill={color.naranja} stroke={color.negro} strokeWidth="6" />
-      <path d={`M4 4 L${166 - 112 * p} ${4 + 26 * p} V${276 + 14 * p} L4 276Z`} fill={color.blanco} stroke={color.negro} strokeWidth="6" strokeLinejoin="round" />
-      <circle cx={142 - 100 * p} cy={148 + 8 * p} r="8" fill={color.negro} />
-    </svg>
-  );
-};
-
-// ---------- TOMA 5 ----------
-const Crecer: React.FC<P> = ({ at }) => {
-  const d = useTramo(at(363), at(369) + 0.3);
-  const n = Math.min(3.999, d * 4), k = Math.floor(n);
-  return (
-    <Fondo>
-      <Titulo top={128} left={60} width={520} size={78} align="left">{"Crecer desde *adentro*"}</Titulo>
-      <Txt size={34} w={400} style={{ position: "absolute", left: 60, top: 330, width: 460, textAlign: "left" }}>Personas que ya están en la empresa</Txt>
-      {[0, 1, 2, 3].map((j) => (
-        <div key={j} style={{ position: "absolute", left: 580 + j * 112, top: 440 - j * 62, width: 114, height: 72 + j * 62, background: j <= k ? color.naranja : color.blanco, border: `4px solid ${color.negro}`, boxSizing: "border-box" }} />
-      ))}
-      <div style={{ position: "absolute", left: 594 + k * 112, top: 440 - k * 62 - 101 }}><Persona size={84} /></div>
-    </Fondo>
-  );
-};
-const Burbuja: React.FC<{ k?: number }> = ({ k = 1 }) => {
-  const f = useCurrentFrame();
-  return (
-    <svg width={190 * k} height={170 * k} viewBox="0 0 190 170" style={{ overflow: "visible" }}>
-      <path d="M8 8 H182 V120 H86 L50 160 V120 H8Z" fill={color.blanco} stroke={color.negro} strokeWidth="7" strokeLinejoin="round" />
-      {[0, 1, 2].map((j) => <circle key={j} cx={55 + j * 40} cy={64 + 6 * Math.sin(f / 5 - j)} r="11" fill={color.naranja} />)}
-    </svg>
-  );
-};
-const Dudas: React.FC<P> = () => (
-  <Fondo>
-    <div style={{ position: "absolute", left: 90, top: 185 }}><Burbuja k={1.35} /></div>
-    <Titulo top={185} left={410} width={620} size={78} align="left">{"¿Dudas? Déjalas en comentarios"}</Titulo>
-  </Fondo>
-);
-export const Final: React.FC = () => {
-  const p = usePop(0, "golpe");
-  return (
-    <AbsoluteFill style={{ background: color.verde, alignItems: "center", justifyContent: "center" }}>
-      <div style={{ transform: `scale(${0.9 + 0.1 * p})`, display: "flex", flexDirection: "column", alignItems: "center", gap: 70, marginTop: -60 }}>
-        <Burbuja k={1.8} />
-        <div style={{ fontFamily: font.titulo, fontWeight: 700, fontSize: 122, lineHeight: 1.08, letterSpacing: "-0.03em", textAlign: "center", color: color.negro, width: 960 }}><T>¿Dudas? Déjalas en comentarios</T></div>
-      </div>
-    </AbsoluteFill>
-  );
-};
-
 const S = (id: string, desde: number, texto?: string, extra: Partial<React.ComponentProps<typeof Stock>> = {}): React.FC<P> => () => <Stock id={id} desde={desde} texto={texto} {...extra} />;
 
 export const ESCENAS: Escena[] = [
@@ -353,8 +306,7 @@ export const ESCENAS: Escena[] = [
   { id: "B6", i: 197, C: Asistente },
   { id: "B6", i: 203, C: S("3969453", 2, "Comunidades *con cursos*") },
   { id: "B7", i: 209, C: Lampara },
-  { id: "B7", i: 219, C: S("8033854", 1, "¿Dónde aplica en *tu empresa*?") },
-  { id: "B7", i: 225, C: S("20639317", 1, "¿Qué puede *resolver la IA*?") },
+  { id: "B7", i: 225, antes: RAMPA, C: S("20639317", 1, "¿Qué puede *resolver la IA*?") },
   { id: "B8", i: 236, C: Semanas },
   { id: "B8", i: 249, C: Cartas },
   { id: "B8", i: 254, C: S("7255743", 2, "Propónselo a *tu jefe*") },
@@ -366,12 +318,6 @@ export const ESCENAS: Escena[] = [
   { id: "B9", i: 313, C: S("3248216", 1, "Aliado que hace *equipo contigo*") },
   { id: "B10", i: 321, C: S("3205620", 2.5, "El dueño del proyecto *eres tú*", { en: 0.8 }) },
   { id: "B10", i: 332, C: Dueno },
-  { id: "B10", i: 344, C: Puertas },
-  { id: "B11", i: 351, C: S("6774055", 1, "Como parte *del equipo*", { en: 0.9 }) },
-  { id: "B11", i: 360, C: Crecer },
-  { id: "B11", i: 370, C: S("7792462", 2, "De eso *se trata*", { en: 0.6 }) },
-  { id: "B12", i: 376, C: S("4435253", 1) },
-  { id: "B12", i: 380, C: Dudas },
 ];
 
 const Barrido: React.FC<{ activo?: boolean; children: React.ReactNode }> = ({ activo, children }) => {
@@ -386,9 +332,9 @@ export const Panel: React.FC = () => {
   return (
     <AbsoluteFill style={{ height: 600, overflow: "hidden", background: color.verde }}>
       {ESCENAS.map((e, k) => {
-        const a = k ? f(w(e.i)) : 0;
+        const a = k ? f(w(e.i) - (e.antes ?? 0)) : 0;
         const sig = ESCENAS[k + 1];
-        const b = sig ? f(w(sig.i)) + (sig.barrido ? 9 : 0) : f(reel.duracion);
+        const b = sig ? f(w(sig.i) - (sig.antes ?? 0)) + (sig.barrido ? 9 : 0) : f(w(344) + RAMPA);
         return (
           <Sequence key={k} from={a} durationInFrames={b - a} style={{ height: 600 }}>
             <Barrido activo={e.barrido}><e.C at={(i) => w(i) - w(e.i)} /></Barrido>
