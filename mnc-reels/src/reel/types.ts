@@ -48,3 +48,11 @@ export type Reel = {
 
 export const FRASE_CIERRE =
   "Si todavía no sabes cómo implementar IA en tu negocio, esta cuenta es para ti.";
+
+// Formato "partido" (src/ReelPartido.tsx): franja superior de 600 px con escenas + Manuel sin zoom.
+export type ReelPartido = Omit<Reel, "broll" | "golpes" | "pasos"> & {
+  finVoz: number; // aquí termina Manuel y entra el cierre a pantalla completa
+  bajarManuel: number; // px que se baja el video para no tapar cabello/cara
+  subY: number; // centro vertical de los subtítulos (una sola línea)
+  escenas: { id: string; start: number; end: number; clip: string; p?: Record<string, unknown> }[];
+};

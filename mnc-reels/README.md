@@ -56,6 +56,13 @@ Sin `--props` se usa el reel `demo`. Para ver cualquier reel en el Studio: `npm 
 
 En entornos sin internet, Remotion no puede descargar su Chrome: pasa `--browser-executable=<ruta a chrome-headless-shell>`.
 
+## Formato "partido" (`ReelPartido`)
+
+Gráficos solo en la franja superior (600 px = 2.5 de 8 in), Manuel sin zoom y con la cara libre, sin música y
+con efectos explícitos en `sfx`. Las escenas viven en `src/components/Escenas.tsx`. Ejemplo: `reels/aprovechar-ia/`
+(`armar.py` ancla cada escena a las palabras de Manuel y escribe `reel.json`). `PanelPartido` renderiza solo la
+franja, para cortar los B-rolls sueltos.
+
 ## Demo
 
 `npm run demo` genera una toma falsa (figura de reemplazo + audio sintético con silencios), la pasa por

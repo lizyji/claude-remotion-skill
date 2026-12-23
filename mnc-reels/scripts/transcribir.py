@@ -32,7 +32,7 @@ def extraer_audio(video, desde=None, hasta=None):
 
 def transcribir(modelo, wav, offset=0.0):
     segs, _ = modelo.transcribe(str(wav), language="es", word_timestamps=True, vad_filter=True,
-                                initial_prompt="Manuel NoCode habla de IA, Claude, Airtable, Make, automatización, Grok Bot.")
+                                initial_prompt="Manuel NoCode habla de IA, Claude, Airtable, Make, automatización, artifact, Forward Deployed Engineer.")
     out = []
     for s in segs:
         for w in s.words or []:
@@ -53,7 +53,7 @@ def main():
         from faster_whisper import WhisperModel
     except ImportError:
         sys.exit("Falta faster-whisper:  pip install faster-whisper")
-    modelo = WhisperModel(a.modelo, compute_type="auto")
+    modelo = WhisperModel(a.modelo, compute_type="int8")
 
     for v in a.videos:
         desde, hasta = (0.0, a.primeros) if a.primeros else (a.desde, a.hasta)
